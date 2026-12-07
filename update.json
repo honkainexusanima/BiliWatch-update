@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "2.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/hXUBPUq8yu",
+  "versionCode": 26,
+  "versionName": "2.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/GqU6aWpdI1",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/hXUBPUq8yu",
-  "size": 135747,
-  "sha256": "e4c7cc77c9532d72cbb785115acf3a0739b7f4204414e8ef8ad7c287c34fa480",
-  "notes": "新增检查更新：设置页可手动检查，启动时每 3 天静默检查；发现新版本一键下载，校验大小与 SHA-256 后交给系统安装器。仓库与安装包已移除全部账号与 Cookie。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/GqU6aWpdI1",
+  "size": 139843,
+  "sha256": "48440da49bf94e642dc252737ba0aa8cebddf84321f27b9fa3e6754c257c6b2d",
+  "notes": "弹窗全部改为自绘玻璃卡片 + 圆角按钮，换掉安卓 4 观感的灰白方角对话框、系统单选列表与下划线输入框。",
   "updated": "2026-12-08"
 }
