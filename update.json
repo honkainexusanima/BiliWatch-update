@@ -1,11 +1,11 @@
 {
-  "versionCode": 27,
-  "versionName": "2.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/WoWOhCVh5N",
+  "versionCode": 28,
+  "versionName": "2.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/D6aT2YDjbU",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/WoWOhCVh5N",
-  "size": 148035,
-  "sha256": "f73f896803db212cd9f08cd535483d56145e51d5f33918f85cd56fbeb3c2101e",
-  "notes": "新增排行榜（9 个分区）、番剧详情与追番、动态详情与评论、楼中楼回复、粉丝列表、收藏夹选择与新建。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/D6aT2YDjbU",
+  "size": 156227,
+  "sha256": "868acbb53090d28ebee566bb5338a145454ae3a8c13a1e65244fa20d95dc4b76",
+  "notes": "1080P/1080P+/1080P60/4K 画质菜单（按片源与账号可用档显示），播放改为本机中转边下边播（不再整段缓存），新增按画质下载到本机并在离线缓存页点击即播。",
   "updated": "2026-12-08"
 }
