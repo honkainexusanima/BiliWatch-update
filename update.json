@@ -1,11 +1,11 @@
 {
-  "versionCode": 28,
-  "versionName": "2.8",
-  "apkUrl": "https://aka.doubaocdn.com/s/D6aT2YDjbU",
+  "versionCode": 29,
+  "versionName": "2.8.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/KVyqidi43v",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/D6aT2YDjbU",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/KVyqidi43v",
   "size": 156227,
-  "sha256": "868acbb53090d28ebee566bb5338a145454ae3a8c13a1e65244fa20d95dc4b76",
-  "notes": "1080P/1080P+/1080P60/4K 画质菜单（按片源与账号可用档显示），播放改为本机中转边下边播（不再整段缓存），新增按画质下载到本机并在离线缓存页点击即播。",
+  "sha256": "7749ed19f80185fc029f0906cc44579d6fe0d90587879f06211298b63a350aeb",
+  "notes": "修播放器问题：拖动进度按 Range 只取目标段（不再从头跳过）、播放前进后自动收起缓冲提示、切换失败自动回到可用档、下载先写 .part 成功才改名避免留下坏片、下载名带 aid 防重名。",
   "updated": "2026-12-08"
 }
