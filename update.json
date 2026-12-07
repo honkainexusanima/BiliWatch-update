@@ -1,11 +1,11 @@
 {
   "versionCode": 25,
   "versionName": "2.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/bCJ1U5xNta",
+  "apkUrl": "https://aka.doubaocdn.com/s/hXUBPUq8yu",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/bCJ1U5xNta",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/hXUBPUq8yu",
   "size": 135747,
-  "sha256": "907e42daf1e028dd8cd299f31a13c1ef5efda8d292ee4797c4bd8f69eb448290",
+  "sha256": "e4c7cc77c9532d72cbb785115acf3a0739b7f4204414e8ef8ad7c287c34fa480",
   "notes": "新增检查更新：设置页可手动检查，启动时每 3 天静默检查；发现新版本一键下载，校验大小与 SHA-256 后交给系统安装器。仓库与安装包已移除全部账号与 Cookie。",
   "updated": "2026-12-08"
 }
