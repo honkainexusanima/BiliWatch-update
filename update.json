@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "2.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/GqU6aWpdI1",
+  "versionCode": 27,
+  "versionName": "2.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/WoWOhCVh5N",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/GqU6aWpdI1",
-  "size": 139843,
-  "sha256": "48440da49bf94e642dc252737ba0aa8cebddf84321f27b9fa3e6754c257c6b2d",
-  "notes": "弹窗全部改为自绘玻璃卡片 + 圆角按钮，换掉安卓 4 观感的灰白方角对话框、系统单选列表与下划线输入框。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/WoWOhCVh5N",
+  "size": 148035,
+  "sha256": "f73f896803db212cd9f08cd535483d56145e51d5f33918f85cd56fbeb3c2101e",
+  "notes": "新增排行榜（9 个分区）、番剧详情与追番、动态详情与评论、楼中楼回复、粉丝列表、收藏夹选择与新建。",
   "updated": "2026-12-08"
 }
