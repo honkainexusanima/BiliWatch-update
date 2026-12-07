@@ -1,0 +1,11 @@
+{
+  "versionCode": 25,
+  "versionName": "2.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/xBoBd2Ocna",
+  "apkUrlGithub": "",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/xBoBd2Ocna",
+  "size": 135747,
+  "sha256": "afeb3b5335eccc66e01cbbbf6caa0432b056f185bd4b5637a9f11a72c34cdd39",
+  "notes": "新增检查更新：设置页可手动检查，启动时每 3 天静默检查；发现新版本一键下载，校验大小与 SHA-256 后交给系统安装器。仓库与安装包已移除全部账号与 Cookie。",
+  "updated": "2026-12-08"
+}
