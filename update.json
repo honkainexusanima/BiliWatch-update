@@ -1,11 +1,11 @@
 {
-  "versionCode": 37,
-  "versionName": "2.9.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/8xx03H5FI7",
+  "versionCode": 38,
+  "versionName": "2.9.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/O3Vy2qEmfk",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/8xx03H5FI7",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/O3Vy2qEmfk",
   "size": 188995,
-  "sha256": "100622c86f56a1e6a987cefae6db3bb7e561fc9ccdb6743103209dadde7bb374",
-  "notes": "新增热搜榜独立页，搜索支持综合/播放多/最新/收藏多排序，新增搜索历史。",
+  "sha256": "99e40893f5531ec47e59c396805d82f8353984b23b0dea065debbc5bf412cab7",
+  "notes": "菜单按 发现/内容/我的/工具 四类整理，改为参考端的圆形图标磁贴两列布局；我的页与设置页改为图标行（左图标+标题副标题+右箭头）。",
   "updated": "2026-12-08"
 }
