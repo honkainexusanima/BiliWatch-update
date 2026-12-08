@@ -1,10 +1,10 @@
 {
-  "versionCode": 57,
-  "versionName": "2.9.27",
+  "versionCode": 58,
+  "versionName": "2.9.28",
   "size": 184899,
-  "sha256": "57ab09ddfeb6b7f3ebe5e3276015d629b8af2ce3ff92fae4520afe9ed1b45ba8",
-  "apkUrl": "https://aka.doubaocdn.com/s/AeiRVk0Uf6",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/AeiRVk0Uf6",
-  "notes": "新增专栏：搜索页第四个「专栏」页签、专栏详情页（封面/作者/点赞投币收藏/正文分段、可复制全文），链接里 /read/cv 号直接打开专栏（不再提示不支持）。修缺陷：收藏夹、收藏夹内容、稍后再看、追番、关注五个列表在未登录或出错时不再静默成空列表，改为明确提示；热搜接口失败时不再空白，给出可搜索提示",
-  "updated": "2026-12-08"
+  "sha256": "4f62b527a4ec030d93754a471096d31d77d1ab631e6d3dcf40eec6817da194d8",
+  "apkUrl": "https://aka.doubaocdn.com/s/HCoayjl5dx",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/HCoayjl5dx",
+  "notes": "模拟器逐页试跑后的一轮修复与去冗余：全屏沉浸式与系统欄避让（导航栏不再压住列表）、播放中转去掉每 8KB flush 提升吞吐（720P 卡死时降到 360P 即流畅）、动态页未登录改为提示加去登录并藏起加载更多、未登录时账号数据区不再重复提示、我的页精简为账号卡加四个入口并把底部署名接上真实版本号、菜单去掉与底部页签重复的首页/关注动态/个人主页/排行榜并重排图标、设置页删掉与关于页重复的检查更新与参考项目、离线缓存更名缓存清理、链接页提示补上专栏 cv",
+  "updated": "2026-12-09"
 }
