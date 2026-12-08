@@ -1,10 +1,10 @@
 {
-  "versionCode": 61,
-  "versionName": "2.9.31",
-  "size": 184899,
-  "sha256": "badd127168ec8eb7e51f8c417a4bec757de347e55e896b8e7d510717e2641844",
-  "apkUrl": "https://aka.doubaocdn.com/s/TWJ1RVmVJ9",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/TWJ1RVmVJ9",
-  "notes": "倍速改为 0.01–8×：播放器面板新增 0.01/0.1/0.25/0.5/0.75/1/1.25/1.5/2/3/4/6/8 档位，自定义输入滑杆置顶；设置页默认倍速滑杆同步改为 0.01–8 可输任意值；播放器首次从设置读默认倍速（此前后该设置未生效）；修掉带长按复制的文字吞掉外层可点行点击的老问题（列表行、设置项点文字区无响应）；弹窗关闭后系统欄/导航欄重新露出也一并修好；关于页日志补 2.9.31",
+  "versionCode": 62,
+  "versionName": "2.9.32",
+  "size": 188995,
+  "sha256": "30f76f3d466cc9436b4c34c929847c91ab52974259adf44d5ad7370779138f22",
+  "apkUrl": "https://aka.doubaocdn.com/s/mSB5IDJy7I",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/ngd4oS17QZ",
+  "notes": "播放器手势：单击显隐控件、双击暂停、横滑调进度、左亮度右音量、双指缩放与拖动、双击复位、长按2倍速、切换镜像；快退快进秒数可调（3-60秒）",
   "updated": "2026-12-09"
 }
