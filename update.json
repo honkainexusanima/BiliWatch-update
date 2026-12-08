@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "2.9.13",
-  "apkUrl": "https://aka.doubaocdn.com/s/CqEQAIQDT3",
+  "versionCode": 44,
+  "versionName": "2.9.14",
+  "apkUrl": "https://aka.doubaocdn.com/s/L9VBgnYCTU",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/CqEQAIQDT3",
-  "size": 164419,
-  "sha256": "dbb8b22ea02f1299d21040015b8b9e1383c2872eb6edd5ea5255a2a95f139db8",
-  "notes": "参考母软件补齐关于页与崩溃记录（CatchActivity）：版本卡、检查更新、更新日志、开源地址、参考项目、用户协议；未捕获异常直接 fsync 落盘到 crash.log，最多留 8 条，可展开看栈、复制反馈、清空。菜单工具区新增「关于」「崩溃记录」入口。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/L9VBgnYCTU",
+  "size": 168515,
+  "sha256": "06f24fae9b10bf7cea77236d5fc1c5617333af01ada880c00532716c547c8ca7",
+  "notes": "参考母软件补内容页：短视频流（首页 column=746 竖屏推荐，可下拉加载、点开播放）、投票详情（标题/发起人/截止时间/选项 A B，动态里的投票卡片显示「投票」标签可直接进入）。菜单「内容」分组新增短视频与投票入口，消息中心、关注分组重新归位。",
   "updated": "2026-12-08"
 }
