@@ -1,11 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "2.9.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/gwE7rHvQG9",
+  "versionCode": 34,
+  "versionName": "2.9.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/zU2mVk4I93",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/gwE7rHvQG9",
-  "size": 164419,
-  "sha256": "417a65af6096d3fd566759f58e5ee477ec7034eed6e0506bef907a63db78a5d3",
-  "notes": "看过的视频会留成播放缓存，退出播放器不再清掉，再看不重新下载；缓存页拆出 播放缓存 分项，可单独清；临时文件清理不再连带清视频；启动自动清理只动图片与接口缓存。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/zU2mVk4I93",
+  "size": 168515,
+  "sha256": "d0147c5dfe54527a10a1ee27f77e51ab8cb26aafa4e85d31654df7fc39882805",
+  "notes": "设置里界面大小与字体大小拆成两行，字体可单独调；改完立刻生效，不用重开应用。",
   "updated": "2026-12-08"
 }
