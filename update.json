@@ -1,10 +1,10 @@
 {
-  "versionCode": 51,
-  "versionName": "2.9.21",
+  "versionCode": 52,
+  "versionName": "2.9.22",
   "size": 176707,
-  "sha256": "6d580dd4c76da8c77b5b4c4100c32e4ccaf481a71256e7527981be9aa979d893",
-  "apkUrl": "https://aka.doubaocdn.com/s/xdi1DmuYEi",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/xdi1DmuYEi",
-  "notes": "删除计算器功能（页面、入口与清单项一并移除）；工具区重排为：创作中心/离线缓存、回声洞/崩溃记录、搜索/热搜榜、设置/关于",
+  "sha256": "46800434be06672b4d7a16ca0d33e9b2c75345097c6e4f7bce2f7ffec8c73838",
+  "apkUrl": "https://aka.doubaocdn.com/s/ZTxxeXxPsh",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/ZTxxeXxPsh",
+  "notes": "动态可按用户查看：UP 主空间页新增「动态」按钮，动态卡片新增「TA 动态」与头像点击入口，单独页游标翻页；同时修复关注动态列表解析后未入列的 bug，关注流改为游标翻页",
   "updated": "2026-12-08"
 }
