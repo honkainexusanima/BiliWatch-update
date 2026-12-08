@@ -1,10 +1,10 @@
 {
-  "versionCode": 52,
-  "versionName": "2.9.22",
-  "size": 176707,
-  "sha256": "46800434be06672b4d7a16ca0d33e9b2c75345097c6e4f7bce2f7ffec8c73838",
-  "apkUrl": "https://aka.doubaocdn.com/s/ZTxxeXxPsh",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/ZTxxeXxPsh",
-  "notes": "动态可按用户查看：UP 主空间页新增「动态」按钮，动态卡片新增「TA 动态」与头像点击入口，单独页游标翻页；同时修复关注动态列表解析后未入列的 bug，关注流改为游标翻页",
+  "versionCode": 53,
+  "versionName": "2.9.23",
+  "size": 184899,
+  "sha256": "323f698a70a1b283dcb52c829488a2fe358cc71289cbeaa0e7658f13c018fa83",
+  "apkUrl": "https://aka.doubaocdn.com/s/gFZVTLaUqb",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/gFZVTLaUqb",
+  "notes": "自动识别多种 B 站链接：BV/av（av 号本地换算 BV）、番剧 ss/ep、UP 主空间与用户动态、直播间、opus 动态、专栏、搜索词、热门、稍后再看、收藏夹、b23.tv 短链（跟 302 展开）；新增「打开链接」页可粘贴分享文案并实时提示识别结果，搜索框输入链接直接跳转，外部点 B 站链接可选本应用打开",
   "updated": "2026-12-08"
 }
