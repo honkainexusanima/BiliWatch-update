@@ -1,10 +1,10 @@
 {
-  "versionCode": 58,
-  "versionName": "2.9.28",
+  "versionCode": 59,
+  "versionName": "2.9.29",
   "size": 184899,
-  "sha256": "4f62b527a4ec030d93754a471096d31d77d1ab631e6d3dcf40eec6817da194d8",
-  "apkUrl": "https://aka.doubaocdn.com/s/HCoayjl5dx",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/HCoayjl5dx",
-  "notes": "模拟器逐页试跑后的一轮修复与去冗余：全屏沉浸式与系统欄避让（导航栏不再压住列表）、播放中转去掉每 8KB flush 提升吞吐（720P 卡死时降到 360P 即流畅）、动态页未登录改为提示加去登录并藏起加载更多、未登录时账号数据区不再重复提示、我的页精简为账号卡加四个入口并把底部署名接上真实版本号、菜单去掉与底部页签重复的首页/关注动态/个人主页/排行榜并重排图标、设置页删掉与关于页重复的检查更新与参考项目、离线缓存更名缓存清理、链接页提示补上专栏 cv",
+  "sha256": "d28754777b7382fd96ab73d4131633dea53db937874a451cf6e15efb6da14463",
+  "apkUrl": "https://aka.doubaocdn.com/s/2mS8lb9ryE",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/2mS8lb9ryE",
+  "notes": "移除回声洞：本地树洞页面、菜单入口、清单声明与 Dex 里的类名和字符串全部清空；菜单工具区重排为我的空间/缓存清理、打开链接/设置、关于，新增单格磁贴布局避免末行铺满；关于页更新日志补 2.9.29 变更",
   "updated": "2026-12-09"
 }
