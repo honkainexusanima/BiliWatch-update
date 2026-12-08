@@ -1,11 +1,11 @@
 {
-  "versionCode": 36,
-  "versionName": "2.9.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/vvyCH9kNHv",
+  "versionCode": 37,
+  "versionName": "2.9.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/8xx03H5FI7",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/vvyCH9kNHv",
-  "size": 184899,
-  "sha256": "053249bc2f86413aee65441f90a9da18cf11cd1f141703f7021970092bae8fd4",
-  "notes": "登录页重做：登录态自检、二维码倒计时自动换码、粘贴登录信息登录、退出登录、登录信息导出。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/8xx03H5FI7",
+  "size": 188995,
+  "sha256": "100622c86f56a1e6a987cefae6db3bb7e561fc9ccdb6743103209dadde7bb374",
+  "notes": "新增热搜榜独立页，搜索支持综合/播放多/最新/收藏多排序，新增搜索历史。",
   "updated": "2026-12-08"
 }
