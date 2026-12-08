@@ -1,10 +1,10 @@
 {
-  "versionCode": 47,
-  "versionName": "2.9.17",
-  "size": 180803,
-  "sha256": "e776cf9d1c6723acadf91b6f5cf609a91f3a6c6c896fb094a6793b3e5c2e45ed",
-  "apkUrl": "https://aka.doubaocdn.com/s/s50IoUyhKn",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/s50IoUyhKn",
-  "notes": "菜单磁贴与设置行图标全部改为自绘矢量图标（房子/火/柱状图/放大镜/闪电/人+/日历/广播/星/胶片/气泡/人群/时钟/书签/心/人形/笔/下载/计算器/月/眼睛/滑块/徽章/警告/卡片/二维码/垃圾桶/锁/调色板/网格/字体/链接/刷新），竖屏播放页赞/评/详改心形/气泡/信息图标",
+  "versionCode": 48,
+  "versionName": "2.9.18",
+  "size": 176707,
+  "sha256": "a83c2f177240e60e4e8f8941dfe16fe14ac55d8079a2dce0172b11b311b0f649",
+  "apkUrl": "https://aka.doubaocdn.com/s/TS8YEHzi70",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/TS8YEHzi70",
+  "notes": "合并重复页面：删除观看历史页（改走列表页 history 模式，支持分页）、删除创作中心页（并入 UP 空间页，数据更全）、删除界面预览页（设置页已内置界面/字体滑块）；菜单工具区重排",
   "updated": "2026-12-08"
 }
