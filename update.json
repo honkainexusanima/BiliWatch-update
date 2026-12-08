@@ -1,10 +1,10 @@
 {
-  "versionCode": 54,
-  "versionName": "2.9.24",
+  "versionCode": 55,
+  "versionName": "2.9.25",
   "size": 184899,
-  "sha256": "5796101a0a8ecf29c8079fb388b56ce6b29052096252af6bef72efeb2fd9ca74",
-  "apkUrl": "https://aka.doubaocdn.com/s/WPOjXJ7r2V",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/WPOjXJ7r2V",
-  "notes": "修复私信：历史消息请求补上必须的 self_uid（之前只回一半或报参数错误）、发送端固定 dev_id 并用 message.bilibili.com 作为 Referer、自己发的气泡不再误判为对方、接口错误不再静默成空列表、表情包与撤回消息正确展示、会话列表一次拿 40 条且隐藏无效的“加载更多”",
+  "sha256": "0a60378df4c13922d3ce5bdaa8a58da65436b6706c043eddcf2700d7159b3d2c",
+  "apkUrl": "https://aka.doubaocdn.com/s/2g2dQknhCQ",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/2g2dQknhCQ",
+  "notes": "正文文字可长按选中并复制：长按任意正文（标题、简介、动态文字、私信气泡、统计数字等）弹出可滚动面板，点击“复制全文”写入剪贴板，面板内还能二次长按精确选中；按钮、磁贴、标签页、返回箭头等具有点击功能的文字不触发长按",
   "updated": "2026-12-08"
 }
