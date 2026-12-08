@@ -1,11 +1,11 @@
 {
-  "versionCode": 31,
-  "versionName": "2.9.1",
-  "apkUrl": "https://aka.doubaocdn.com/s/kOaiPHFErz",
+  "versionCode": 32,
+  "versionName": "2.9.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/Sdqz2OsnNe",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/kOaiPHFErz",
-  "size": 160323,
-  "sha256": "f1b0e38e77bf8e79b66bcc3f63d4732122fb27ff6d318e96cca28668e91a3534",
-  "notes": "存储与缓存页重做：分项统计（图片/临时/离线视频/下载残片）、分项清理、自动清理策略与上次清理记录；设置页合并为单行入口，列表行距与文字截断重新排布。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/Sdqz2OsnNe",
+  "size": 164419,
+  "sha256": "13740cf55e26d3bf9b1fdf2e46d472d322c4fe4f59e9609056d9d9af1bd86ab9",
+  "notes": "直播间可预约开播提醒、可直接参与天选时刻抽奖；修复直播取流选中裸 FLV 导致的黑屏，控制条改为 状态+抽奖+预约+重连。",
   "updated": "2026-12-08"
 }
