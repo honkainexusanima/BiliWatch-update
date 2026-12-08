@@ -1,10 +1,10 @@
 {
-  "versionCode": 62,
-  "versionName": "2.9.32",
+  "versionCode": 63,
+  "versionName": "2.9.33",
   "size": 188995,
-  "sha256": "30f76f3d466cc9436b4c34c929847c91ab52974259adf44d5ad7370779138f22",
-  "apkUrl": "https://aka.doubaocdn.com/s/mSB5IDJy7I",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/ngd4oS17QZ",
-  "notes": "播放器手势：单击显隐控件、双击暂停、横滑调进度、左亮度右音量、双指缩放与拖动、双击复位、长按2倍速、切换镜像；快退快进秒数可调（3-60秒）",
+  "sha256": "b399e37c74fccd9b4504c391fad190254aad529083f9c0cfc6341c0c40777fbc",
+  "apkUrl": "https://aka.doubaocdn.com/s/g8a8YqaFKW",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/AzmVqxNap0",
+  "notes": "设置页按类别分页签（播放/弹幕/界面/账号/评论/网络/其他），顶栏搜索可实时过滤设置项",
   "updated": "2026-12-09"
 }
