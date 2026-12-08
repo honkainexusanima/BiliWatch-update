@@ -1,10 +1,10 @@
 {
-  "versionCode": 59,
-  "versionName": "2.9.29",
+  "versionCode": 60,
+  "versionName": "2.9.30",
   "size": 184899,
-  "sha256": "d28754777b7382fd96ab73d4131633dea53db937874a451cf6e15efb6da14463",
-  "apkUrl": "https://aka.doubaocdn.com/s/2mS8lb9ryE",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/2mS8lb9ryE",
-  "notes": "移除回声洞：本地树洞页面、菜单入口、清单声明与 Dex 里的类名和字符串全部清空；菜单工具区重排为我的空间/缓存清理、打开链接/设置、关于，新增单格磁贴布局避免末行铺满；关于页更新日志补 2.9.29 变更",
+  "sha256": "b25e321751bf24a7f843dc01b580f8f776b57b9662dbb861e34c967017861dfd",
+  "apkUrl": "https://aka.doubaocdn.com/s/710wURk6vU",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/710wURk6vU",
+  "notes": "每日经验改为可勾选任务组合：分享/观看/投币三项独立勾选，勾选即存、下次进来自动回显，执行时只跑勾中的项目；未勾任何项时拒绝启动并提示先勾中至少一项；勾选框、标题、说明与右侧经验值任意位置都可点，避免只有点小方框才生效；关于页日志补 2.9.30 变更",
   "updated": "2026-12-09"
 }
