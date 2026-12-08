@@ -1,10 +1,10 @@
 {
-  "versionCode": 49,
-  "versionName": "2.9.19",
-  "size": 176707,
-  "sha256": "36bca184607cc96a3c14a8626a95189ee86da47ef23022ae630fe89bee0f4333",
-  "apkUrl": "https://aka.doubaocdn.com/s/ExbL474JmI",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/ExbL474JmI",
-  "notes": "视频缓冲时显示实时网速：缓冲提示改为「缓冲 x% · 1.2 MB/s」，每 0.7 秒按进程累计接收字节采样，B/s、KB/s、MB/s 自动切换，缓冲结束或退出即停",
+  "versionCode": 50,
+  "versionName": "2.9.20",
+  "size": 180803,
+  "sha256": "e33e898f0174b80482ebfed81e2a1c0e235c9b9915c3c203819597d27c78c07e",
+  "apkUrl": "https://aka.doubaocdn.com/s/VVkkK8uCmb",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/VVkkK8uCmb",
+  "notes": "新增每日经验工具（菜单 我的-每日经验）：对已登录全部账号依次执行登录/观看/分享任务并领取，逐账号显示经验增量；投币默认关闭，开启后每账号最多投 5 枚，跑完自动恢复原当前账号",
   "updated": "2026-12-08"
 }
