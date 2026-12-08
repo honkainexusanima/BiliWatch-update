@@ -1,11 +1,11 @@
 {
-  "versionCode": 42,
-  "versionName": "2.9.12",
-  "apkUrl": "https://aka.doubaocdn.com/s/aXaIPg0L12",
+  "versionCode": 43,
+  "versionName": "2.9.13",
+  "apkUrl": "https://aka.doubaocdn.com/s/CqEQAIQDT3",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/aXaIPg0L12",
-  "size": 160323,
-  "sha256": "d4991f180f20d2240271108b81f402861895100955dabd086165909f8574fd23",
-  "notes": "补齐母软件工具页：计算器（表达式求值/小数位设置/长按 C 清空，实测 12×3=36）、回声洞（本地匿名树洞，页内写作模式，可长按删除，支持外部文本分享写入）、界面预览（示例卡片 + 界面/字体档位切换即时生效）。菜单工具区重排为四组磁贴。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/CqEQAIQDT3",
+  "size": 164419,
+  "sha256": "dbb8b22ea02f1299d21040015b8b9e1383c2872eb6edd5ea5255a2a95f139db8",
+  "notes": "参考母软件补齐关于页与崩溃记录（CatchActivity）：版本卡、检查更新、更新日志、开源地址、参考项目、用户协议；未捕获异常直接 fsync 落盘到 crash.log，最多留 8 条，可展开看栈、复制反馈、清空。菜单工具区新增「关于」「崩溃记录」入口。",
   "updated": "2026-12-08"
 }
