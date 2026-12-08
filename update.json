@@ -1,11 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "2.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/CpsvT9NWh0",
+  "versionCode": 31,
+  "versionName": "2.9.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/kOaiPHFErz",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/CpsvT9NWh0",
-  "size": 156227,
-  "sha256": "a13235f8ba935e370c0c431d4cdf7601872a0cb64048901670d8e8c08cf46e2b",
-  "notes": "缓存自动清理：递归统计/清理缓存目录（含图片缓存），启动按 3 天或 300MB/500MB/1GB 阈值清理最旧文件，自动清掉下载目录里超过 1 天的 .part 残片，设置页可一键立即清理并显示释放大小。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/kOaiPHFErz",
+  "size": 160323,
+  "sha256": "f1b0e38e77bf8e79b66bcc3f63d4732122fb27ff6d318e96cca28668e91a3534",
+  "notes": "存储与缓存页重做：分项统计（图片/临时/离线视频/下载残片）、分项清理、自动清理策略与上次清理记录；设置页合并为单行入口，列表行距与文字截断重新排布。",
   "updated": "2026-12-08"
 }
