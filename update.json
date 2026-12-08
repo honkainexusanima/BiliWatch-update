@@ -1,10 +1,10 @@
 {
-  "versionCode": 53,
-  "versionName": "2.9.23",
+  "versionCode": 54,
+  "versionName": "2.9.24",
   "size": 184899,
-  "sha256": "323f698a70a1b283dcb52c829488a2fe358cc71289cbeaa0e7658f13c018fa83",
-  "apkUrl": "https://aka.doubaocdn.com/s/gFZVTLaUqb",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/gFZVTLaUqb",
-  "notes": "自动识别多种 B 站链接：BV/av（av 号本地换算 BV）、番剧 ss/ep、UP 主空间与用户动态、直播间、opus 动态、专栏、搜索词、热门、稍后再看、收藏夹、b23.tv 短链（跟 302 展开）；新增「打开链接」页可粘贴分享文案并实时提示识别结果，搜索框输入链接直接跳转，外部点 B 站链接可选本应用打开",
+  "sha256": "5796101a0a8ecf29c8079fb388b56ce6b29052096252af6bef72efeb2fd9ca74",
+  "apkUrl": "https://aka.doubaocdn.com/s/WPOjXJ7r2V",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/WPOjXJ7r2V",
+  "notes": "修复私信：历史消息请求补上必须的 self_uid（之前只回一半或报参数错误）、发送端固定 dev_id 并用 message.bilibili.com 作为 Referer、自己发的气泡不再误判为对方、接口错误不再静默成空列表、表情包与撤回消息正确展示、会话列表一次拿 40 条且隐藏无效的“加载更多”",
   "updated": "2026-12-08"
 }
