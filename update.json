@@ -1,10 +1,10 @@
 {
-  "versionCode": 60,
-  "versionName": "2.9.30",
+  "versionCode": 61,
+  "versionName": "2.9.31",
   "size": 184899,
-  "sha256": "b25e321751bf24a7f843dc01b580f8f776b57b9662dbb861e34c967017861dfd",
-  "apkUrl": "https://aka.doubaocdn.com/s/710wURk6vU",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/710wURk6vU",
-  "notes": "每日经验改为可勾选任务组合：分享/观看/投币三项独立勾选，勾选即存、下次进来自动回显，执行时只跑勾中的项目；未勾任何项时拒绝启动并提示先勾中至少一项；勾选框、标题、说明与右侧经验值任意位置都可点，避免只有点小方框才生效；关于页日志补 2.9.30 变更",
+  "sha256": "badd127168ec8eb7e51f8c417a4bec757de347e55e896b8e7d510717e2641844",
+  "apkUrl": "https://aka.doubaocdn.com/s/TWJ1RVmVJ9",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/TWJ1RVmVJ9",
+  "notes": "倍速改为 0.01–8×：播放器面板新增 0.01/0.1/0.25/0.5/0.75/1/1.25/1.5/2/3/4/6/8 档位，自定义输入滑杆置顶；设置页默认倍速滑杆同步改为 0.01–8 可输任意值；播放器首次从设置读默认倍速（此前后该设置未生效）；修掉带长按复制的文字吞掉外层可点行点击的老问题（列表行、设置项点文字区无响应）；弹窗关闭后系统欄/导航欄重新露出也一并修好；关于页日志补 2.9.31",
   "updated": "2026-12-09"
 }
