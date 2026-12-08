@@ -1,10 +1,10 @@
 {
-  "versionCode": 56,
-  "versionName": "2.9.26",
-  "size": 180803,
-  "sha256": "2232fd79c42d2ce26f1e907530a67702ad0aac764c10e5a7100622f71758f979",
-  "apkUrl": "https://aka.doubaocdn.com/s/D45b9TXAS9",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/D45b9TXAS9",
-  "notes": "功能交叉页合并：热搜榜并入搜索页（最近搜索 + 30 条带序号榜单），崩溃记录并入关于页（最近 3 条可点开看栈并清空），账号数据并入我的账号页（等级经验、硬币、粉丝、资料与切号备份同页）；删除 HotSearchActivity、CatchActivity、AccountActivity，菜单去掉重复的热搜榜入口",
+  "versionCode": 57,
+  "versionName": "2.9.27",
+  "size": 184899,
+  "sha256": "57ab09ddfeb6b7f3ebe5e3276015d629b8af2ce3ff92fae4520afe9ed1b45ba8",
+  "apkUrl": "https://aka.doubaocdn.com/s/AeiRVk0Uf6",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/AeiRVk0Uf6",
+  "notes": "新增专栏：搜索页第四个「专栏」页签、专栏详情页（封面/作者/点赞投币收藏/正文分段、可复制全文），链接里 /read/cv 号直接打开专栏（不再提示不支持）。修缺陷：收藏夹、收藏夹内容、稍后再看、追番、关注五个列表在未登录或出错时不再静默成空列表，改为明确提示；热搜接口失败时不再空白，给出可搜索提示",
   "updated": "2026-12-08"
 }
