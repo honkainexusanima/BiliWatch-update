@@ -1,11 +1,11 @@
 {
-  "versionCode": 38,
-  "versionName": "2.9.8",
-  "apkUrl": "https://aka.doubaocdn.com/s/O3Vy2qEmfk",
+  "versionCode": 39,
+  "versionName": "2.9.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/KQ5IFQCnfn",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/O3Vy2qEmfk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/KQ5IFQCnfn",
   "size": 188995,
-  "sha256": "99e40893f5531ec47e59c396805d82f8353984b23b0dea065debbc5bf412cab7",
-  "notes": "菜单按 发现/内容/我的/工具 四类整理，改为参考端的圆形图标磁贴两列布局；我的页与设置页改为图标行（左图标+标题副标题+右箭头）。",
+  "sha256": "60e13de4240b69e5c396324eaa061084ef08145fe30e4f19a216094d282b5c4e",
+  "notes": "动态支持互动抽奖：动态详情显示奖品、参与人数、开奖时间与中奖名单，可一键转发参与；动态列表加「抽奖」标签。",
   "updated": "2026-12-08"
 }
