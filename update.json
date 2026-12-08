@@ -1,10 +1,10 @@
 {
-  "versionCode": 48,
-  "versionName": "2.9.18",
+  "versionCode": 49,
+  "versionName": "2.9.19",
   "size": 176707,
-  "sha256": "a83c2f177240e60e4e8f8941dfe16fe14ac55d8079a2dce0172b11b311b0f649",
-  "apkUrl": "https://aka.doubaocdn.com/s/TS8YEHzi70",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/TS8YEHzi70",
-  "notes": "合并重复页面：删除观看历史页（改走列表页 history 模式，支持分页）、删除创作中心页（并入 UP 空间页，数据更全）、删除界面预览页（设置页已内置界面/字体滑块）；菜单工具区重排",
+  "sha256": "36bca184607cc96a3c14a8626a95189ee86da47ef23022ae630fe89bee0f4333",
+  "apkUrl": "https://aka.doubaocdn.com/s/ExbL474JmI",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/ExbL474JmI",
+  "notes": "视频缓冲时显示实时网速：缓冲提示改为「缓冲 x% · 1.2 MB/s」，每 0.7 秒按进程累计接收字节采样，B/s、KB/s、MB/s 自动切换，缓冲结束或退出即停",
   "updated": "2026-12-08"
 }
