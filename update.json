@@ -1,11 +1,11 @@
 {
-  "versionCode": 34,
-  "versionName": "2.9.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/zU2mVk4I93",
+  "versionCode": 35,
+  "versionName": "2.9.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/b5c1Nogkhg",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/zU2mVk4I93",
-  "size": 168515,
-  "sha256": "d0147c5dfe54527a10a1ee27f77e51ab8cb26aafa4e85d31654df7fc39882805",
-  "notes": "设置里界面大小与字体大小拆成两行，字体可单独调；改完立刻生效，不用重开应用。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/b5c1Nogkhg",
+  "size": 180803,
+  "sha256": "14d6d8f703c20857370409135f50b9970cdf174fc386576b2e69115ce42018b7",
+  "notes": "新增番剧时间表、UP主页、合集系列、全屏看图、隐私锁、主题色，弹幕可发送，可一键三连。",
   "updated": "2026-12-08"
 }
