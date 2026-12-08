@@ -1,10 +1,10 @@
 {
-  "versionCode": 55,
-  "versionName": "2.9.25",
-  "size": 184899,
-  "sha256": "0a60378df4c13922d3ce5bdaa8a58da65436b6706c043eddcf2700d7159b3d2c",
-  "apkUrl": "https://aka.doubaocdn.com/s/2g2dQknhCQ",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/2g2dQknhCQ",
-  "notes": "正文文字可长按选中并复制：长按任意正文（标题、简介、动态文字、私信气泡、统计数字等）弹出可滚动面板，点击“复制全文”写入剪贴板，面板内还能二次长按精确选中；按钮、磁贴、标签页、返回箭头等具有点击功能的文字不触发长按",
+  "versionCode": 56,
+  "versionName": "2.9.26",
+  "size": 180803,
+  "sha256": "2232fd79c42d2ce26f1e907530a67702ad0aac764c10e5a7100622f71758f979",
+  "apkUrl": "https://aka.doubaocdn.com/s/D45b9TXAS9",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/D45b9TXAS9",
+  "notes": "功能交叉页合并：热搜榜并入搜索页（最近搜索 + 30 条带序号榜单），崩溃记录并入关于页（最近 3 条可点开看栈并清空），账号数据并入我的账号页（等级经验、硬币、粉丝、资料与切号备份同页）；删除 HotSearchActivity、CatchActivity、AccountActivity，菜单去掉重复的热搜榜入口",
   "updated": "2026-12-08"
 }
