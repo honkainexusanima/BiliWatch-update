@@ -1,10 +1,10 @@
 {
-  "versionCode": 50,
-  "versionName": "2.9.20",
-  "size": 180803,
-  "sha256": "e33e898f0174b80482ebfed81e2a1c0e235c9b9915c3c203819597d27c78c07e",
-  "apkUrl": "https://aka.doubaocdn.com/s/VVkkK8uCmb",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/VVkkK8uCmb",
-  "notes": "新增每日经验工具（菜单 我的-每日经验）：对已登录全部账号依次执行登录/观看/分享任务并领取，逐账号显示经验增量；投币默认关闭，开启后每账号最多投 5 枚，跑完自动恢复原当前账号",
+  "versionCode": 51,
+  "versionName": "2.9.21",
+  "size": 176707,
+  "sha256": "6d580dd4c76da8c77b5b4c4100c32e4ccaf481a71256e7527981be9aa979d893",
+  "apkUrl": "https://aka.doubaocdn.com/s/xdi1DmuYEi",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/xdi1DmuYEi",
+  "notes": "删除计算器功能（页面、入口与清单项一并移除）；工具区重排为：创作中心/离线缓存、回声洞/崩溃记录、搜索/热搜榜、设置/关于",
   "updated": "2026-12-08"
 }
