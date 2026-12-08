@@ -1,10 +1,10 @@
 {
-  "versionCode": 45,
-  "versionName": "2.9.15",
-  "size": 168515,
-  "sha256": "90213e8aa19377d686e8ea10f104f11a068363bd804855292fd33818fd0f48cc",
-  "apkUrl": "https://aka.doubaocdn.com/s/cfAgaeVBMX",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/cfAgaeVBMX",
-  "notes": "短视频改为竖屏播放：从短视频列表点进直接进入沉浸式竖屏，右侧赞/评/详动作栏、底部标题条，上滑下一条、下滑上一条，竖屏自动隐藏弹幕与顶部栏",
+  "versionCode": 46,
+  "versionName": "2.9.16",
+  "size": 176707,
+  "sha256": "7d22a9020ddb0a505a1e6fbc41d3807a0c2fb2841f248e4ea9a2128f5c958b49",
+  "apkUrl": "https://aka.doubaocdn.com/s/CgkGY0dI8j",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/CgkGY0dI8j",
+  "notes": "设置与界面预览全部改为无级调节：滑动条+数值输入双向联动（倍速0.5-3.0、跳过片头片尾0-60秒、弹幕行数/速度/不透明度/字号、界面大小60-140%、字体70-180%、界面边距0-12%）；新增账号数据页（等级经验/硬币/B币/粉丝关注/会员/签名生日）与勋章墙页",
   "updated": "2026-12-08"
 }
