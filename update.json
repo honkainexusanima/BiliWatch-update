@@ -1,11 +1,11 @@
 {
-  "versionCode": 40,
-  "versionName": "2.9.10",
-  "apkUrl": "https://aka.doubaocdn.com/s/r8BP8Ux2j5",
+  "versionCode": 41,
+  "versionName": "2.9.11",
+  "apkUrl": "https://aka.doubaocdn.com/s/VUK3F246wX",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/r8BP8Ux2j5",
-  "size": 152131,
-  "sha256": "faf3d542df5b4af6a4d9a84d40cceeffe6f024a92f78b03babcec97df35031b3",
-  "notes": "压缩存储：开启 R8 代码缩减/混淆与类名重打包，去掉调试信息，dex 最大压缩；体积从 185KB 降到 148KB，功能全部保留。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/VUK3F246wX",
+  "size": 156227,
+  "sha256": "dba27659a9a20e911c17935a5263761c4f6b0a8d5abd54634fbe498736493afa",
+  "notes": "互动视频：识别 is_stein_gate 视频，读取剧情图 graph_version 与节点选项，底部弹出「互动 · 节点名」选项卡，点击即跳到对应分支 cid 继续播放；选项可见时自动隐藏播放控件，点 × 可收起。",
   "updated": "2026-12-08"
 }
