@@ -1,11 +1,11 @@
 {
-  "versionCode": 39,
-  "versionName": "2.9.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/KQ5IFQCnfn",
+  "versionCode": 40,
+  "versionName": "2.9.10",
+  "apkUrl": "https://aka.doubaocdn.com/s/r8BP8Ux2j5",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/KQ5IFQCnfn",
-  "size": 188995,
-  "sha256": "60e13de4240b69e5c396324eaa061084ef08145fe30e4f19a216094d282b5c4e",
-  "notes": "动态支持互动抽奖：动态详情显示奖品、参与人数、开奖时间与中奖名单，可一键转发参与；动态列表加「抽奖」标签。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/r8BP8Ux2j5",
+  "size": 152131,
+  "sha256": "faf3d542df5b4af6a4d9a84d40cceeffe6f024a92f78b03babcec97df35031b3",
+  "notes": "压缩存储：开启 R8 代码缩减/混淆与类名重打包，去掉调试信息，dex 最大压缩；体积从 185KB 降到 148KB，功能全部保留。",
   "updated": "2026-12-08"
 }
