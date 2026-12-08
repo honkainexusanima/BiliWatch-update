@@ -1,11 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "2.8.1",
-  "apkUrl": "https://aka.doubaocdn.com/s/KVyqidi43v",
+  "versionCode": 30,
+  "versionName": "2.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/CpsvT9NWh0",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/KVyqidi43v",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/CpsvT9NWh0",
   "size": 156227,
-  "sha256": "7749ed19f80185fc029f0906cc44579d6fe0d90587879f06211298b63a350aeb",
-  "notes": "修播放器问题：拖动进度按 Range 只取目标段（不再从头跳过）、播放前进后自动收起缓冲提示、切换失败自动回到可用档、下载先写 .part 成功才改名避免留下坏片、下载名带 aid 防重名。",
+  "sha256": "a13235f8ba935e370c0c431d4cdf7601872a0cb64048901670d8e8c08cf46e2b",
+  "notes": "缓存自动清理：递归统计/清理缓存目录（含图片缓存），启动按 3 天或 300MB/500MB/1GB 阈值清理最旧文件，自动清掉下载目录里超过 1 天的 .part 残片，设置页可一键立即清理并显示释放大小。",
   "updated": "2026-12-08"
 }
