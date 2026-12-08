@@ -1,11 +1,11 @@
 {
-  "versionCode": 41,
-  "versionName": "2.9.11",
-  "apkUrl": "https://aka.doubaocdn.com/s/VUK3F246wX",
+  "versionCode": 42,
+  "versionName": "2.9.12",
+  "apkUrl": "https://aka.doubaocdn.com/s/aXaIPg0L12",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/VUK3F246wX",
-  "size": 156227,
-  "sha256": "dba27659a9a20e911c17935a5263761c4f6b0a8d5abd54634fbe498736493afa",
-  "notes": "互动视频：识别 is_stein_gate 视频，读取剧情图 graph_version 与节点选项，底部弹出「互动 · 节点名」选项卡，点击即跳到对应分支 cid 继续播放；选项可见时自动隐藏播放控件，点 × 可收起。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/aXaIPg0L12",
+  "size": 160323,
+  "sha256": "d4991f180f20d2240271108b81f402861895100955dabd086165909f8574fd23",
+  "notes": "补齐母软件工具页：计算器（表达式求值/小数位设置/长按 C 清空，实测 12×3=36）、回声洞（本地匿名树洞，页内写作模式，可长按删除，支持外部文本分享写入）、界面预览（示例卡片 + 界面/字体档位切换即时生效）。菜单工具区重排为四组磁贴。",
   "updated": "2026-12-08"
 }
