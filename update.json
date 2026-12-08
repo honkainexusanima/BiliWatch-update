@@ -1,10 +1,10 @@
 {
-  "versionCode": 46,
-  "versionName": "2.9.16",
-  "size": 176707,
-  "sha256": "7d22a9020ddb0a505a1e6fbc41d3807a0c2fb2841f248e4ea9a2128f5c958b49",
-  "apkUrl": "https://aka.doubaocdn.com/s/CgkGY0dI8j",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/CgkGY0dI8j",
-  "notes": "设置与界面预览全部改为无级调节：滑动条+数值输入双向联动（倍速0.5-3.0、跳过片头片尾0-60秒、弹幕行数/速度/不透明度/字号、界面大小60-140%、字体70-180%、界面边距0-12%）；新增账号数据页（等级经验/硬币/B币/粉丝关注/会员/签名生日）与勋章墙页",
+  "versionCode": 47,
+  "versionName": "2.9.17",
+  "size": 180803,
+  "sha256": "e776cf9d1c6723acadf91b6f5cf609a91f3a6c6c896fb094a6793b3e5c2e45ed",
+  "apkUrl": "https://aka.doubaocdn.com/s/s50IoUyhKn",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/s50IoUyhKn",
+  "notes": "菜单磁贴与设置行图标全部改为自绘矢量图标（房子/火/柱状图/放大镜/闪电/人+/日历/广播/星/胶片/气泡/人群/时钟/书签/心/人形/笔/下载/计算器/月/眼睛/滑块/徽章/警告/卡片/二维码/垃圾桶/锁/调色板/网格/字体/链接/刷新），竖屏播放页赞/评/详改心形/气泡/信息图标",
   "updated": "2026-12-08"
 }
