@@ -1,11 +1,11 @@
 {
-  "versionCode": 35,
-  "versionName": "2.9.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/b5c1Nogkhg",
+  "versionCode": 36,
+  "versionName": "2.9.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/vvyCH9kNHv",
   "apkUrlGithub": "",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/b5c1Nogkhg",
-  "size": 180803,
-  "sha256": "14d6d8f703c20857370409135f50b9970cdf174fc386576b2e69115ce42018b7",
-  "notes": "新增番剧时间表、UP主页、合集系列、全屏看图、隐私锁、主题色，弹幕可发送，可一键三连。",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/vvyCH9kNHv",
+  "size": 184899,
+  "sha256": "053249bc2f86413aee65441f90a9da18cf11cd1f141703f7021970092bae8fd4",
+  "notes": "登录页重做：登录态自检、二维码倒计时自动换码、粘贴登录信息登录、退出登录、登录信息导出。",
   "updated": "2026-12-08"
 }
