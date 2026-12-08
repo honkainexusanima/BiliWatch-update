@@ -1,10 +1,20 @@
 {
-  "versionCode": 63,
-  "versionName": "2.9.33",
-  "size": 188995,
-  "sha256": "b399e37c74fccd9b4504c391fad190254aad529083f9c0cfc6341c0c40777fbc",
-  "apkUrl": "https://aka.doubaocdn.com/s/g8a8YqaFKW",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/AzmVqxNap0",
-  "notes": "设置页按类别分页签（播放/弹幕/界面/账号/评论/网络/其他），顶栏搜索可实时过滤设置项",
-  "updated": "2026-12-09"
+  "versionCode": 64,
+  "versionName": "2.9.34",
+  "size": 193091,
+  "sha256": "9d2340c30eef40da6a35587f380d6439dc7672d6bab3451f879021df000ca55c",
+  "apkUrl": "https://aka.doubaocdn.com/s/5jXrdZc6NE",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/kN3Us1yblB",
+  "notes": "新增扫码登录扩展包：一台手表生成登录码，另一台扫一扫/手动输入即登录；设置-账号页可直接进入",
+  "updated": "2026-12-09",
+  "extension": {
+    "name": "扫码登录扩展",
+    "package": "com.bili.watch.scan",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "size": 53745,
+    "sha256": "ac450f10e3d2ede0bb35bb262ac5162eb4753ff67d60d23f30a888ad44402be1",
+    "apkUrl": "https://aka.doubaocdn.com/s/V2y4KzD2Tm",
+    "apkUrlDoubao": "https://aka.doubaocdn.com/s/31aQNyYuod"
+  }
 }
