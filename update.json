@@ -1,9 +1,9 @@
 {
-  "versionCode": 113,
-  "versionName": "2.9.83",
+  "versionCode": 114,
+  "versionName": "2.9.84",
   "size": 234027,
-  "sha256": "ded1026e55a537b4364903713de5554cdba600442924a77fdbf1fbd5a82b6be8",
-  "apkUrl": "https://aka.doubaocdn.com/s/KKBipzGEdM",
-  "notes": "播放器补强：侧栏加定时关闭、画面模式（适应/拉伸/裁切）、稍后再看、点赞；顶栏常显时钟；可关闭播放常亮",
+  "sha256": "3aeddc3054c024350bd102b550641a7dcd53da21a0eef3f2f71176309d77ecf6",
+  "apkUrl": "https://aka.doubaocdn.com/s/lqYrMgGUzM",
+  "notes": "清晰度只列真实可用的档：详情页下载与播放先按 accept_quality 过滤，会员档及片源缺失档不再出现",
   "updated": "2026-12-09"
 }
