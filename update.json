@@ -1,10 +1,10 @@
 {
-  "versionCode": 75,
-  "versionName": "2.9.45",
+  "versionCode": 76,
+  "versionName": "2.9.46",
   "size": 209475,
-  "sha256": "d1dd674a4605c374128a5bc8edc75bf25bb8415e52efbd0faaafcc5940cb0a7a",
-  "apkUrl": "https://aka.doubaocdn.com/s/fE9DMy3YTT",
-  "notes": "视频详情页补：赞/币/藏状态回填、收藏评论转发数据、BV 号可复制、页内直接缓存并显示进度；离线列表显示清晰度、支持长按重命名/删除",
+  "sha256": "5019823c9012d794ed0095fb9477e783b9276a40ab1e40094d6d50e71a17d8d3",
+  "apkUrl": "https://aka.doubaocdn.com/s/UpiPbfH0n0",
+  "notes": "UP 主页新增合集/系列入口，长按关注可拉黑或取消拉黑；发动态支持 #话题# 插入、500 字校验与草稿自动保存",
   "updated": "2026-12-09",
   "extensions": [
     {
