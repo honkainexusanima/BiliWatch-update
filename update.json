@@ -1,10 +1,10 @@
 {
-  "versionCode": 99,
-  "versionName": "2.9.69",
+  "versionCode": 100,
+  "versionName": "2.9.70",
   "size": 193067,
-  "sha256": "0a556df204d8d926a6fb4543cef01754ac16d8715561281d723db2d2da4951c3",
-  "apkUrl": "https://aka.doubaocdn.com/s/0BHTi5UC1j",
-  "notes": "字幕支持同时开两条对照（中英双行、时间轴独立）；默认自动挑中文+英文字幕显示，面板可关自动或手选并记住",
+  "sha256": "0f224a8dbbc56a0e1766de1eafe06f98a74f5d5483e27f4161e3112497411927",
+  "apkUrl": "https://aka.doubaocdn.com/s/nUfjnNZHDm",
+  "notes": "大跨度快进/快退只取目标段：松手才 seek、中转按 Range 取字节，断开旧连接并停掉整段缓存，被跳过区间不再下载",
   "updated": "2026-12-09",
   "extensions": [
     {
