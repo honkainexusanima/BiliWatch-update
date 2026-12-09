@@ -1,10 +1,10 @@
 {
-  "versionCode": 70,
-  "versionName": "2.9.40",
-  "size": 197187,
-  "sha256": "effbe985c5e0654e8afaa9dc7e5b309f0374fdf770f94763ef34836bd47190e7",
-  "apkUrl": "https://aka.doubaocdn.com/s/iC0dKqgk3b",
-  "notes": "小屏适配：列表底部让出导航栏安全区、磁贴与播放器控件收窄一档；新增仅音频模式（关画面省电听）与播放进度自动续播",
+  "versionCode": 71,
+  "versionName": "2.9.41",
+  "size": 201283,
+  "sha256": "ed47146cf9c08fca4c3bfb96f83175c026337af4b4a1443fd8636635c7bc79ca",
+  "apkUrl": "https://aka.doubaocdn.com/s/IT5W9qe7vz",
+  "notes": "补齐参考端功能位：投币记录、计算器、个性签名编辑三个新页面，入口并入菜单",
   "updated": "2026-12-09",
   "extensions": [
     {
