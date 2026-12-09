@@ -1,10 +1,10 @@
 {
-  "versionCode": 74,
-  "versionName": "2.9.44",
-  "size": 205379,
-  "sha256": "16d190b16e94f1a86ff294da7a0b0cabf59e8b0d60dd4cbf627440eec1ab548c",
-  "apkUrl": "https://aka.doubaocdn.com/s/USmf5bERB7",
-  "notes": "存储策略收口：图片缓存 ≤24MB、播放缓存 ≤240MB、临时文件留 7 天、播放进度只留最近 40 条，超限按最久未用先删",
+  "versionCode": 75,
+  "versionName": "2.9.45",
+  "size": 209475,
+  "sha256": "d1dd674a4605c374128a5bc8edc75bf25bb8415e52efbd0faaafcc5940cb0a7a",
+  "apkUrl": "https://aka.doubaocdn.com/s/fE9DMy3YTT",
+  "notes": "视频详情页补：赞/币/藏状态回填、收藏评论转发数据、BV 号可复制、页内直接缓存并显示进度；离线列表显示清晰度、支持长按重命名/删除",
   "updated": "2026-12-09",
   "extensions": [
     {
