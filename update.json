@@ -1,10 +1,10 @@
 {
-  "versionCode": 96,
-  "versionName": "2.9.66",
+  "versionCode": 97,
+  "versionName": "2.9.67",
   "size": 188971,
-  "sha256": "fb6d406e80f43faffd22bdda3e99adc37b97162b7924a76ff6b99660a4f40903",
-  "apkUrl": "https://aka.doubaocdn.com/s/v5VrM8bLsV",
-  "notes": "删掉四块无用功能：短视频（实为热门推荐流，与热门重复）、每日经验、勋章墙、投币记录；相关磁贴/清单注册/接口一并清除",
+  "sha256": "5e1fc1b4cfa14b4663f6dca3fbffabf6dfd6d2da4c401898c186f4766acfdf89",
+  "apkUrl": "https://aka.doubaocdn.com/s/NeTvG3scIC",
+  "notes": "播放页右侧加常驻侧栏：弹幕开关/发弹幕/听视频挪出底部进度条；新增字幕（CC/AI 多语言，按进度自动跟随，长按可选字号）",
   "updated": "2026-12-09",
   "extensions": [
     {
