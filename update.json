@@ -1,10 +1,10 @@
 {
-  "versionCode": 95,
-  "versionName": "2.9.65",
-  "size": 193067,
-  "sha256": "b748cd4154d8da28c9782d8608e72e3d0ec01b6272884c63696176f5486b22cb",
-  "apkUrl": "https://aka.doubaocdn.com/s/2ybFUBDPWN",
-  "notes": "UP 主投稿支持最新/最热/收藏多三档排序；专栏正文新增字号小中大切换",
+  "versionCode": 96,
+  "versionName": "2.9.66",
+  "size": 188971,
+  "sha256": "fb6d406e80f43faffd22bdda3e99adc37b97162b7924a76ff6b99660a4f40903",
+  "apkUrl": "https://aka.doubaocdn.com/s/v5VrM8bLsV",
+  "notes": "删掉四块无用功能：短视频（实为热门推荐流，与热门重复）、每日经验、勋章墙、投币记录；相关磁贴/清单注册/接口一并清除",
   "updated": "2026-12-09",
   "extensions": [
     {
