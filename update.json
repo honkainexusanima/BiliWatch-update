@@ -1,10 +1,10 @@
 {
-  "versionCode": 71,
-  "versionName": "2.9.41",
+  "versionCode": 72,
+  "versionName": "2.9.42",
   "size": 201283,
-  "sha256": "ed47146cf9c08fca4c3bfb96f83175c026337af4b4a1443fd8636635c7bc79ca",
-  "apkUrl": "https://aka.doubaocdn.com/s/IT5W9qe7vz",
-  "notes": "补齐参考端功能位：投币记录、计算器、个性签名编辑三个新页面，入口并入菜单",
+  "sha256": "0c63cdb86388877702c00a652fde8fd58b8dda90560375b807c3ac28b11e50a0",
+  "apkUrl": "https://aka.doubaocdn.com/s/krbGY1nnSx",
+  "notes": "新增播放队列页（点选跳播、删单条、清空）；播放页长按清晰度可手动切备用线路",
   "updated": "2026-12-09",
   "extensions": [
     {
