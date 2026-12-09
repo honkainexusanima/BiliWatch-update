@@ -1,10 +1,10 @@
 {
-  "versionCode": 81,
-  "versionName": "2.9.51",
-  "size": 213571,
-  "sha256": "b15198106694c12cc42d17e234f996880babfc062297abfb3f6fb3bec0a77139",
-  "apkUrl": "https://aka.doubaocdn.com/s/jbDRwLiGXQ",
-  "notes": "移除计算器页面与入口；菜单工具组补上黑名单入口",
+  "versionCode": 82,
+  "versionName": "2.9.52",
+  "size": 217667,
+  "sha256": "1cf1463a041533b1835d8a01d158c17dd373da316f4e2b233d9b3e623a836473",
+  "apkUrl": "https://aka.doubaocdn.com/s/Y4PRlV62c1",
+  "notes": "新增个人资料页（改昵称/换头像/签名/刷新）；新增关注的主播直播列表",
   "updated": "2026-12-09",
   "extensions": [
     {
