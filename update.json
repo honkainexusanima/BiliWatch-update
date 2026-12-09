@@ -1,10 +1,10 @@
 {
-  "versionCode": 92,
-  "versionName": "2.9.62",
-  "size": 188971,
-  "sha256": "9e53c5978548e6510545e3b701c866fe793a2817dd2d22f523e75772740d165e",
-  "apkUrl": "https://aka.doubaocdn.com/s/zFlnLr094g",
-  "notes": "打包改用 zopfli 极限压缩，整包 201KB → 189KB，功能不变；旧版本日志再裁一档",
+  "versionCode": 93,
+  "versionName": "2.9.63",
+  "size": 193067,
+  "sha256": "0c7d15edf40ca99067e0787810c8139bc8a9dd523961d0fbf1b33226dca0a1d3",
+  "apkUrl": "https://aka.doubaocdn.com/s/ViIfE1D7Zl",
+  "notes": "修三处竞态：排行榜/直播分区切换时旧请求回包串列表、分区切换不清空上一批房间；直播弹幕重复内容不再重绘",
   "updated": "2026-12-09",
   "extensions": [
     {
