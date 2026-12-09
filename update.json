@@ -1,10 +1,10 @@
 {
-  "versionCode": 93,
-  "versionName": "2.9.63",
+  "versionCode": 94,
+  "versionName": "2.9.64",
   "size": 193067,
-  "sha256": "0c7d15edf40ca99067e0787810c8139bc8a9dd523961d0fbf1b33226dca0a1d3",
-  "apkUrl": "https://aka.doubaocdn.com/s/ViIfE1D7Zl",
-  "notes": "修三处竞态：排行榜/直播分区切换时旧请求回包串列表、分区切换不清空上一批房间；直播弹幕重复内容不再重绘",
+  "sha256": "cf7c398fcbf402cb2e473172506b6f3afc437e7d320f9526c1ff197202f8194e",
+  "apkUrl": "https://aka.doubaocdn.com/s/IpxNnBqmvY",
+  "notes": "收藏夹内长按可取消收藏或移入其他收藏夹；历史按今天/昨天/本周/更早分段；稍后再看补上播放全部",
   "updated": "2026-12-09",
   "extensions": [
     {
