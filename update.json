@@ -1,10 +1,10 @@
 {
-  "versionCode": 97,
-  "versionName": "2.9.67",
+  "versionCode": 98,
+  "versionName": "2.9.68",
   "size": 188971,
-  "sha256": "5e1fc1b4cfa14b4663f6dca3fbffabf6dfd6d2da4c401898c186f4766acfdf89",
-  "apkUrl": "https://aka.doubaocdn.com/s/NeTvG3scIC",
-  "notes": "播放页右侧加常驻侧栏：弹幕开关/发弹幕/听视频挪出底部进度条；新增字幕（CC/AI 多语言，按进度自动跟随，长按可选字号）",
+  "sha256": "624c9f377fcfd7e28c9311c309e295e5da811a8f2e0162116618410fadfa4e0c",
+  "apkUrl": "https://aka.doubaocdn.com/s/0DtK5ihsXF",
+  "notes": "播放页新增 A-B 复读（长按按字幕句循环）、锁定防误触、播完自动连播下一条",
   "updated": "2026-12-09",
   "extensions": [
     {
