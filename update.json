@@ -1,10 +1,10 @@
 {
-  "versionCode": 77,
-  "versionName": "2.9.47",
-  "size": 209475,
-  "sha256": "a8194e211884e70097ef3099eef70c6e25b2ecc904d7910a0f3cc13a97672434",
-  "apkUrl": "https://aka.doubaocdn.com/s/lsbhBcSZ4N",
-  "notes": "搜索历史可长按单删；稍后再看长按可移出列表；追番/追剧长按可取消追番",
+  "versionCode": 78,
+  "versionName": "2.9.48",
+  "size": 213571,
+  "sha256": "b9f584c93e8fdf0f1418084f4f92a04d42f7547d478e8846884eea1675c02e30",
+  "apkUrl": "https://aka.doubaocdn.com/s/3DnfzUMKSd",
+  "notes": "菜单改三列磁贴适配小屏；新增手势设置（双击动作/控制栏隐藏时长/滑动灵敏度）；收藏夹可长按删除；主题色增至六种",
   "updated": "2026-12-09",
   "extensions": [
     {
