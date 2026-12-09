@@ -1,9 +1,9 @@
 {
-  "versionCode": 104,
-  "versionName": "2.9.74",
-  "size": 225835,
-  "sha256": "d6f552c417290a4d6d143137bec3f2c118c8a3e99801723028c10bc1b86cd236",
-  "apkUrl": "https://aka.doubaocdn.com/s/RrU4t4z6jM",
-  "notes": "新增可选「退出即删缓存」：退出播放页先停掉该视频后台缓存，再删掉它所有清晰度的 v_ 缓存与 .part；默认关",
+  "versionCode": 105,
+  "versionName": "2.9.75",
+  "size": 229931,
+  "sha256": "4ab848fcab256be1eea75f3d32416cf6056e8fbf8feeef29369ff41c7402328d",
+  "apkUrl": "https://aka.doubaocdn.com/s/KMAsiQEtqL",
+  "notes": "对照 Re-BiliTerminal / BiliTerminal-RE 补三件：点弹幕空降到该弹幕时间点；长按进度时间输入 90 / 1:30 / 01:02:03 跳转；进度条上方按弹幕疏密画高能带，并新增字幕校准 ±10 秒",
   "updated": "2026-12-09"
 }
