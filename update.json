@@ -1,9 +1,9 @@
 {
-  "versionCode": 110,
-  "versionName": "2.9.80",
+  "versionCode": 111,
+  "versionName": "2.9.81",
   "size": 234027,
-  "sha256": "f20a9a2183e3e1b67606a9e0721efcf71d57422bf0ff233aa44864855c314652",
-  "apkUrl": "https://aka.doubaocdn.com/s/M6AukWNL9U",
-  "notes": "播放器：弹幕合并重复 / 强制滚动 / 屏蔽词变体归一，长按倍速率 2–4× 可选；首页：顶栏电量、卡片长按菜单、推荐流滑到底自动续页",
+  "sha256": "d7a3480cdeffa1f338d11e1ef7256997c59a1c7fee0a7271e61f90a9d98965c4",
+  "apkUrl": "https://aka.doubaocdn.com/s/56LUe20mNS",
+  "notes": "设置补真生效项：启动即听视频、弹幕显示区域 30–80%、弹幕时间偏移 ±3 秒、24 小时制、列表显示封面、首页默认页签；详情页评论排序读取热评开关",
   "updated": "2026-12-09"
 }
