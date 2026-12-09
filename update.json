@@ -1,10 +1,10 @@
 {
-  "versionCode": 94,
-  "versionName": "2.9.64",
+  "versionCode": 95,
+  "versionName": "2.9.65",
   "size": 193067,
-  "sha256": "cf7c398fcbf402cb2e473172506b6f3afc437e7d320f9526c1ff197202f8194e",
-  "apkUrl": "https://aka.doubaocdn.com/s/IpxNnBqmvY",
-  "notes": "收藏夹内长按可取消收藏或移入其他收藏夹；历史按今天/昨天/本周/更早分段；稍后再看补上播放全部",
+  "sha256": "b748cd4154d8da28c9782d8608e72e3d0ec01b6272884c63696176f5486b22cb",
+  "apkUrl": "https://aka.doubaocdn.com/s/2ybFUBDPWN",
+  "notes": "UP 主投稿支持最新/最热/收藏多三档排序；专栏正文新增字号小中大切换",
   "updated": "2026-12-09",
   "extensions": [
     {
