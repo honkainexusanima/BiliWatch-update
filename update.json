@@ -1,10 +1,10 @@
 {
-  "versionCode": 78,
-  "versionName": "2.9.48",
+  "versionCode": 79,
+  "versionName": "2.9.49",
   "size": 213571,
-  "sha256": "b9f584c93e8fdf0f1418084f4f92a04d42f7547d478e8846884eea1675c02e30",
-  "apkUrl": "https://aka.doubaocdn.com/s/3DnfzUMKSd",
-  "notes": "菜单改三列磁贴适配小屏；新增手势设置（双击动作/控制栏隐藏时长/滑动灵敏度）；收藏夹可长按删除；主题色增至六种",
+  "sha256": "8e6ca5627c7a90a7879c063b0f64fd9de0bd732bdc81226e66d540af32413fdc",
+  "apkUrl": "https://aka.doubaocdn.com/s/BzDCMMu17j",
+  "notes": "新增黑名单管理（列表+解除）；收藏夹内视频长按可取消收藏或移入其他收藏夹；收藏夹列表可新建",
   "updated": "2026-12-09",
   "extensions": [
     {
