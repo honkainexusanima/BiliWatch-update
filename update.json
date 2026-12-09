@@ -1,10 +1,10 @@
 {
-  "versionCode": 84,
-  "versionName": "2.9.54",
+  "versionCode": 85,
+  "versionName": "2.9.55",
   "size": 197187,
-  "sha256": "aee68e9341cb174f1e9bcf703266a39592fb68f076f4f1f20a8542f0ee8aeb12",
-  "apkUrl": "https://aka.doubaocdn.com/s/BiY5ao1R86",
-  "notes": "收紧混淆保留规则并合并接口，dex 从 448KB 降到 371KB，安装包 213KB 降到 193KB",
+  "sha256": "43893a4637063b0d52354536d3cfc04001cb7c122b8cfc8dca3503b1149c294b",
+  "apkUrl": "https://aka.doubaocdn.com/s/qYQqJX5LrZ",
+  "notes": "稍后再看可一键清空；收藏夹内可播放全部直进播放队列",
   "updated": "2026-12-09",
   "extensions": [
     {
