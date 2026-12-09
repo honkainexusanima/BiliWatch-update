@@ -1,9 +1,9 @@
 {
-  "versionCode": 105,
-  "versionName": "2.9.75",
-  "size": 229931,
-  "sha256": "4ab848fcab256be1eea75f3d32416cf6056e8fbf8feeef29369ff41c7402328d",
-  "apkUrl": "https://aka.doubaocdn.com/s/KMAsiQEtqL",
-  "notes": "对照 Re-BiliTerminal / BiliTerminal-RE 补三件：点弹幕空降到该弹幕时间点；长按进度时间输入 90 / 1:30 / 01:02:03 跳转；进度条上方按弹幕疏密画高能带，并新增字幕校准 ±10 秒",
+  "versionCode": 106,
+  "versionName": "2.9.76",
+  "size": 234027,
+  "sha256": "3ace2b40319bc122c453471e007834b571829dc5c17db61966cff794d18d83a3",
+  "apkUrl": "https://aka.doubaocdn.com/s/BDBqODXjEG",
+  "notes": "视频详情页改成左右滑四页：详情与操作 / 评论（排序、精简、折叠、楼中楼、头像进主页）/ 推荐 / UP 主；播放支持 1080P+ 与 4K",
   "updated": "2026-12-09"
 }
