@@ -1,10 +1,10 @@
 {
-  "versionCode": 79,
-  "versionName": "2.9.49",
+  "versionCode": 80,
+  "versionName": "2.9.50",
   "size": 213571,
-  "sha256": "8e6ca5627c7a90a7879c063b0f64fd9de0bd732bdc81226e66d540af32413fdc",
-  "apkUrl": "https://aka.doubaocdn.com/s/BzDCMMu17j",
-  "notes": "新增黑名单管理（列表+解除）；收藏夹内视频长按可取消收藏或移入其他收藏夹；收藏夹列表可新建",
+  "sha256": "a7775ea590ebabeccb0809398fcde3538df058c67f0fb2362f22065c31c037cf",
+  "apkUrl": "https://aka.doubaocdn.com/s/2BfCg6U9nb",
+  "notes": "单字按钮全部换成矢量图标：播放器听/镜/存/弹/发/音/画、列表删/图、菜单列/币/签/教/黑",
   "updated": "2026-12-09",
   "extensions": [
     {
