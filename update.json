@@ -1,9 +1,9 @@
 {
-  "versionCode": 106,
-  "versionName": "2.9.76",
-  "size": 234027,
-  "sha256": "3ace2b40319bc122c453471e007834b571829dc5c17db61966cff794d18d83a3",
-  "apkUrl": "https://aka.doubaocdn.com/s/BDBqODXjEG",
-  "notes": "视频详情页改成左右滑四页：详情与操作 / 评论（排序、精简、折叠、楼中楼、头像进主页）/ 推荐 / UP 主；播放支持 1080P+ 与 4K",
+  "versionCode": 107,
+  "versionName": "2.9.77",
+  "size": 229931,
+  "sha256": "d28a917bd54ee819214bd5c081f452b70d9e7d6be0fb5526cedfdc01c96faf30",
+  "apkUrl": "https://aka.doubaocdn.com/s/u4R8dbjrP3",
+  "notes": "瘦身版：移除使用说明页及入口、更新日志精简、重压缩迭代提高；功能不变，包体 234,027 → 229,931 字节",
   "updated": "2026-12-09"
 }
