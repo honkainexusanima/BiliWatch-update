@@ -1,10 +1,10 @@
 {
-  "versionCode": 88,
-  "versionName": "2.9.58",
+  "versionCode": 89,
+  "versionName": "2.9.59",
   "size": 201283,
-  "sha256": "1854c882db801802755022b9c3acd9b307b412fe18e80dbb069c056ac68817ed",
-  "apkUrl": "https://aka.doubaocdn.com/s/UcNDLUbRAX",
-  "notes": "收藏夹新增批量管理（多选移入/移除）；播放器新增定时关闭",
+  "sha256": "b4d606b11fc1724e95475958ddf0045a55d99682619a9018db59c02398e7fbfe",
+  "apkUrl": "https://aka.doubaocdn.com/s/N6CrPb3F78",
+  "notes": "直播间可发弹幕（20 字内）；私信列表长按删除会话入口",
   "updated": "2026-12-09",
   "extensions": [
     {
