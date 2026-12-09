@@ -1,9 +1,9 @@
 {
-  "versionCode": 102,
-  "versionName": "2.9.72",
+  "versionCode": 103,
+  "versionName": "2.9.73",
   "size": 225835,
-  "sha256": "92b8e30ff13127802631a2da87a17c15fbba668a5a6202e62899deb8f2478b01",
-  "apkUrl": "https://aka.doubaocdn.com/s/flHpGrP6Ng",
-  "notes": "不再拿汉字当图标：菜单磁贴、播放页侧栏（弹幕/发弹幕/听视频/字幕/AB复读/锁）、主页与设置逐行配自绘矢量图标，新增签名/循环/开锁/退出/滑杆/速度表/投屏/代码/相机/服务器/铃铛等图形，未收录内容统一画通用滑杆图标",
+  "sha256": "ac0c2c8773787448bc8ad5a17740959f8f9c3b10f0eb9b15963ab2aebe934637",
+  "apkUrl": "https://aka.doubaocdn.com/s/LWV8JFtNy1",
+  "notes": "布局按表盘适配：圆屏/界面边距真正生效并让出弧边安全区，弹层同步内缩；界面缩放宽高共同决定，方形矮表自动再收一档；顶栏触摸高度加到 32dp",
   "updated": "2026-12-09"
 }
