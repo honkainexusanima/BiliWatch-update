@@ -1,9 +1,9 @@
 {
-  "versionCode": 112,
-  "versionName": "2.9.82",
+  "versionCode": 113,
+  "versionName": "2.9.83",
   "size": 234027,
-  "sha256": "6c59a9ad94b76a337afc97407f0ae292b12a2063aac3085d17afaa952493d2ef",
-  "apkUrl": "https://aka.doubaocdn.com/s/0BnnUQww8q",
-  "notes": "视频详情页直接下载：第二行「下载 / 分享 / 稍后再看 / 三连」，点下载在本页选清晰度即开始存本机并显示进度，无需进入播放页",
+  "sha256": "ded1026e55a537b4364903713de5554cdba600442924a77fdbf1fbd5a82b6be8",
+  "apkUrl": "https://aka.doubaocdn.com/s/KKBipzGEdM",
+  "notes": "播放器补强：侧栏加定时关闭、画面模式（适应/拉伸/裁切）、稍后再看、点赞；顶栏常显时钟；可关闭播放常亮",
   "updated": "2026-12-09"
 }
