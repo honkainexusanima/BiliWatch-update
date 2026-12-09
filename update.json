@@ -1,10 +1,10 @@
 {
-  "versionCode": 83,
-  "versionName": "2.9.53",
-  "size": 217667,
-  "sha256": "978b1cbd5eeee53217198dcb59576bb72aaed4e7d1fb02a99732c467dde569b6",
-  "apkUrl": "https://aka.doubaocdn.com/s/7Zw5LGunUa",
-  "notes": "设置新增下载组：仅 Wi-Fi 下载（移动网络直接拦截）、下载目录与占用/剩余空间、一键清空下载",
+  "versionCode": 84,
+  "versionName": "2.9.54",
+  "size": 197187,
+  "sha256": "aee68e9341cb174f1e9bcf703266a39592fb68f076f4f1f20a8542f0ee8aeb12",
+  "apkUrl": "https://aka.doubaocdn.com/s/BiY5ao1R86",
+  "notes": "收紧混淆保留规则并合并接口，dex 从 448KB 降到 371KB，安装包 213KB 降到 193KB",
   "updated": "2026-12-09",
   "extensions": [
     {
