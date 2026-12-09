@@ -1,10 +1,10 @@
 {
-  "versionCode": 98,
-  "versionName": "2.9.68",
-  "size": 188971,
-  "sha256": "624c9f377fcfd7e28c9311c309e295e5da811a8f2e0162116618410fadfa4e0c",
-  "apkUrl": "https://aka.doubaocdn.com/s/0DtK5ihsXF",
-  "notes": "播放页新增 A-B 复读（长按按字幕句循环）、锁定防误触、播完自动连播下一条",
+  "versionCode": 99,
+  "versionName": "2.9.69",
+  "size": 193067,
+  "sha256": "0a556df204d8d926a6fb4543cef01754ac16d8715561281d723db2d2da4951c3",
+  "apkUrl": "https://aka.doubaocdn.com/s/0BHTi5UC1j",
+  "notes": "字幕支持同时开两条对照（中英双行、时间轴独立）；默认自动挑中文+英文字幕显示，面板可关自动或手选并记住",
   "updated": "2026-12-09",
   "extensions": [
     {
