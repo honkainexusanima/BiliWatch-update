@@ -1,9 +1,9 @@
 {
-  "versionCode": 103,
-  "versionName": "2.9.73",
+  "versionCode": 104,
+  "versionName": "2.9.74",
   "size": 225835,
-  "sha256": "ac0c2c8773787448bc8ad5a17740959f8f9c3b10f0eb9b15963ab2aebe934637",
-  "apkUrl": "https://aka.doubaocdn.com/s/LWV8JFtNy1",
-  "notes": "布局按表盘适配：圆屏/界面边距真正生效并让出弧边安全区，弹层同步内缩；界面缩放宽高共同决定，方形矮表自动再收一档；顶栏触摸高度加到 32dp",
+  "sha256": "d6f552c417290a4d6d143137bec3f2c118c8a3e99801723028c10bc1b86cd236",
+  "apkUrl": "https://aka.doubaocdn.com/s/RrU4t4z6jM",
+  "notes": "新增可选「退出即删缓存」：退出播放页先停掉该视频后台缓存，再删掉它所有清晰度的 v_ 缓存与 .part；默认关",
   "updated": "2026-12-09"
 }
