@@ -1,10 +1,10 @@
 {
-  "versionCode": 87,
-  "versionName": "2.9.57",
-  "size": 197187,
-  "sha256": "8dc256d390bb742770245f075e73f3c2dbcb63f6d7e47bcfad5c9d9fa82931f1",
-  "apkUrl": "https://aka.doubaocdn.com/s/UJ3SJMvV0R",
-  "notes": "菜单新增排行榜入口；排行榜支持九个分区，前三名序号高亮",
+  "versionCode": 88,
+  "versionName": "2.9.58",
+  "size": 201283,
+  "sha256": "1854c882db801802755022b9c3acd9b307b412fe18e80dbb069c056ac68817ed",
+  "apkUrl": "https://aka.doubaocdn.com/s/UcNDLUbRAX",
+  "notes": "收藏夹新增批量管理（多选移入/移除）；播放器新增定时关闭",
   "updated": "2026-12-09",
   "extensions": [
     {
