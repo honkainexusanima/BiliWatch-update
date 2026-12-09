@@ -1,9 +1,9 @@
 {
-  "versionCode": 109,
-  "versionName": "2.9.79",
-  "size": 229931,
-  "sha256": "f3356e5d7ddcb68aceabe00dd983e1244ca0ecc035255376510c8fce2b974820",
-  "apkUrl": "https://aka.doubaocdn.com/s/xVjlYJGlTR",
-  "notes": "修弹幕不显示：弹幕接口返回裸 deflate 流却按 XML 解析导致 0 条，现先解压再解析；并统一弹幕层显隐，不再被缓冲恢复/听视频等永久隐藏",
+  "versionCode": 110,
+  "versionName": "2.9.80",
+  "size": 234027,
+  "sha256": "f20a9a2183e3e1b67606a9e0721efcf71d57422bf0ff233aa44864855c314652",
+  "apkUrl": "https://aka.doubaocdn.com/s/M6AukWNL9U",
+  "notes": "播放器：弹幕合并重复 / 强制滚动 / 屏蔽词变体归一，长按倍速率 2–4× 可选；首页：顶栏电量、卡片长按菜单、推荐流滑到底自动续页",
   "updated": "2026-12-09"
 }
