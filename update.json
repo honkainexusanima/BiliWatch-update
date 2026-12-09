@@ -1,10 +1,10 @@
 {
-  "versionCode": 82,
-  "versionName": "2.9.52",
+  "versionCode": 83,
+  "versionName": "2.9.53",
   "size": 217667,
-  "sha256": "1cf1463a041533b1835d8a01d158c17dd373da316f4e2b233d9b3e623a836473",
-  "apkUrl": "https://aka.doubaocdn.com/s/Y4PRlV62c1",
-  "notes": "新增个人资料页（改昵称/换头像/签名/刷新）；新增关注的主播直播列表",
+  "sha256": "978b1cbd5eeee53217198dcb59576bb72aaed4e7d1fb02a99732c467dde569b6",
+  "apkUrl": "https://aka.doubaocdn.com/s/7Zw5LGunUa",
+  "notes": "设置新增下载组：仅 Wi-Fi 下载（移动网络直接拦截）、下载目录与占用/剩余空间、一键清空下载",
   "updated": "2026-12-09",
   "extensions": [
     {
