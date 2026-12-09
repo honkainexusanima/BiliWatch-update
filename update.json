@@ -1,10 +1,10 @@
 {
-  "versionCode": 66,
-  "versionName": "2.9.36",
+  "versionCode": 67,
+  "versionName": "2.9.37",
   "size": 193091,
-  "sha256": "21e4352fff2d1a84050c231949f17a4e281bd4fba3db3873df7ca8562ca40e2a",
-  "apkUrl": "https://aka.doubaocdn.com/s/5H2x2wnIdQ",
-  "notes": "移除反馈助手组件：设置入口、扩展包与源码一并撤下",
+  "sha256": "34401cd43b6299c63c14dd981fea46ce96b098ec1b4b6392036844dcb75c46fe",
+  "apkUrl": "https://aka.doubaocdn.com/s/MhNLjmBW9k",
+  "notes": "无级倍速 0.01–8× 拖动即时生效；发弹幕可选官方面板九色、大小 18/25/36、滚动/顶部/底部；弹幕按自身颜色与字号显示",
   "updated": "2026-12-09",
   "extensions": [
     {
