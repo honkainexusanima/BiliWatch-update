@@ -1,9 +1,9 @@
 {
-  "versionCode": 108,
-  "versionName": "2.9.78",
+  "versionCode": 109,
+  "versionName": "2.9.79",
   "size": 229931,
-  "sha256": "9b2c54463dd8364e7d4fff4e1bb82f0ba3b7b7eefa17477efed5b89e5b205e85",
-  "apkUrl": "https://aka.doubaocdn.com/s/WAzGWhYVJB",
-  "notes": "首页推荐/排行/关注/我的四个页签都支持下拉刷新：顶部出现提示、松手过阈值才请求、轻拽回弹",
+  "sha256": "f3356e5d7ddcb68aceabe00dd983e1244ca0ecc035255376510c8fce2b974820",
+  "apkUrl": "https://aka.doubaocdn.com/s/xVjlYJGlTR",
+  "notes": "修弹幕不显示：弹幕接口返回裸 deflate 流却按 XML 解析导致 0 条，现先解压再解析；并统一弹幕层显隐，不再被缓冲恢复/听视频等永久隐藏",
   "updated": "2026-12-09"
 }
