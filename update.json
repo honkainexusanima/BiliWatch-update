@@ -1,10 +1,10 @@
 {
-  "versionCode": 91,
-  "versionName": "2.9.61",
-  "size": 201283,
-  "sha256": "1cfbc6126124c2d53c354914d4fd2f1f6fbd2f9659964f1a8a388fc05d8d45ca",
-  "apkUrl": "https://aka.doubaocdn.com/s/MtKqKVaFim",
-  "notes": "新增直播分区页（八个大区、人气/最新排序、可翻页）；动态详情页可带转发语转发",
+  "versionCode": 92,
+  "versionName": "2.9.62",
+  "size": 188971,
+  "sha256": "9e53c5978548e6510545e3b701c866fe793a2817dd2d22f523e75772740d165e",
+  "apkUrl": "https://aka.doubaocdn.com/s/zFlnLr094g",
+  "notes": "打包改用 zopfli 极限压缩，整包 201KB → 189KB，功能不变；旧版本日志再裁一档",
   "updated": "2026-12-09",
   "extensions": [
     {
