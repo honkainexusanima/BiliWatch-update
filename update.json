@@ -1,10 +1,10 @@
 {
-  "versionCode": 90,
-  "versionName": "2.9.60",
+  "versionCode": 91,
+  "versionName": "2.9.61",
   "size": 201283,
-  "sha256": "5507085181747afb886a13272ae7ac7c787f6b069c2cb3ce5e3a4a3c90d4fa82",
-  "apkUrl": "https://aka.doubaocdn.com/s/13UOl4ue0R",
-  "notes": "直播间新增弹幕浮层（每 5 秒刷新最近 5 条，点击隐藏/显示）与静音开关",
+  "sha256": "1cfbc6126124c2d53c354914d4fd2f1f6fbd2f9659964f1a8a388fc05d8d45ca",
+  "apkUrl": "https://aka.doubaocdn.com/s/MtKqKVaFim",
+  "notes": "新增直播分区页（八个大区、人气/最新排序、可翻页）；动态详情页可带转发语转发",
   "updated": "2026-12-09",
   "extensions": [
     {
