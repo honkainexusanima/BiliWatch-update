@@ -1,11 +1,10 @@
 {
-  "versionCode": 65,
-  "versionName": "2.9.35",
+  "versionCode": 66,
+  "versionName": "2.9.36",
   "size": 193091,
-  "sha256": "988bbdfb65163346530af43742d8e1c9fba7954e3f72fb8ba7c0c8e0820d1b55",
-  "apkUrl": "https://aka.doubaocdn.com/s/aq7L8r0ong",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/ObOsIVOUC3",
-  "notes": "新增反馈助手扩展：设置-其他可直接进入；米游社手表版与哔哩哔哩手表版共用同一个扩展包",
+  "sha256": "21e4352fff2d1a84050c231949f17a4e281bd4fba3db3873df7ca8562ca40e2a",
+  "apkUrl": "https://aka.doubaocdn.com/s/5H2x2wnIdQ",
+  "notes": "移除反馈助手组件：设置入口、扩展包与源码一并撤下",
   "updated": "2026-12-09",
   "extensions": [
     {
@@ -17,16 +16,6 @@
       "sha256": "ac450f10e3d2ede0bb35bb262ac5162eb4753ff67d60d23f30a888ad44402be1",
       "apkUrl": "https://aka.doubaocdn.com/s/V2y4KzD2Tm",
       "apkUrlDoubao": "https://aka.doubaocdn.com/s/31aQNyYuod"
-    },
-    {
-      "name": "反馈助手扩展",
-      "package": "com.watch.feedback",
-      "versionCode": 1,
-      "versionName": "1.0",
-      "size": 25149,
-      "sha256": "835c2b87cc10971bc60fbf16239055a298126172d273017d1daae4c8c1c1814f",
-      "apkUrl": "https://aka.doubaocdn.com/s/Ni3Mepbzs3",
-      "apkUrlDoubao": "https://aka.doubaocdn.com/s/VITofGs66k"
     }
   ]
 }
