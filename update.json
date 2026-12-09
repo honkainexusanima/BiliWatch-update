@@ -1,9 +1,9 @@
 {
-  "versionCode": 101,
-  "versionName": "2.9.71",
+  "versionCode": 102,
+  "versionName": "2.9.72",
   "size": 225835,
-  "sha256": "af84e202458bbb9a7feb84251b4960c7d8e52300e99dbed998e2e63c9afc4b53",
-  "apkUrl": "https://aka.doubaocdn.com/s/kBHH8v1iS3",
-  "notes": "扫码组件接进主包：米游社手表版同款相机 + ZXing 解码（取景框/相册识别/手动输入），不再需要另装扫码扩展包；扫设备登录码直接写入并切号，扫 B 站链接直接跳转；登录页新增扫一扫/出示登录码",
+  "sha256": "92b8e30ff13127802631a2da87a17c15fbba668a5a6202e62899deb8f2478b01",
+  "apkUrl": "https://aka.doubaocdn.com/s/flHpGrP6Ng",
+  "notes": "不再拿汉字当图标：菜单磁贴、播放页侧栏（弹幕/发弹幕/听视频/字幕/AB复读/锁）、主页与设置逐行配自绘矢量图标，新增签名/循环/开锁/退出/滑杆/速度表/投屏/代码/相机/服务器/铃铛等图形，未收录内容统一画通用滑杆图标",
   "updated": "2026-12-09"
 }
