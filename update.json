@@ -1,10 +1,10 @@
 {
-  "versionCode": 68,
-  "versionName": "2.9.38",
-  "size": 193091,
-  "sha256": "b5105fcb534992a266fdfc1ac884f415fcbf8280c03f2ba6f890e41b3e3fd412",
-  "apkUrl": "https://aka.doubaocdn.com/s/KPJYoCkyY3",
-  "notes": "扫码扩展升级到 1.1：接入米游社最新扫码工具（对外扫码 API、按应用授权、授权管理），登录码仍为 BWLOGIN1",
+  "versionCode": 69,
+  "versionName": "2.9.39",
+  "size": 197187,
+  "sha256": "b183c62f76889b305209670031dee57b80a156a7332d66c91f3a8bf6bbd7b4f0",
+  "apkUrl": "https://aka.doubaocdn.com/s/Y3TOBklrwf",
+  "notes": "用户列表改为头像 + 昵称大字 + UID 小字；关注/粉丝/私信/搜索用户缺昵称或头像时逐条补齐",
   "updated": "2026-12-09",
   "extensions": [
     {
