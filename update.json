@@ -1,10 +1,10 @@
 {
-  "versionCode": 69,
-  "versionName": "2.9.39",
+  "versionCode": 70,
+  "versionName": "2.9.40",
   "size": 197187,
-  "sha256": "b183c62f76889b305209670031dee57b80a156a7332d66c91f3a8bf6bbd7b4f0",
-  "apkUrl": "https://aka.doubaocdn.com/s/Y3TOBklrwf",
-  "notes": "用户列表改为头像 + 昵称大字 + UID 小字；关注/粉丝/私信/搜索用户缺昵称或头像时逐条补齐",
+  "sha256": "effbe985c5e0654e8afaa9dc7e5b309f0374fdf770f94763ef34836bd47190e7",
+  "apkUrl": "https://aka.doubaocdn.com/s/iC0dKqgk3b",
+  "notes": "小屏适配：列表底部让出导航栏安全区、磁贴与播放器控件收窄一档；新增仅音频模式（关画面省电听）与播放进度自动续播",
   "updated": "2026-12-09",
   "extensions": [
     {
