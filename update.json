@@ -1,9 +1,9 @@
 {
-  "versionCode": 111,
-  "versionName": "2.9.81",
+  "versionCode": 112,
+  "versionName": "2.9.82",
   "size": 234027,
-  "sha256": "d7a3480cdeffa1f338d11e1ef7256997c59a1c7fee0a7271e61f90a9d98965c4",
-  "apkUrl": "https://aka.doubaocdn.com/s/56LUe20mNS",
-  "notes": "设置补真生效项：启动即听视频、弹幕显示区域 30–80%、弹幕时间偏移 ±3 秒、24 小时制、列表显示封面、首页默认页签；详情页评论排序读取热评开关",
+  "sha256": "6c59a9ad94b76a337afc97407f0ae292b12a2063aac3085d17afaa952493d2ef",
+  "apkUrl": "https://aka.doubaocdn.com/s/0BnnUQww8q",
+  "notes": "视频详情页直接下载：第二行「下载 / 分享 / 稍后再看 / 三连」，点下载在本页选清晰度即开始存本机并显示进度，无需进入播放页",
   "updated": "2026-12-09"
 }
