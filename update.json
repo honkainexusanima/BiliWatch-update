@@ -1,10 +1,10 @@
 {
-  "versionCode": 86,
-  "versionName": "2.9.56",
+  "versionCode": 87,
+  "versionName": "2.9.57",
   "size": 197187,
-  "sha256": "49bf555feaea243ae9e796679a2011f9f234c18424ed413a62f4309d4dd156e7",
-  "apkUrl": "https://aka.doubaocdn.com/s/15g2GAlNGA",
-  "notes": "详情页新增举报（原因+说明）；设置新增消息组，五类提醒可单独关闭",
+  "sha256": "8dc256d390bb742770245f075e73f3c2dbcb63f6d7e47bcfad5c9d9fa82931f1",
+  "apkUrl": "https://aka.doubaocdn.com/s/UJ3SJMvV0R",
+  "notes": "菜单新增排行榜入口；排行榜支持九个分区，前三名序号高亮",
   "updated": "2026-12-09",
   "extensions": [
     {
