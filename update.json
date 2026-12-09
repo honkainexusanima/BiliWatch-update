@@ -1,10 +1,10 @@
 {
-  "versionCode": 89,
-  "versionName": "2.9.59",
+  "versionCode": 90,
+  "versionName": "2.9.60",
   "size": 201283,
-  "sha256": "b4d606b11fc1724e95475958ddf0045a55d99682619a9018db59c02398e7fbfe",
-  "apkUrl": "https://aka.doubaocdn.com/s/N6CrPb3F78",
-  "notes": "直播间可发弹幕（20 字内）；私信列表长按删除会话入口",
+  "sha256": "5507085181747afb886a13272ae7ac7c787f6b069c2cb3ce5e3a4a3c90d4fa82",
+  "apkUrl": "https://aka.doubaocdn.com/s/13UOl4ue0R",
+  "notes": "直播间新增弹幕浮层（每 5 秒刷新最近 5 条，点击隐藏/显示）与静音开关",
   "updated": "2026-12-09",
   "extensions": [
     {
