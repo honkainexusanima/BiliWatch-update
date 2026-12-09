@@ -1,20 +1,9 @@
 {
-  "versionCode": 100,
-  "versionName": "2.9.70",
-  "size": 193067,
-  "sha256": "0f224a8dbbc56a0e1766de1eafe06f98a74f5d5483e27f4161e3112497411927",
-  "apkUrl": "https://aka.doubaocdn.com/s/nUfjnNZHDm",
-  "notes": "大跨度快进/快退只取目标段：松手才 seek、中转按 Range 取字节，断开旧连接并停掉整段缓存，被跳过区间不再下载",
-  "updated": "2026-12-09",
-  "extensions": [
-    {
-      "name": "扫码登录扩展",
-      "package": "com.bili.watch.scan",
-      "versionCode": 2,
-      "versionName": "1.1",
-      "size": 61937,
-      "sha256": "d60131c37ca34b673bad0b9d2568b6ca2c031711d13849520b94c3bc4ce8afa6",
-      "apkUrl": "https://aka.doubaocdn.com/s/8zIWp5dHVm"
-    }
-  ]
+  "versionCode": 101,
+  "versionName": "2.9.71",
+  "size": 225835,
+  "sha256": "af84e202458bbb9a7feb84251b4960c7d8e52300e99dbed998e2e63c9afc4b53",
+  "apkUrl": "https://aka.doubaocdn.com/s/kBHH8v1iS3",
+  "notes": "扫码组件接进主包：米游社手表版同款相机 + ZXing 解码（取景框/相册识别/手动输入），不再需要另装扫码扩展包；扫设备登录码直接写入并切号，扫 B 站链接直接跳转；登录页新增扫一扫/出示登录码",
+  "updated": "2026-12-09"
 }
