@@ -1,9 +1,9 @@
 {
-  "versionCode": 142,
-  "versionName": "2.9.112",
+  "versionCode": 143,
+  "versionName": "2.9.113",
   "size": 247707,
-  "sha256": "c3a4ab6543fbff63039ee613eb207a925865a31dba6c622c41e1dea3909fb100",
-  "apkUrl": "https://aka.doubaocdn.com/s/FfOoErRQnO",
-  "notes": "打包瘦身：剔除签名块预留填充与冗余字节，体积 250212 -> 247707",
+  "sha256": "a93079440b274ab435861f059a2c72dd066101eed2c00d47701614efe62eb3fa",
+  "apkUrl": "https://aka.doubaocdn.com/s/GkS6nqpNMY",
+  "notes": "首页可屏蔽UP主，设置里可一键恢复",
   "updated": "2026-12-10"
 }
