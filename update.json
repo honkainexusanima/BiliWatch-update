@@ -1,9 +1,9 @@
 {
-  "versionCode": 164,
-  "versionName": "2.9.134",
+  "versionCode": 165,
+  "versionName": "2.9.135",
   "size": 251725,
-  "sha256": "dddc2f20bb21eae168206b4cc8c2276cde76ad8484554e489c9453c4261fc6f6",
-  "apkUrl": "https://aka.doubaocdn.com/s/Qk8GHzMrdH",
-  "notes": "压体积：删掉短视频模式残留代码与番剧时间表页，APK 回到 251,725 字节",
+  "sha256": "1373597e19fdc27b7f0784d6c38f987647a39614185ae7befe5550ae810cb16a",
+  "apkUrl": "https://aka.doubaocdn.com/s/uqwPgBLtAE",
+  "notes": "楼中楼改用主接口自带的预览回复直接显示，接口地址修正；所有图片点开改为全屏大图，可双指缩放",
   "updated": "2026-12-10"
 }
