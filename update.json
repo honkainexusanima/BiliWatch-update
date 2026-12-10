@@ -1,9 +1,9 @@
 {
-  "versionCode": 159,
-  "versionName": "2.9.129",
+  "versionCode": 160,
+  "versionName": "2.9.130",
   "size": 251725,
-  "sha256": "e683c9f5c7cc051d4b77914c1bc8bdd533b11e00ae51a20e097e8503d0172364",
-  "apkUrl": "https://aka.doubaocdn.com/s/luUcLQ8LGb",
-  "notes": "关注动态流里可以直接点赞/取消，不用点进详情",
+  "sha256": "e10cece18f86dde8f1f2e1e439c95ec3a01be4566252436b6c5c2425f37becdc",
+  "apkUrl": "https://aka.doubaocdn.com/s/2xy6anZAyx",
+  "notes": "菜单的消息入口加了未读红点，进消息页看过就自动消失",
   "updated": "2026-12-10"
 }
