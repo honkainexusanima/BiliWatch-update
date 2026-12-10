@@ -1,9 +1,9 @@
 {
-  "versionCode": 134,
-  "versionName": "2.9.104",
+  "versionCode": 135,
+  "versionName": "2.9.105",
   "size": 250212,
-  "sha256": "d6e82beeb3c7337bff958758757b126d44e83172a6633d4235a723de56c8bfe7",
-  "apkUrl": "https://aka.doubaocdn.com/s/kVUTYnUqE1",
-  "notes": "清理冗余代码：删除 11 个无调用方法，收藏夹选择合并为一份共用实现",
+  "sha256": "90a3bafa0f9a0bdeae4254c314f4306cf15ed60e7d6fa728beff94325d0c9f6e",
+  "apkUrl": "https://aka.doubaocdn.com/s/LwVEzaTIcf",
+  "notes": "单字图标按钮换矢量图标：返回箭头、关闭叉、播放/暂停都改为手绘图形",
   "updated": "2026-12-10"
 }
