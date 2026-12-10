@@ -1,9 +1,9 @@
 {
-  "versionCode": 138,
-  "versionName": "2.9.108",
+  "versionCode": 139,
+  "versionName": "2.9.109",
   "size": 250212,
-  "sha256": "ecfaf1f7592e4fb8d79008bfb021e5154d62c72dcf450e94f16ab74713734335",
-  "apkUrl": "https://aka.doubaocdn.com/s/dUHsXLnZCl",
-  "notes": "播放页点击标题弹出菜单：视频详情、UP主空间、复制链接、复制BV号；长按标题一键复制BV",
+  "sha256": "911dd6aeac97a8b1fafa33535053d2463ee63d48f5177888beeb5572cf1b2f47",
+  "apkUrl": "https://aka.doubaocdn.com/s/j2kAWQ0B0Y",
+  "notes": "直播间顶栏支持关注/取消关注主播",
   "updated": "2026-12-10"
 }
