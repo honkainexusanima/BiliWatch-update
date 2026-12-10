@@ -1,9 +1,9 @@
 {
-  "versionCode": 130,
-  "versionName": "2.9.100",
-  "size": 246116,
-  "sha256": "ccf2657a4776bf97303977d79b0c66e3be75815c70c45f9752c5e11c670a2c7f",
-  "apkUrl": "https://aka.doubaocdn.com/s/UBYxmvbwUs",
-  "notes": "播放页新增投币与收藏按钮，收藏可选收藏夹，默认隐藏可在播放页按钮里放出",
+  "versionCode": 131,
+  "versionName": "2.9.101",
+  "size": 250212,
+  "sha256": "8c187f6edd3a30d14833338cd8a9073e741ff4a76fa73dcce3146a35f68f5113",
+  "apkUrl": "https://aka.doubaocdn.com/s/cZFqU9wEaK",
+  "notes": "新增一键为所有账号签到，任务可自选（登录/分享/观看/投币），逐个账号自动切换并还原",
   "updated": "2026-12-10"
 }
