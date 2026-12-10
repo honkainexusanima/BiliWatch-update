@@ -1,9 +1,9 @@
 {
-  "versionCode": 160,
-  "versionName": "2.9.130",
+  "versionCode": 161,
+  "versionName": "2.9.131",
   "size": 251725,
-  "sha256": "e10cece18f86dde8f1f2e1e439c95ec3a01be4566252436b6c5c2425f37becdc",
-  "apkUrl": "https://aka.doubaocdn.com/s/2xy6anZAyx",
-  "notes": "菜单的消息入口加了未读红点，进消息页看过就自动消失",
+  "sha256": "5a05d2d371ba2c8c75d93f543c82d7d4b588c4d91ac68d044ae2b03e9dbffa9c",
+  "apkUrl": "https://aka.doubaocdn.com/s/rmVf9xLJYr",
+  "notes": "专栏页底部新增评论区，评论可点赞（再点取消）",
   "updated": "2026-12-10"
 }
