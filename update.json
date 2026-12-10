@@ -1,9 +1,9 @@
 {
-  "versionCode": 162,
-  "versionName": "2.9.132",
-  "size": 251725,
-  "sha256": "d8dcde765b97862bfd59eea14c8f4bbd6e1384976a3813da85833742b216addf",
-  "apkUrl": "https://aka.doubaocdn.com/s/Perh9UFVje",
-  "notes": "签到完成后若有失败任务，会出现“重试失败任务 N 项”，只补跑失败的那几项",
+  "versionCode": 163,
+  "versionName": "2.9.133",
+  "size": 255821,
+  "sha256": "a734ffc1622be2c858ff7d894bb0eb71c42ce2049a9044cf046170bf1a8b4799",
+  "apkUrl": "https://aka.doubaocdn.com/s/CoQqxVRVvY",
+  "notes": "播放页按钮可排序、可排多列、可折叠；底栏个数/顺序/功能自定，并新增分享、下载、镜像、评论页、详情、复制链接",
   "updated": "2026-12-10"
 }
