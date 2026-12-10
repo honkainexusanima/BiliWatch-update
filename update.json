@@ -1,9 +1,9 @@
 {
-  "versionCode": 155,
-  "versionName": "2.9.125",
-  "size": 247629,
-  "sha256": "f65ec8950a1a54884eeae5335c97f8384a48ae16d2810739d4871014a7a87b9b",
-  "apkUrl": "https://aka.doubaocdn.com/s/hHJ2u03mME",
-  "notes": "详情页新增视频标签条（最多12个），点标签直接搜同类；播完再点播放从头重放",
+  "versionCode": 156,
+  "versionName": "2.9.126",
+  "size": 251725,
+  "sha256": "48911456ed6b512c8b75ae10c2ac399cc85f09dac34ecb7670a66785ef3c87eb",
+  "apkUrl": "https://aka.doubaocdn.com/s/wSSRvR1kru",
+  "notes": "评论可点赞（再点取消）；详情页四页横滑翻页修好，顶栏加了《 2/4 》翻页箭头",
   "updated": "2026-12-10"
 }
