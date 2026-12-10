@@ -1,9 +1,9 @@
 {
-  "versionCode": 117,
-  "versionName": "2.9.87",
-  "size": 238123,
-  "sha256": "8633d492b6ec77fc96e32bbde2b0144efc7e0f60429cb4363100b31dfcd32471",
-  "apkUrl": "https://aka.doubaocdn.com/s/wYZIRAO2yv",
-  "notes": "屏幕方向改为应用级默认：横/竖/倒横/倒竖/跟系统/跟视频比例/跟应用，全部页面生效，设置（界面组）可改并即时转屏",
+  "versionCode": 118,
+  "versionName": "2.9.88",
+  "size": 233828,
+  "sha256": "bf1c11f461418b81fd351cc1c9e99b086567b3ad29be55414f073d1a606aee0d",
+  "apkUrl": "https://aka.doubaocdn.com/s/6tuYp5haIS",
+  "notes": "压缩体积 4.3KB：签名只保留 v2（Android 7.0/API24+ 可装），去掉重复启动图标与冗长关于文案",
   "updated": "2026-12-10"
 }
