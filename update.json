@@ -1,9 +1,9 @@
 {
-  "versionCode": 123,
-  "versionName": "2.9.93",
+  "versionCode": 124,
+  "versionName": "2.9.94",
   "size": 242020,
-  "sha256": "535f1038c5d81340e0db06d6267e9b80efdeec298b6055c94aa2f4ba8c2eb7fc",
-  "apkUrl": "https://aka.doubaocdn.com/s/whMySbDRxO",
-  "notes": "消息中心显示评论/@/点赞/系统/私信未读条数，总数置顶；回复、@、点赞改用游标分页，收到的赞与系统通知可正常翻页",
+  "sha256": "206b44a3d711bae0177b81b4ee8e6b7012eaa3ed4546957fb55d14e15b1be2f5",
+  "apkUrl": "https://aka.doubaocdn.com/s/IU34DIIkoO",
+  "notes": "我的页新增每日经验卡片：进页面自动领取，显示登录/观看/投币/分享/邮箱/手机完成情况，点卡片可重试",
   "updated": "2026-12-10"
 }
