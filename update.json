@@ -1,9 +1,9 @@
 {
-  "versionCode": 157,
-  "versionName": "2.9.127",
-  "size": 251725,
-  "sha256": "daaae46d2bc2f572cb6012d4e90112e607b14631f0214a4a84ca068f7dfb8863",
-  "apkUrl": "https://aka.doubaocdn.com/s/YxUpnAzRj8",
-  "notes": "弹幕新增合并重复（同屏同样的字只留一条）与同屏条数上限，挤屏视频不再糊成一片",
+  "versionCode": 158,
+  "versionName": "2.9.128",
+  "size": 247629,
+  "sha256": "be2e71c297b93b41f3931637e0db9f8c88a661c6661bfb352e68a2b0031df79e",
+  "apkUrl": "https://aka.doubaocdn.com/s/J14BZ1yifp",
+  "notes": "压体积：去掉个性签名编辑页与冗余清单/深链项，回到 247.6KB 档位",
   "updated": "2026-12-10"
 }
