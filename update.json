@@ -1,9 +1,9 @@
 {
-  "versionCode": 145,
-  "versionName": "2.9.115",
+  "versionCode": 146,
+  "versionName": "2.9.116",
   "size": 247707,
-  "sha256": "d85668ea71d5f4fe660b7834036dc5f504a18bf30141b64fd3fb8dd2d1a38a58",
-  "apkUrl": "https://aka.doubaocdn.com/s/VvZbj2aoJi",
-  "notes": "弹幕可按类型过滤：全部/滚动/顶部/底部",
+  "sha256": "b60aae38070e84c7ec6e936b7c0250c488b7ba5a5ef8e80ae1b553ab2b3cec0f",
+  "apkUrl": "https://aka.doubaocdn.com/s/61KXONXX7A",
+  "notes": "评论区支持只看UP主本人的回复",
   "updated": "2026-12-10"
 }
