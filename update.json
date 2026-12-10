@@ -1,9 +1,9 @@
 {
-  "versionCode": 149,
-  "versionName": "2.9.119",
+  "versionCode": 150,
+  "versionName": "2.9.120",
   "size": 247707,
-  "sha256": "b0ef4d52105ae70c2dabc257b382983537d27c6f1babb9c6405c4005ca60c639",
-  "apkUrl": "https://aka.doubaocdn.com/s/qV7z9cf9LE",
-  "notes": "发弹幕自动填上一条内容",
+  "sha256": "e9661313081a5bff376a75b7b2da5763837639501a0c4ede2e0fcc33096c5fe2",
+  "apkUrl": "https://aka.doubaocdn.com/s/dlUB6fNwQj",
+  "notes": "长按评论可复制/看回复/回复/看主页",
   "updated": "2026-12-10"
 }
