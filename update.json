@@ -1,9 +1,9 @@
 {
-  "versionCode": 144,
-  "versionName": "2.9.114",
+  "versionCode": 145,
+  "versionName": "2.9.115",
   "size": 247707,
-  "sha256": "bea6a3bdd18cdd019c1205497e6946ee7be8dc21931466f265278edf172cd0de",
-  "apkUrl": "https://aka.doubaocdn.com/s/gW2zMJCPPQ",
-  "notes": "收藏夹内支持标题关键词搜索与清除",
+  "sha256": "d85668ea71d5f4fe660b7834036dc5f504a18bf30141b64fd3fb8dd2d1a38a58",
+  "apkUrl": "https://aka.doubaocdn.com/s/VvZbj2aoJi",
+  "notes": "弹幕可按类型过滤：全部/滚动/顶部/底部",
   "updated": "2026-12-10"
 }
