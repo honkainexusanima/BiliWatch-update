@@ -1,9 +1,9 @@
 {
-  "versionCode": 153,
-  "versionName": "2.9.123",
-  "size": 247707,
-  "sha256": "a2c8c56c013f71ef946d79d2d0fd8f0e71c666eb321b7f472ec21196f1a31e66",
-  "apkUrl": "https://aka.doubaocdn.com/s/g9viLAbekd",
-  "notes": "压内存：图片缓存上限 2.5MB，表情缓存限量，进播放页先腾内存",
+  "versionCode": 154,
+  "versionName": "2.9.124",
+  "size": 247629,
+  "sha256": "65c179c42161ba27c6307c7a945feaf58f89078dae59956d985640629b0c0c2e",
+  "apkUrl": "https://aka.doubaocdn.com/s/Si7sl4CVBT",
+  "notes": "修播放结束点播放无反应：自动从头重放；顺带精简图标与冗余资源",
   "updated": "2026-12-10"
 }
