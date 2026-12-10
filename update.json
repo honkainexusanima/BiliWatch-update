@@ -1,9 +1,9 @@
 {
-  "versionCode": 154,
-  "versionName": "2.9.124",
+  "versionCode": 155,
+  "versionName": "2.9.125",
   "size": 247629,
-  "sha256": "65c179c42161ba27c6307c7a945feaf58f89078dae59956d985640629b0c0c2e",
-  "apkUrl": "https://aka.doubaocdn.com/s/Si7sl4CVBT",
-  "notes": "修播放结束点播放无反应：自动从头重放；顺带精简图标与冗余资源",
+  "sha256": "f65ec8950a1a54884eeae5335c97f8384a48ae16d2810739d4871014a7a87b9b",
+  "apkUrl": "https://aka.doubaocdn.com/s/hHJ2u03mME",
+  "notes": "详情页新增视频标签条（最多12个），点标签直接搜同类；播完再点播放从头重放",
   "updated": "2026-12-10"
 }
