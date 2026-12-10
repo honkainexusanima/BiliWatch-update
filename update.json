@@ -1,9 +1,9 @@
 {
-  "versionCode": 168,
-  "versionName": "2.9.138",
+  "versionCode": 169,
+  "versionName": "2.9.139",
   "size": 251725,
-  "sha256": "32131ccab5000379936cf011d5cca6333d172e1b00c0b1dc2089f43cbc296705",
-  "apkUrl": "https://aka.doubaocdn.com/s/m082M1IM7H",
-  "notes": "播放器按钮整体加大：左右栏图标 23→28dp、底栏 28→31dp、顶栏返回/镜像/下载 24→28dp，按钮多了会自动加列，不会越界重叠",
+  "sha256": "b2bf6450bf20f5071dd6384a331a81d271e862eafbefe0a48688e790f3658bd4",
+  "apkUrl": "https://aka.doubaocdn.com/s/lYXVaAJZaG",
+  "notes": "修复贴进来的 cookie 带换行/控制字符导致「Unexpected char 0x0a in header value」炸掉加载的问题；现在请求前会自动清洗 SESSDATA/bili_jct 等值",
   "updated": "2026-12-10"
 }
