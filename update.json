@@ -1,9 +1,9 @@
 {
-  "versionCode": 167,
-  "versionName": "2.9.137",
+  "versionCode": 168,
+  "versionName": "2.9.138",
   "size": 251725,
-  "sha256": "2361be3fc583d51d3ca35e0fb84157be95998b00680574703219ac3585b934c0",
-  "apkUrl": "https://aka.doubaocdn.com/s/KEU2Pjl7zA",
-  "notes": "设置-播放新增「滑动手势」开关，关掉后播放器上下左右划屏不再调进度/亮度/音量（双击、长按倍速不受影响）",
+  "sha256": "32131ccab5000379936cf011d5cca6333d172e1b00c0b1dc2089f43cbc296705",
+  "apkUrl": "https://aka.doubaocdn.com/s/m082M1IM7H",
+  "notes": "播放器按钮整体加大：左右栏图标 23→28dp、底栏 28→31dp、顶栏返回/镜像/下载 24→28dp，按钮多了会自动加列，不会越界重叠",
   "updated": "2026-12-10"
 }
