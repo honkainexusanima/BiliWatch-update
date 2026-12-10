@@ -1,9 +1,9 @@
 {
-  "versionCode": 147,
-  "versionName": "2.9.117",
+  "versionCode": 148,
+  "versionName": "2.9.118",
   "size": 247707,
-  "sha256": "a9d5d9a2b711e52b19074c141dac45c9ecea94d90624a7b3561f079fda2819b4",
-  "apkUrl": "https://aka.doubaocdn.com/s/gn2v4celI6",
-  "notes": "播放页标题菜单可一键三连",
+  "sha256": "1ab44336832e979ca9da00ea437b097561eb9b0fac379afa3000256b9189ded0",
+  "apkUrl": "https://aka.doubaocdn.com/s/SJKltklClb",
+  "notes": "详情页投币可选1或2枚",
   "updated": "2026-12-10"
 }
