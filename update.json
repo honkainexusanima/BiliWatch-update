@@ -1,9 +1,9 @@
 {
-  "versionCode": 118,
-  "versionName": "2.9.88",
+  "versionCode": 119,
+  "versionName": "2.9.89",
   "size": 233828,
-  "sha256": "bf1c11f461418b81fd351cc1c9e99b086567b3ad29be55414f073d1a606aee0d",
-  "apkUrl": "https://aka.doubaocdn.com/s/6tuYp5haIS",
-  "notes": "压缩体积 4.3KB：签名只保留 v2（Android 7.0/API24+ 可装），去掉重复启动图标与冗长关于文案",
+  "sha256": "f947c5f5accc02f32732ce3038873e0093b759ec58cfdb62281e0518d6f373aa",
+  "apkUrl": "https://aka.doubaocdn.com/s/4befEHhOA8",
+  "notes": "搜索分七类：综合/视频/番剧/影视/直播/专栏/用户，横向滚动页签，切换即重新搜索；直播结果直接进直播间",
   "updated": "2026-12-10"
 }
