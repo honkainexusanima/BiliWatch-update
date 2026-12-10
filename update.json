@@ -1,9 +1,9 @@
 {
-  "versionCode": 116,
-  "versionName": "2.9.86",
+  "versionCode": 117,
+  "versionName": "2.9.87",
   "size": 238123,
-  "sha256": "de987f07fcf01801dbceb3f2b9fc112c2b4b7dac496970bd2f108dcdbe77409c",
-  "apkUrl": "https://aka.doubaocdn.com/s/vpgC6DZchS",
-  "notes": "播放页按钮左右分栏且可逐个自定义（左/右/隐藏/恢复默认）；默认屏幕方向支持系统/竖/横/倒横/倒竖/跟视频比例/跟应用，设置与播放页均可改",
+  "sha256": "8633d492b6ec77fc96e32bbde2b0144efc7e0f60429cb4363100b31dfcd32471",
+  "apkUrl": "https://aka.doubaocdn.com/s/wYZIRAO2yv",
+  "notes": "屏幕方向改为应用级默认：横/竖/倒横/倒竖/跟系统/跟视频比例/跟应用，全部页面生效，设置（界面组）可改并即时转屏",
   "updated": "2026-12-10"
 }
