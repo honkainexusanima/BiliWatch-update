@@ -1,9 +1,9 @@
 {
-  "versionCode": 131,
-  "versionName": "2.9.101",
+  "versionCode": 132,
+  "versionName": "2.9.102",
   "size": 250212,
-  "sha256": "8c187f6edd3a30d14833338cd8a9073e741ff4a76fa73dcce3146a35f68f5113",
-  "apkUrl": "https://aka.doubaocdn.com/s/cZFqU9wEaK",
-  "notes": "新增一键为所有账号签到，任务可自选（登录/分享/观看/投币），逐个账号自动切换并还原",
+  "sha256": "97230442aef09731eefd9cfc1aa26b58db9382d6f68e6a463758b60d7ce08a36",
+  "apkUrl": "https://aka.doubaocdn.com/s/2CEoDV4db0",
+  "notes": "修复播放页侧栏图标重复：分P、定时、画面、稍后、点赞、投屏、方向改为各自独立图标",
   "updated": "2026-12-10"
 }
