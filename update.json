@@ -1,9 +1,9 @@
 {
-  "versionCode": 133,
-  "versionName": "2.9.103",
+  "versionCode": 134,
+  "versionName": "2.9.104",
   "size": 250212,
-  "sha256": "e7a5f249f35650a3a7a39b18ff3c26bc207c6107d76a80ed8248fe0538e09065",
-  "apkUrl": "https://aka.doubaocdn.com/s/kGUkeVLgCs",
-  "notes": "弹幕新增不重叠：同轨道前一条让出位置再排新的，智能换轨；设置里可关",
+  "sha256": "d6e82beeb3c7337bff958758757b126d44e83172a6633d4235a723de56c8bfe7",
+  "apkUrl": "https://aka.doubaocdn.com/s/kVUTYnUqE1",
+  "notes": "清理冗余代码：删除 11 个无调用方法，收藏夹选择合并为一份共用实现",
   "updated": "2026-12-10"
 }
