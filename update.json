@@ -1,9 +1,9 @@
 {
-  "versionCode": 132,
-  "versionName": "2.9.102",
+  "versionCode": 133,
+  "versionName": "2.9.103",
   "size": 250212,
-  "sha256": "97230442aef09731eefd9cfc1aa26b58db9382d6f68e6a463758b60d7ce08a36",
-  "apkUrl": "https://aka.doubaocdn.com/s/2CEoDV4db0",
-  "notes": "修复播放页侧栏图标重复：分P、定时、画面、稍后、点赞、投屏、方向改为各自独立图标",
+  "sha256": "e7a5f249f35650a3a7a39b18ff3c26bc207c6107d76a80ed8248fe0538e09065",
+  "apkUrl": "https://aka.doubaocdn.com/s/kGUkeVLgCs",
+  "notes": "弹幕新增不重叠：同轨道前一条让出位置再排新的，智能换轨；设置里可关",
   "updated": "2026-12-10"
 }
