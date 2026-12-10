@@ -1,9 +1,9 @@
 {
-  "versionCode": 165,
-  "versionName": "2.9.135",
+  "versionCode": 166,
+  "versionName": "2.9.136",
   "size": 251725,
-  "sha256": "1373597e19fdc27b7f0784d6c38f987647a39614185ae7befe5550ae810cb16a",
-  "apkUrl": "https://aka.doubaocdn.com/s/uqwPgBLtAE",
-  "notes": "楼中楼改用主接口自带的预览回复直接显示，接口地址修正；所有图片点开改为全屏大图，可双指缩放",
+  "sha256": "094d45f7b1fdb20fd3aae1981f916ccb7ac7fc3ec3e9153e4ab6acde5587337f",
+  "apkUrl": "https://aka.doubaocdn.com/s/oEqGEDOXpZ",
+  "notes": "全面适配单点触摸屏：去掉两指缩放手势，播放器新增「缩放」按钮（1×/2×/3×循环、放大后上下滑拖动画面），看图页新增 ＋/－ 键与双击放大，单击退出或还原",
   "updated": "2026-12-10"
 }
