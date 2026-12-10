@@ -1,9 +1,9 @@
 {
-  "versionCode": 122,
-  "versionName": "2.9.92",
+  "versionCode": 123,
+  "versionName": "2.9.93",
   "size": 242020,
-  "sha256": "f9448ab599306b04e961b092ffa22fa3dadf7edd79cbebc0ec3b2b72cbf41fe9",
-  "apkUrl": "https://aka.doubaocdn.com/s/B2zZqGb0KK",
-  "notes": "关注分组可管理：新建/改名/删除分组，长按分组操作；关注列表长按 UP 主可设置所在分组；分组内成员改用分组接口拉取",
+  "sha256": "535f1038c5d81340e0db06d6267e9b80efdeec298b6055c94aa2f4ba8c2eb7fc",
+  "apkUrl": "https://aka.doubaocdn.com/s/whMySbDRxO",
+  "notes": "消息中心显示评论/@/点赞/系统/私信未读条数，总数置顶；回复、@、点赞改用游标分页，收到的赞与系统通知可正常翻页",
   "updated": "2026-12-10"
 }
