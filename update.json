@@ -1,9 +1,9 @@
 {
-  "versionCode": 125,
-  "versionName": "2.9.95",
+  "versionCode": 126,
+  "versionName": "2.9.96",
   "size": 246116,
-  "sha256": "e1d7535b806e55ab1af4c59042f64f6e474c1db042558acceb1bf6ff77d8dfda",
-  "apkUrl": "https://aka.doubaocdn.com/s/FKyuKESqvY",
-  "notes": "消息列表条目显示相对时间，点一条直接跳到对应视频/动态/评论页，不用再只看文字弹窗",
+  "sha256": "2806e19355449d1649c22cd6624265f16fa6d29fd746091344fa43089df019bb",
+  "apkUrl": "https://aka.doubaocdn.com/s/51uZ2NpWQ4",
+  "notes": "评论可直接回复：每条评论下的「回复」写楼中楼，发送后自动刷新评论区",
   "updated": "2026-12-10"
 }
