@@ -1,9 +1,9 @@
 {
-  "versionCode": 121,
-  "versionName": "2.9.91",
-  "size": 237924,
-  "sha256": "59ece02a0a9a5f2723fae398fba405f98d1e6f67caffb30869ba3954ee0a38b8",
-  "apkUrl": "https://aka.doubaocdn.com/s/BTZwwpTYbf",
-  "notes": "新增无线投屏：播放页侧栏「投」自动搜索同一 Wi-Fi 下的电视，可选仅画面或含弹幕（竖屏/横屏/跟随视频），投屏中可随时断开",
+  "versionCode": 122,
+  "versionName": "2.9.92",
+  "size": 242020,
+  "sha256": "f9448ab599306b04e961b092ffa22fa3dadf7edd79cbebc0ec3b2b72cbf41fe9",
+  "apkUrl": "https://aka.doubaocdn.com/s/B2zZqGb0KK",
+  "notes": "关注分组可管理：新建/改名/删除分组，长按分组操作；关注列表长按 UP 主可设置所在分组；分组内成员改用分组接口拉取",
   "updated": "2026-12-10"
 }
