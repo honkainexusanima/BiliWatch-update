@@ -1,9 +1,9 @@
 {
-  "versionCode": 141,
-  "versionName": "2.9.111",
-  "size": 250212,
-  "sha256": "290a75d6fb419dc7399f493852ed0b58c6a0e168b00bd3423b08d0af3a79c115",
-  "apkUrl": "https://aka.doubaocdn.com/s/8DaGyB8FfE",
-  "notes": "UP主空间投稿支持最新/播放最多/收藏最多排序",
+  "versionCode": 142,
+  "versionName": "2.9.112",
+  "size": 247707,
+  "sha256": "c3a4ab6543fbff63039ee613eb207a925865a31dba6c622c41e1dea3909fb100",
+  "apkUrl": "https://aka.doubaocdn.com/s/FfOoErRQnO",
+  "notes": "打包瘦身：剔除签名块预留填充与冗余字节，体积 250212 -> 247707",
   "updated": "2026-12-10"
 }
