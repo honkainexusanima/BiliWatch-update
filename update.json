@@ -1,9 +1,9 @@
 {
-  "versionCode": 128,
-  "versionName": "2.9.98",
+  "versionCode": 129,
+  "versionName": "2.9.99",
   "size": 246116,
-  "sha256": "a87bbe57788a52b4f0bc8922cc20e1927d4268b48793dd6a1ce3f7c15c22a3f6",
-  "apkUrl": "https://aka.doubaocdn.com/s/ZnulT5hMsN",
-  "notes": "播放页顶栏显示电量百分比，低电量时提示省电（关弹幕/降 360P），阈值与开关可在设置里调",
+  "sha256": "795641861b25438f09887a38d31dc00ce2134b79d640fe77b6dcbd5475f2cdf9",
+  "apkUrl": "https://aka.doubaocdn.com/s/lm6sDovnZa",
+  "notes": "新增音量键切集：音量加=下一条/下一集，音量减=上一条/上一集，设置里可开关",
   "updated": "2026-12-10"
 }
