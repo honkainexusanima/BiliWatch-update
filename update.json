@@ -1,9 +1,9 @@
 {
-  "versionCode": 127,
-  "versionName": "2.9.97",
+  "versionCode": 128,
+  "versionName": "2.9.98",
   "size": 246116,
-  "sha256": "454a52d2a9199fec586e2e7222644ce3706ff952bd127a88ead35d05ce48844c",
-  "apkUrl": "https://aka.doubaocdn.com/s/ty1aUbkVgU",
-  "notes": "默认清晰度可按网络分开设：Wi-Fi 与移动网络各自指定，0 时跟随统一默认，起播自动套用",
+  "sha256": "a87bbe57788a52b4f0bc8922cc20e1927d4268b48793dd6a1ce3f7c15c22a3f6",
+  "apkUrl": "https://aka.doubaocdn.com/s/ZnulT5hMsN",
+  "notes": "播放页顶栏显示电量百分比，低电量时提示省电（关弹幕/降 360P），阈值与开关可在设置里调",
   "updated": "2026-12-10"
 }
