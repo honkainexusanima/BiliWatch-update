@@ -1,9 +1,9 @@
 {
-  "versionCode": 158,
-  "versionName": "2.9.128",
-  "size": 247629,
-  "sha256": "be2e71c297b93b41f3931637e0db9f8c88a661c6661bfb352e68a2b0031df79e",
-  "apkUrl": "https://aka.doubaocdn.com/s/J14BZ1yifp",
-  "notes": "压体积：去掉个性签名编辑页与冗余清单/深链项，回到 247.6KB 档位",
+  "versionCode": 159,
+  "versionName": "2.9.129",
+  "size": 251725,
+  "sha256": "e683c9f5c7cc051d4b77914c1bc8bdd533b11e00ae51a20e097e8503d0172364",
+  "apkUrl": "https://aka.doubaocdn.com/s/luUcLQ8LGb",
+  "notes": "关注动态流里可以直接点赞/取消，不用点进详情",
   "updated": "2026-12-10"
 }
