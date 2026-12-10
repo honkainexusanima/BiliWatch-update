@@ -1,9 +1,9 @@
 {
-  "versionCode": 163,
-  "versionName": "2.9.133",
-  "size": 255821,
-  "sha256": "a734ffc1622be2c858ff7d894bb0eb71c42ce2049a9044cf046170bf1a8b4799",
-  "apkUrl": "https://aka.doubaocdn.com/s/CoQqxVRVvY",
-  "notes": "播放页按钮可排序、可排多列、可折叠；底栏个数/顺序/功能自定，并新增分享、下载、镜像、评论页、详情、复制链接",
+  "versionCode": 164,
+  "versionName": "2.9.134",
+  "size": 251725,
+  "sha256": "dddc2f20bb21eae168206b4cc8c2276cde76ad8484554e489c9453c4261fc6f6",
+  "apkUrl": "https://aka.doubaocdn.com/s/Qk8GHzMrdH",
+  "notes": "压体积：删掉短视频模式残留代码与番剧时间表页，APK 回到 251,725 字节",
   "updated": "2026-12-10"
 }
