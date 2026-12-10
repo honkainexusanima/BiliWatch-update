@@ -1,9 +1,9 @@
 {
-  "versionCode": 120,
-  "versionName": "2.9.90",
-  "size": 233828,
-  "sha256": "0e99661b582ae2814180cbf5f2effdb79913f7568b18668fd336864198ccabcf",
-  "apkUrl": "https://aka.doubaocdn.com/s/IMlaKrP34b",
-  "notes": "多集内容可选集：番剧/影视详情点任意一话即播，播放页「P」跳集，播完自动下一集并显示第几话",
+  "versionCode": 121,
+  "versionName": "2.9.91",
+  "size": 237924,
+  "sha256": "59ece02a0a9a5f2723fae398fba405f98d1e6f67caffb30869ba3954ee0a38b8",
+  "apkUrl": "https://aka.doubaocdn.com/s/BTZwwpTYbf",
+  "notes": "新增无线投屏：播放页侧栏「投」自动搜索同一 Wi-Fi 下的电视，可选仅画面或含弹幕（竖屏/横屏/跟随视频），投屏中可随时断开",
   "updated": "2026-12-10"
 }
