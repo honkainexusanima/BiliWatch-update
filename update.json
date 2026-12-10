@@ -1,9 +1,9 @@
 {
-  "versionCode": 124,
-  "versionName": "2.9.94",
-  "size": 242020,
-  "sha256": "206b44a3d711bae0177b81b4ee8e6b7012eaa3ed4546957fb55d14e15b1be2f5",
-  "apkUrl": "https://aka.doubaocdn.com/s/IU34DIIkoO",
-  "notes": "我的页新增每日经验卡片：进页面自动领取，显示登录/观看/投币/分享/邮箱/手机完成情况，点卡片可重试",
+  "versionCode": 125,
+  "versionName": "2.9.95",
+  "size": 246116,
+  "sha256": "e1d7535b806e55ab1af4c59042f64f6e474c1db042558acceb1bf6ff77d8dfda",
+  "apkUrl": "https://aka.doubaocdn.com/s/FKyuKESqvY",
+  "notes": "消息列表条目显示相对时间，点一条直接跳到对应视频/动态/评论页，不用再只看文字弹窗",
   "updated": "2026-12-10"
 }
