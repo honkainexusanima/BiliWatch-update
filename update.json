@@ -1,9 +1,9 @@
 {
-  "versionCode": 139,
-  "versionName": "2.9.109",
+  "versionCode": 140,
+  "versionName": "2.9.110",
   "size": 250212,
-  "sha256": "911dd6aeac97a8b1fafa33535053d2463ee63d48f5177888beeb5572cf1b2f47",
-  "apkUrl": "https://aka.doubaocdn.com/s/j2kAWQ0B0Y",
-  "notes": "直播间顶栏支持关注/取消关注主播",
+  "sha256": "01a9e9c110b430eca5e5348bc3a5c83bd2af0380f910b687d9a5d93408533753",
+  "apkUrl": "https://aka.doubaocdn.com/s/aPyU5yBAKL",
+  "notes": "播放页可加章节按钮，列出视频分段并一键跳转",
   "updated": "2026-12-10"
 }
