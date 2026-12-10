@@ -1,9 +1,9 @@
 {
-  "versionCode": 137,
-  "versionName": "2.9.107",
+  "versionCode": 138,
+  "versionName": "2.9.108",
   "size": 250212,
-  "sha256": "2b3832744f5a6838f14b19deed27e7fb68c765d144626ae9ff30e4ebecbb5ace",
-  "apkUrl": "https://aka.doubaocdn.com/s/rRTBdkZei1",
-  "notes": "直播间新增清晰度切换：原画/蓝光/超清/高清/流畅，切后自动重连并记住选择",
+  "sha256": "ecfaf1f7592e4fb8d79008bfb021e5154d62c72dcf450e94f16ab74713734335",
+  "apkUrl": "https://aka.doubaocdn.com/s/dUHsXLnZCl",
+  "notes": "播放页点击标题弹出菜单：视频详情、UP主空间、复制链接、复制BV号；长按标题一键复制BV",
   "updated": "2026-12-10"
 }
