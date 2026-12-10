@@ -1,9 +1,9 @@
 {
-  "versionCode": 126,
-  "versionName": "2.9.96",
+  "versionCode": 127,
+  "versionName": "2.9.97",
   "size": 246116,
-  "sha256": "2806e19355449d1649c22cd6624265f16fa6d29fd746091344fa43089df019bb",
-  "apkUrl": "https://aka.doubaocdn.com/s/51uZ2NpWQ4",
-  "notes": "评论可直接回复：每条评论下的「回复」写楼中楼，发送后自动刷新评论区",
+  "sha256": "454a52d2a9199fec586e2e7222644ce3706ff952bd127a88ead35d05ce48844c",
+  "apkUrl": "https://aka.doubaocdn.com/s/ty1aUbkVgU",
+  "notes": "默认清晰度可按网络分开设：Wi-Fi 与移动网络各自指定，0 时跟随统一默认，起播自动套用",
   "updated": "2026-12-10"
 }
