@@ -1,9 +1,9 @@
 {
-  "versionCode": 146,
-  "versionName": "2.9.116",
+  "versionCode": 147,
+  "versionName": "2.9.117",
   "size": 247707,
-  "sha256": "b60aae38070e84c7ec6e936b7c0250c488b7ba5a5ef8e80ae1b553ab2b3cec0f",
-  "apkUrl": "https://aka.doubaocdn.com/s/61KXONXX7A",
-  "notes": "评论区支持只看UP主本人的回复",
+  "sha256": "a9d5d9a2b711e52b19074c141dac45c9ecea94d90624a7b3561f079fda2819b4",
+  "apkUrl": "https://aka.doubaocdn.com/s/gn2v4celI6",
+  "notes": "播放页标题菜单可一键三连",
   "updated": "2026-12-10"
 }
