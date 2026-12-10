@@ -1,9 +1,9 @@
 {
-  "versionCode": 166,
-  "versionName": "2.9.136",
+  "versionCode": 167,
+  "versionName": "2.9.137",
   "size": 251725,
-  "sha256": "094d45f7b1fdb20fd3aae1981f916ccb7ac7fc3ec3e9153e4ab6acde5587337f",
-  "apkUrl": "https://aka.doubaocdn.com/s/oEqGEDOXpZ",
-  "notes": "全面适配单点触摸屏：去掉两指缩放手势，播放器新增「缩放」按钮（1×/2×/3×循环、放大后上下滑拖动画面），看图页新增 ＋/－ 键与双击放大，单击退出或还原",
+  "sha256": "2361be3fc583d51d3ca35e0fb84157be95998b00680574703219ac3585b934c0",
+  "apkUrl": "https://aka.doubaocdn.com/s/KEU2Pjl7zA",
+  "notes": "设置-播放新增「滑动手势」开关，关掉后播放器上下左右划屏不再调进度/亮度/音量（双击、长按倍速不受影响）",
   "updated": "2026-12-10"
 }
