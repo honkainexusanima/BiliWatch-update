@@ -1,9 +1,9 @@
 {
-  "versionCode": 136,
-  "versionName": "2.9.106",
+  "versionCode": 137,
+  "versionName": "2.9.107",
   "size": 250212,
-  "sha256": "76833e902b9d41989001bf9a867ce4f3f62e2d5773374d2800d6bb3da999b16c",
-  "apkUrl": "https://aka.doubaocdn.com/s/1ZmdrX45Ga",
-  "notes": "界面大小与字体大小调节范围放宽到 30%-300%，极端值自动钳制",
+  "sha256": "2b3832744f5a6838f14b19deed27e7fb68c765d144626ae9ff30e4ebecbb5ace",
+  "apkUrl": "https://aka.doubaocdn.com/s/rRTBdkZei1",
+  "notes": "直播间新增清晰度切换：原画/蓝光/超清/高清/流畅，切后自动重连并记住选择",
   "updated": "2026-12-10"
 }
