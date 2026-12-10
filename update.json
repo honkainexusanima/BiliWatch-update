@@ -1,9 +1,9 @@
 {
-  "versionCode": 161,
-  "versionName": "2.9.131",
+  "versionCode": 162,
+  "versionName": "2.9.132",
   "size": 251725,
-  "sha256": "5a05d2d371ba2c8c75d93f543c82d7d4b588c4d91ac68d044ae2b03e9dbffa9c",
-  "apkUrl": "https://aka.doubaocdn.com/s/rmVf9xLJYr",
-  "notes": "专栏页底部新增评论区，评论可点赞（再点取消）",
+  "sha256": "d8dcde765b97862bfd59eea14c8f4bbd6e1384976a3813da85833742b216addf",
+  "apkUrl": "https://aka.doubaocdn.com/s/Perh9UFVje",
+  "notes": "签到完成后若有失败任务，会出现“重试失败任务 N 项”，只补跑失败的那几项",
   "updated": "2026-12-10"
 }
