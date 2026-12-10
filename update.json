@@ -1,9 +1,9 @@
 {
-  "versionCode": 156,
-  "versionName": "2.9.126",
+  "versionCode": 157,
+  "versionName": "2.9.127",
   "size": 251725,
-  "sha256": "48911456ed6b512c8b75ae10c2ac399cc85f09dac34ecb7670a66785ef3c87eb",
-  "apkUrl": "https://aka.doubaocdn.com/s/wSSRvR1kru",
-  "notes": "评论可点赞（再点取消）；详情页四页横滑翻页修好，顶栏加了《 2/4 》翻页箭头",
+  "sha256": "daaae46d2bc2f572cb6012d4e90112e607b14631f0214a4a84ca068f7dfb8863",
+  "apkUrl": "https://aka.doubaocdn.com/s/YxUpnAzRj8",
+  "notes": "弹幕新增合并重复（同屏同样的字只留一条）与同屏条数上限，挤屏视频不再糊成一片",
   "updated": "2026-12-10"
 }
