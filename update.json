@@ -1,9 +1,9 @@
 {
-  "versionCode": 151,
-  "versionName": "2.9.121",
+  "versionCode": 152,
+  "versionName": "2.9.122",
   "size": 247707,
-  "sha256": "e95321a2d7d8f222b68927a474febec915863c332e322931366686bf49b2a871",
-  "apkUrl": "https://aka.doubaocdn.com/s/LieEjjJYjV",
-  "notes": "网页登录：账号密码/短信登 B 站，自动收 Cookie",
+  "sha256": "731c9d27726774acbad6c2529daa60c4c92314fa83dde931c69ce74b1933ce48",
+  "apkUrl": "https://aka.doubaocdn.com/s/IOYxrqNVk2",
+  "notes": "UP 主空间可按关键词搜投稿；弹窗输入自动聚焦",
   "updated": "2026-12-10"
 }
