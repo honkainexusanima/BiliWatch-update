@@ -1,9 +1,9 @@
 {
-  "versionCode": 143,
-  "versionName": "2.9.113",
+  "versionCode": 144,
+  "versionName": "2.9.114",
   "size": 247707,
-  "sha256": "a93079440b274ab435861f059a2c72dd066101eed2c00d47701614efe62eb3fa",
-  "apkUrl": "https://aka.doubaocdn.com/s/GkS6nqpNMY",
-  "notes": "首页可屏蔽UP主，设置里可一键恢复",
+  "sha256": "bea6a3bdd18cdd019c1205497e6946ee7be8dc21931466f265278edf172cd0de",
+  "apkUrl": "https://aka.doubaocdn.com/s/gW2zMJCPPQ",
+  "notes": "收藏夹内支持标题关键词搜索与清除",
   "updated": "2026-12-10"
 }
