@@ -1,9 +1,9 @@
 {
-  "versionCode": 114,
-  "versionName": "2.9.84",
+  "versionCode": 115,
+  "versionName": "2.9.85",
   "size": 234027,
-  "sha256": "8fafdccdb905de6f7017b2664e068ed2b91342e4cc571ddf93f920654476df43",
-  "apkUrl": "https://aka.doubaocdn.com/s/x0gCViHKKa",
-  "notes": "画质列表只列真正可用的档：下载扩到 1080P+/4K 并按 accept_quality 过滤；播放页取不到档位时只留当前档",
-  "updated": "2026-12-09"
+  "sha256": "fadfe61e2331d8d9b2ba55f77da4e8bf260ef6dbb607425297e09a97857b241b",
+  "apkUrl": "https://aka.doubaocdn.com/s/L5nxu19fSC",
+  "notes": "分P可开关：详情页标题点一下展开/收起并记住状态；播放页侧栏「P」随时切分P并自动重新取流",
+  "updated": "2026-12-10"
 }
