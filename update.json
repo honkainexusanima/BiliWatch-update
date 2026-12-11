@@ -1,9 +1,9 @@
 {
-  "versionCode": 170,
-  "versionName": "2.9.140",
+  "versionCode": 171,
+  "versionName": "2.9.141",
   "size": 251725,
-  "sha256": "883853c742bc73195ad9d7a45e91ca964f59974af431f7ea7cc740b64e86a203",
-  "apkUrl": "https://aka.doubaocdn.com/s/47LMkakHCm",
-  "notes": "账号页补全资料：只有 UID 的账号会自动拉公开资料（昵称+头像）并落盘缓存，下次进页面直接显示",
+  "sha256": "bd4e837dd6d00343a1aed3212264eef6e012e8589afb1a0c655ee2fb9fc90391",
+  "apkUrl": "https://aka.doubaocdn.com/s/TnVQhOqDny",
+  "notes": "全界面布局统一：页面左右留白统一 8dp，卡片内边距统一 8/7，最小字号 7.5 提到 8，chip/pill/图标按钮加大触控高度",
   "updated": "2026-12-11"
 }
