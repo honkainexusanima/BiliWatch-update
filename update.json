@@ -1,9 +1,9 @@
 {
-  "versionCode": 185,
-  "versionName": "2.9.155",
-  "size": 240603,
-  "sha256": "c4ffb9dad53bd4dbf7b28f8f90aa5d2d9199cfaa7d9dbf2d86c4c064244c3017",
-  "apkUrl": "https://aka.doubaocdn.com/s/WJOLsaU6UQ",
-  "notes": "评论页头显示真实评论总数（共 N 条 · 已载 M，不再是「已载 M」）；直播间顶部显示在线人数与分区（如 在线 30.4 万 · 网游 · 英雄联盟）；播放器新增「上一P / 下一P」按钮，可在播放页按钮里添加，多分P循环切换；播放器按钮清单三张表（key/图标/名称）重新对齐，此前个别按钮名称与图标错位",
+  "versionCode": 186,
+  "versionName": "2.9.156",
+  "size": 244699,
+  "sha256": "87a2b3c276a1816c1a5aca37a2de03fa93bb588621e1de0a236a2eafbe4b74a3",
+  "apkUrl": "https://aka.doubaocdn.com/s/DEC9E7VeA9",
+  "notes": "新增「视频笔记」：播放页按钮加「笔」，随时按当前时间点记一句，点笔记直接跳到那一刻，长按删单条，同一秒重复写会覆盖，只存本机不联网；新增「截图保存」：播放页按钮加「截」，把当前画面存成 PNG 到本应用图片目录并让相册可见；弹幕开关状态现在会记住，下次打开沿用上次开/关",
   "updated": "2026-12-11"
 }
