@@ -1,9 +1,9 @@
 {
-  "versionCode": 179,
-  "versionName": "2.9.149",
-  "size": 236507,
-  "sha256": "cd800bfc9e9f6fd695b3c015498917b9a702ba988fda3b6511329f50ac73e907",
-  "apkUrl": "https://aka.doubaocdn.com/s/SODgXWdnv3",
-  "notes": "修菜单页布局：原来 grid() 按行内实际个数分配权重，只有两项的行每格占一半、三项的行占三分之一，所以各行的图标横向位置对不齐、看起来忽宽忽窄。现改为固定三列，不足的格子用透明占位 View 顶住，所有行宽度与间距完全一致；行内边距统一 3dp，每行固定 3dp 上下间距",
+  "versionCode": 180,
+  "versionName": "2.9.150",
+  "size": 240603,
+  "sha256": "c83bd296dafe884b41331cfda59cea1c060e28a6ee6db69d6d39ac0903ec5f89",
+  "apkUrl": "https://aka.doubaocdn.com/s/LT1GVrViHi",
+  "notes": "修长按与滑动的误触。详情页评论不再整卡长按弹「评论操作」，改为评论头部右侧的小「⋯」点按打开，复制评论照旧，但怎么滑都不会误触发；底层长按守卫同时加固：静止时长 800ms、位移阈值 6dp，且触发前再确认父滚动容器没有动过、视图仍处于按下状态，任一不满足即放弃",
   "updated": "2026-12-11"
 }
