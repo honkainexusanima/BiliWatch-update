@@ -1,9 +1,9 @@
 {
-  "versionCode": 172,
-  "versionName": "2.9.142",
+  "versionCode": 173,
+  "versionName": "2.9.143",
   "size": 255821,
-  "sha256": "6b3c015d5139bad6bae1562698cf53ba3d3a48e4e83b0554d5ded92c555f6345",
-  "apkUrl": "https://aka.doubaocdn.com/s/U0Qy2tA9eh",
-  "notes": "新增多账号模式：可开关、选主账号与参与账号。首页推荐/个人信息跟随主账号；点赞、投币、收藏、分享、评论、关注、三连会在所有已选账号上各执行一次，并提示成功账号数",
+  "sha256": "f237da6decffb9e92368aebf1e3dd38106da747ccb76a294077eb9522ce13c40",
+  "apkUrl": "https://aka.doubaocdn.com/s/bBdgghzY0e",
+  "notes": "关注按钮自动同步真实状态：视频详情页 UP 主卡片、UP 主主页进入时先查一次关系接口，已关注则直接显示「已关注」；关注/取关后本地状态同步，不再每次点击重新请求",
   "updated": "2026-12-11"
 }
