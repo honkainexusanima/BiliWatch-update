@@ -1,9 +1,9 @@
 {
-  "versionCode": 174,
-  "versionName": "2.9.144",
-  "size": 255821,
-  "sha256": "c271c7fd0934e41280a726a7f671550143e03a626f9c567c8477c8d9a6ecb28d",
-  "apkUrl": "https://aka.doubaocdn.com/s/OXWyEcLd6s",
-  "notes": "全部功能实测中修掉两处失效：①取消点赞接口 like=0 已改判参数错误，改用 like=2（2.9.122 起一直失效）；②直播推荐/分区改用仍在服务的 room/v1 接口，旧 second/getList 已稳定返回 -352，直播页不会再空列表",
+  "versionCode": 175,
+  "versionName": "2.9.145",
+  "size": 227149,
+  "sha256": "8ad1a72db95e4df1af22a1ba6ed9bf581bd6bdb638f93827839f3d1fb73db64b",
+  "apkUrl": "https://aka.doubaocdn.com/s/Pp7zV3IG7W",
+  "notes": "安装包 255KB → 222KB（-11%）。手表端 dex 占 96%，逐字节微调无效，故整块移除相机扫码解码链（Camera + ZXing，约 28KB）：不再有「扫一扫」按钮与相机权限，登录仍可用「出示登录码 / 粘贴登录信息」，其余功能一项未动",
   "updated": "2026-12-11"
 }
