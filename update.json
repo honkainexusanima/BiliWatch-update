@@ -1,9 +1,9 @@
 {
-  "versionCode": 180,
-  "versionName": "2.9.150",
+  "versionCode": 181,
+  "versionName": "2.9.151",
   "size": 240603,
-  "sha256": "c83bd296dafe884b41331cfda59cea1c060e28a6ee6db69d6d39ac0903ec5f89",
-  "apkUrl": "https://aka.doubaocdn.com/s/LT1GVrViHi",
-  "notes": "修长按与滑动的误触。详情页评论不再整卡长按弹「评论操作」，改为评论头部右侧的小「⋯」点按打开，复制评论照旧，但怎么滑都不会误触发；底层长按守卫同时加固：静止时长 800ms、位移阈值 6dp，且触发前再确认父滚动容器没有动过、视图仍处于按下状态，任一不满足即放弃",
+  "sha256": "e556ee9db08dc41112122fc094f5ea1c230e3e0bda88ab07adba79916399ff18",
+  "apkUrl": "https://aka.doubaocdn.com/s/UJj1ej5VYD",
+  "notes": "正文不再截断。评论、楼中楼、动态正文、文章评论、视频简介、UP 签名、账号资料、更新日志一律全文直出，不再出现「展开全文 / 显示更多」这类按钮，也不再用省略号截断；短视频简介可长按选中复制。信息列表里的标题、时间等单行标签仍保留单行省略，保证列表可读",
   "updated": "2026-12-11"
 }
