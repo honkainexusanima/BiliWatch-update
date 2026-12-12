@@ -6,8 +6,8 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 - 版本：**2.9.194**（versionCode 224）
 - 主包：**373,018 字节**（约 364 KB）
-- SHA-256：`7d08bca9539949dc9abf527a83d82caa384b407ac3b96157cfa7684e46b4141e`
-- 下载：https://aka.doubaocdn.com/s/Hbq0taSEBX
+- SHA-256：`41dcd81230337ef014c08091261fa928a639be50501adfed0554f0bde11e65d2`
+- 下载：https://aka.doubaocdn.com/s/YxhFAbJXXu
 - 更新清单：[`update.json`](./update.json)
 
 ### 2.9.194 更新
@@ -18,6 +18,7 @@ YouTube 播放器、视频详情、消息改为复用主应用原组件，不再
 - 视频详情由主应用 `VideoDetailActivity` 读取 YouTube 官方 oEmbed 元数据，按原详情布局渲染标题、封面、UP 名、统计、四页滑动。
 - 播放由主应用 `PlayerActivity` 承载，画面使用 YouTube 官方 IFrame Player；沉浸式、横竖屏、返回与原播放页一致。
 - 消息由主应用 `MessagesActivity` 的 YouTube 通知分支承载，复用原消息页外壳。
+- 扩展把 YouTube 登录 Cookie 交给详情 / 播放 / 消息页，免去在三个页面重复登录。
 - 详情 / 播放 / 消息三个组件只对同签名扩展开放，其他应用无权限调用。
 
 ### 2.9.193 / 2.9.192
@@ -41,7 +42,7 @@ YouTube 播放器、视频详情、消息改为复用主应用原组件，不再
 
 1. 主包最低 Android 7.0（API 24），无需 Google 服务。
 2. 扫码登录需另装 **扫码助手 1.3**：https://aka.doubaocdn.com/s/xnnyZyHsHN
-3. **YouTube 扩展 1.2**：https://aka.doubaocdn.com/s/kfKPJmHvPV
+3. **YouTube 扩展 1.2**：https://aka.doubaocdn.com/s/FHuKbXDGxn
    - 安装后没有独立桌面图标；从 BiliWatch 菜单「YouTube」进入。
    - 视频详情 / 播放 / 消息复用主应用组件，扩展不再重复造界面。
    - 卸载入口在「设置 → YouTube 扩展」。
