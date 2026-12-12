@@ -6,15 +6,15 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 - 版本：**2.9.192**（versionCode 222）
 - 主包：**368,922 字节**（约 360 KB）
-- SHA-256：`0b508bb2c772b36fdc4dc2dd8462d4e839927a527262b3c80fe471a80f98d465`
-- 下载：https://aka.doubaocdn.com/s/EK0ZdktCVC
+- SHA-256：`56317ddf88a7f34b0cb5554342317ea3ef23feeeb2feb86dd2cf7edb559f3f40`
+- 下载：https://aka.doubaocdn.com/s/k33PyP2YeT
 - 更新清单：[`update.json`](./update.json)
 
 ### 2.9.192 更新
 
 - 修复扫码助手把主应用误判为非法调用方（caller 为 `com.bili.watch` 时直接返回 `caller_required`）导致点扫码必失败的问题。
 - 主应用兼容扫码助手新旧两版返回；旧版只回 `app_name` / `message` 也能确认登录。
-- 删除账号安全中心里与设置页重复的「备份 / 恢复 / 导出账号数据」入口。
+- 删除账号安全中心里与设置、探索页重复的「备份 / 恢复 / 导出账号数据 / 登录记录 / 关于」入口。
 - 启动图标由 4 份重复矢量层改为单张 PNG；菜单图标仍统一取图标包。
 - 更新日志只保留最近版本，减少重复文案；包体从 390,311 字节压到 368,922 字节。
 
