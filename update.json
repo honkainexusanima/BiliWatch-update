@@ -1,13 +1,13 @@
 {
-  "versionCode": 220,
-  "versionName": "2.9.190",
-  "size": 373927,
-  "sha256": "ac99a90f50347b967c99059d3b7137459fd2b04537803a109b613eba7add723f",
-  "apkUrl": "https://aka.doubaocdn.com/s/rqRVQx3NHS",
+  "versionCode": 221,
+  "versionName": "2.9.191",
+  "size": 390311,
+  "sha256": "c7712ec44d48aa2be57cdbb6d69d6b5b5372a8312f712b6f4e2d4700d62feb5f",
+  "apkUrl": "https://aka.doubaocdn.com/s/IPB25AcGLx",
   "scanUrl": "https://aka.doubaocdn.com/s/VCshQEICht",
   "youtubeExtUrl": "https://aka.doubaocdn.com/s/n5mLMux9K4",
   "youtubeExtSize": 38384,
   "youtubeExtSha256": "b83ff3c79f86fdc2f422b60e2102acc3cdb73a7411f9adff4a1d4e0ef59bdb73",
-  "notes": "新增漫画推荐、会员购、数据看板；漫画支持本地搜索/排序/长按复制，会员购支持城市与关键词筛选/价格开盘排序；看板汇总等级经验、硬币、粉丝关注、播放获赞与十个直达入口；修复直播分区、排行榜、会员购横向分类只能上下滑的问题。",
+  "notes": "新增评论过滤器（关键词/白名单/正则/点赞回复门槛/图片链接长短评论，预设与导入导出）；评论支持分享、点踩、举报；新增账号数据导出（16 类 CSV/JSON）与账号安全中心（九项自检、失效账号清理、安全入口、登录记录）；漫画加题材筛选与三种排序，会员购加四种排序/有票/免费筛选与票价；看板加复制分享和十个快捷入口。",
   "updated": "2026-12-12"
 }
