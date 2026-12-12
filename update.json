@@ -1,9 +1,9 @@
 {
-  "versionCode": 210,
-  "versionName": "2.9.180",
+  "versionCode": 211,
+  "versionName": "2.9.181",
   "size": 302043,
-  "sha256": "29e6326e0f4686dc260ec31066fd3585aaced85c59099a8fbd7e5c10e9919ebb",
-  "apkUrl": "https://aka.doubaocdn.com/s/qMbTrk6VdL",
-  "notes": "完整版字体改用 GitHub「米游社手表版」fonts/ 根目录的原始大字体：原神 11MB、崩坏因缘精灵 15MB、官方字幕 8MB、游戏内建 12MB、港澳台 5MB、学习强国 9MB 等，不再用之前 2-4MB 的压缩版；精简版不变。已下过旧压缩版的会识别为旧版，点完整版可重新下载替换。",
+  "sha256": "1f72abf4fba2a97944657c4d66aac5f29815cf9148e309f15e12bc9695498655",
+  "apkUrl": "https://aka.doubaocdn.com/s/z6SFNoUybH",
+  "notes": "评论、楼中楼与回复页的点赞数不再用红色 ♥ 表情，改为主题同色的线框心形图标加数字；未点赞时为灰色空图标，点赞成功后才变成强调色，失败自动退回灰色。",
   "updated": "2026-12-12"
 }
