@@ -1,9 +1,9 @@
 {
-  "versionCode": 202,
-  "versionName": "2.9.172",
+  "versionCode": 203,
+  "versionName": "2.9.173",
   "size": 302043,
-  "sha256": "d08abcaa6b72dd1937e09f67a36b0e500689374a35ad3a7e8fa7f6c20a84cade",
-  "apkUrl": "https://aka.doubaocdn.com/s/oA1MezJfte",
-  "notes": "修菜单排序拖动：磁贴里的图标和文字原来会吃掉触摸事件，只有在磁贴缝隙长按才能浮起，现在整块磁贴都能按；按住不动才进入拖动，手指先滑动会正常滚动列表，不再卡住也不会误拖；拖动浮层按磁贴真实尺寸计算位置，不再偏到手指一侧；松手后立即保存并保持滚动位置。",
+  "sha256": "b927f777321be8be1a55b7c18eb21506fd0a49e98c411eeda0b52d7af4f779bc",
+  "apkUrl": "https://aka.doubaocdn.com/s/GZTCchFr31",
+  "notes": "字体按「米游社手表版」的做法重做：导入 TTF/OTF 与在线下载都落到 files/font/ 下，按字体名分文件保存，已下载的可以随时来回切换、长按删除，单删当前字体会自动回落系统字体；下载与导入都校验文件头、Typeface 能否解析、文件大小与 SHA-256，失败不覆盖正在用的字体；下载和导入会在通知栏显示百分比进度；字体页新增 4 行预览；文件选择器限定字体 MIME；弹窗输入框同样套用自定义字体。",
   "updated": "2026-12-12"
 }
