@@ -1,9 +1,9 @@
 {
-  "versionCode": 209,
-  "versionName": "2.9.179",
+  "versionCode": 210,
+  "versionName": "2.9.180",
   "size": 302043,
-  "sha256": "1478f6a2ee95ec16e7d796d6b4debeb6a2f5fccb30b75a6b38a5225120b05494",
-  "apkUrl": "https://aka.doubaocdn.com/s/GDkudMVAFv",
-  "notes": "压体积、清冗余：评论分页与动态评论合并成一套解析，删掉 6 个从未被调用的旧方法；打包链新增 dex 瘦身，去掉调试信息后重新汇编，指令数与逻辑完全不变。APK 从 310KB 降到 302KB，功能一个没少。",
+  "sha256": "29e6326e0f4686dc260ec31066fd3585aaced85c59099a8fbd7e5c10e9919ebb",
+  "apkUrl": "https://aka.doubaocdn.com/s/qMbTrk6VdL",
+  "notes": "完整版字体改用 GitHub「米游社手表版」fonts/ 根目录的原始大字体：原神 11MB、崩坏因缘精灵 15MB、官方字幕 8MB、游戏内建 12MB、港澳台 5MB、学习强国 9MB 等，不再用之前 2-4MB 的压缩版；精简版不变。已下过旧压缩版的会识别为旧版，点完整版可重新下载替换。",
   "updated": "2026-12-12"
 }
