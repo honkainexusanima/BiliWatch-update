@@ -1,9 +1,9 @@
 {
-  "versionCode": 216,
-  "versionName": "2.9.186",
+  "versionCode": 217,
+  "versionName": "2.9.187",
   "size": 361639,
-  "sha256": "b491a345c505b55355d382289a0372412eed0310ba822c78d9b6a28cd8d5b8e8",
-  "apkUrl": "https://aka.doubaocdn.com/s/TlNXkCumw0",
-  "notes": "新增创作中心（本人数据+最近投稿，可刷新）；关注列表支持多选批量取关并走多账号；专栏榜新增 9 类筛选；视频简介网址可点开、标签长按复制；专栏榜补分类归属。",
+  "sha256": "900151135748d1c296ae58dae4e78b9261c82fc34c95f20e16b12624250b3717",
+  "apkUrl": "https://aka.doubaocdn.com/s/qayWHgi5Q9",
+  "notes": "新增粉丝勋章墙（等级/亲密度/今日投喂/亮牌，点进 UP 空间）；新增 UP 充电月榜（本月总额与支持者排名）；UP 空间加充电入口；直播间加在线榜（贡献值、财富等级、舰长等级，可翻页）。",
   "updated": "2026-12-12"
 }
