@@ -2,14 +2,14 @@
   "versionCode": 222,
   "versionName": "2.9.192",
   "size": 368922,
-  "sha256": "0b508bb2c772b36fdc4dc2dd8462d4e839927a527262b3c80fe471a80f98d465",
-  "apkUrl": "https://aka.doubaocdn.com/s/EK0ZdktCVC",
+  "sha256": "56317ddf88a7f34b0cb5554342317ea3ef23feeeb2feb86dd2cf7edb559f3f40",
+  "apkUrl": "https://aka.doubaocdn.com/s/k33PyP2YeT",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
   "youtubeExtUrl": "https://aka.doubaocdn.com/s/n5mLMux9K4",
   "youtubeExtSize": 38384,
   "youtubeExtSha256": "b83ff3c79f86fdc2f422b60e2102acc3cdb73a7411f9adff4a1d4e0ef59bdb73",
-  "notes": "修复扫码助手把主应用误判为非法调用方导致扫码直接失败；兼容助手新旧返回，下载入口更新到扫码助手 1.3；删除安全中心与设置重复的备份/恢复、导出入口；启动图标合并为单张 PNG；更新日志精简；包体 390311→368922 字节。",
+  "notes": "修复扫码助手把主应用误判为非法调用方导致扫码直接失败；兼容助手新旧返回，下载入口更新到扫码助手 1.3；删除安全中心与设置、探索页重复的备份/恢复/导出/登录记录入口；启动图标合并为单张 PNG；更新日志精简；包体 390311→368922 字节。",
   "updated": "2026-12-12"
 }
