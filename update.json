@@ -1,9 +1,9 @@
 {
-  "versionCode": 211,
-  "versionName": "2.9.181",
-  "size": 302043,
-  "sha256": "1f72abf4fba2a97944657c4d66aac5f29815cf9148e309f15e12bc9695498655",
-  "apkUrl": "https://aka.doubaocdn.com/s/z6SFNoUybH",
-  "notes": "评论、楼中楼与回复页的点赞数不再用红色 ♥ 表情，改为主题同色的线框心形图标加数字；未点赞时为灰色空图标，点赞成功后才变成强调色，失败自动退回灰色。",
+  "versionCode": 212,
+  "versionName": "2.9.182",
+  "size": 314331,
+  "sha256": "f5f2c4f311ebda8830c876f6f22ac34f8e94f35243146c4d6aba530af306c799",
+  "apkUrl": "https://aka.doubaocdn.com/s/QRjGrwjFJe",
+  "notes": "新增探索页：热搜榜、追番日历、硬币/经验/登录记录、大会员中心、话题广场与话题动态、全部笔记；UP 系列视频可打开；播放器在线流补齐播完连播与多媒体键；搜索增加时长与分区筛选；详情页显示视频笔记入口。",
   "updated": "2026-12-12"
 }
