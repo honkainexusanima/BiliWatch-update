@@ -1,9 +1,9 @@
 {
-  "versionCode": 205,
-  "versionName": "2.9.175",
+  "versionCode": 206,
+  "versionName": "2.9.176",
   "size": 302043,
-  "sha256": "0badcfedb405be6195ed432239c43383ac57814a5dc63bebc878ccf405a7adb4",
-  "apkUrl": "https://aka.doubaocdn.com/s/7BpxX7XPps",
-  "notes": "登录页二维码点一下可以全屏放大：黑底白码、撑满屏幕只留一点边，方便手表摄像头或者手机隔远点扫；点任意处关闭，换码后放大页跟着显示最新的那张。",
+  "sha256": "ee92c249386d0cc72326bd7f45bef43dcee9551d8ccebae40f13afca9d1182aa",
+  "apkUrl": "https://aka.doubaocdn.com/s/2UjK44d2pl",
+  "notes": "本轮专查联网，修 13 处：请求头不再把空格删光；4xx 不再盲目重试；WBI 签名拼 URL 不再误伤路径；gzip 丢头也能解；下载校验长度并删残包；取流不再清空 Cookie；搜索补 w_rid（不带签名实测 412）；图片检查状态码；语言包下载带进度与 SHA 校验；缺 buvid3 时首个接口前自动补指纹（缺它详情 412、评论 -352），失败 60 秒内不重复打；空指纹不落盘；非 JSON 错误页按状态码给人话提示。",
   "updated": "2026-12-12"
 }
