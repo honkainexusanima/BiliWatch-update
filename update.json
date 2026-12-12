@@ -1,9 +1,9 @@
 {
-  "versionCode": 224,
-  "versionName": "2.9.194",
-  "size": 373018,
-  "sha256": "41dcd81230337ef014c08091261fa928a639be50501adfed0554f0bde11e65d2",
-  "apkUrl": "https://aka.doubaocdn.com/s/YxhFAbJXXu",
+  "versionCode": 225,
+  "versionName": "2.9.195",
+  "size": 360730,
+  "sha256": "1fe83e8138499a822c6ee52178a4e812f3bf70b67538601add6372d105fe471e",
+  "apkUrl": "https://aka.doubaocdn.com/s/Awj2iQTZb9",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "YouTube 播放器、视频详情、消息改为复用主应用组件：扩展只负责列表/搜索和视频点击路由，视频详情走 VideoDetailActivity（官方 oEmbed 元数据），播放走 PlayerActivity（YouTube 官方 IFrame Player），消息走 MessagesActivity 通知分支；登录 Cookie 由扩展带给主应用，不再复制三套界面。",
+  "notes": "2.9.195 压体积不减功能：图标统一按调色板量化、启动图缩小，重复日志和扩展说明精简；YouTube 详情、播放、消息仍复用主应用组件，功能未减。",
   "updated": "2026-12-13"
 }
