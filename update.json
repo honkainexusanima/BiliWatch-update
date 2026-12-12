@@ -1,9 +1,9 @@
 {
-  "versionCode": 204,
-  "versionName": "2.9.174",
+  "versionCode": 205,
+  "versionName": "2.9.175",
   "size": 302043,
-  "sha256": "1c2f9b2ef1a92d47890253c7e7fc9a8c846989038989b05613006a749c717760",
-  "apkUrl": "https://aka.doubaocdn.com/s/nf7VvHCqov",
-  "notes": "修菜单里「消息」磁贴左偏：它外面套了一层用于放未读红点的容器，内层磁贴按左上角摆放，没有跟着三列等宽居中；现在容器占满整格、磁贴水平居中，红点按磁贴宽度偏到右上角，不再贴到格子边缘。",
+  "sha256": "0badcfedb405be6195ed432239c43383ac57814a5dc63bebc878ccf405a7adb4",
+  "apkUrl": "https://aka.doubaocdn.com/s/7BpxX7XPps",
+  "notes": "登录页二维码点一下可以全屏放大：黑底白码、撑满屏幕只留一点边，方便手表摄像头或者手机隔远点扫；点任意处关闭，换码后放大页跟着显示最新的那张。",
   "updated": "2026-12-12"
 }
