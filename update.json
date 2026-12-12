@@ -1,9 +1,10 @@
 {
-  "versionCode": 217,
-  "versionName": "2.9.187",
-  "size": 361639,
-  "sha256": "900151135748d1c296ae58dae4e78b9261c82fc34c95f20e16b12624250b3717",
-  "apkUrl": "https://aka.doubaocdn.com/s/qayWHgi5Q9",
-  "notes": "新增粉丝勋章墙（等级/亲密度/今日投喂/亮牌，点进 UP 空间）；新增 UP 充电月榜（本月总额与支持者排名）；UP 空间加充电入口；直播间加在线榜（贡献值、财富等级、舰长等级，可翻页）。",
+  "versionCode": 218,
+  "versionName": "2.9.188",
+  "size": 365735,
+  "sha256": "11905c62d898653de56fff2d1f8d7dbd26a9c0718b92a9ba621caf9c2bac6d05",
+  "apkUrl": "https://aka.doubaocdn.com/s/BviahR7vRf",
+  "scanUrl": "https://aka.doubaocdn.com/s/VCshQEICht",
+  "notes": "扫码缺「扫码助手」时弹安装引导：兼容新旧两套包名/action，提供下载、复制链接、已安装重试和改用粘贴登录，清单补可见性声明。",
   "updated": "2026-12-12"
 }
