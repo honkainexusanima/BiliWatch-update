@@ -1,9 +1,9 @@
 {
-  "versionCode": 206,
-  "versionName": "2.9.176",
-  "size": 302043,
-  "sha256": "ee92c249386d0cc72326bd7f45bef43dcee9551d8ccebae40f13afca9d1182aa",
-  "apkUrl": "https://aka.doubaocdn.com/s/2UjK44d2pl",
-  "notes": "本轮专查联网，修 13 处：请求头不再把空格删光；4xx 不再盲目重试；WBI 签名拼 URL 不再误伤路径；gzip 丢头也能解；下载校验长度并删残包；取流不再清空 Cookie；搜索补 w_rid（不带签名实测 412）；图片检查状态码；语言包下载带进度与 SHA 校验；缺 buvid3 时首个接口前自动补指纹（缺它详情 412、评论 -352），失败 60 秒内不重复打；空指纹不落盘；非 JSON 错误页按状态码给人话提示。",
+  "versionCode": 207,
+  "versionName": "2.9.177",
+  "size": 306139,
+  "sha256": "aaf2b94719e3201b2e932d4dc5ce748c87c56b7b60c4e54531984689010dc41b",
+  "apkUrl": "https://aka.doubaocdn.com/s/5Djg9s8fZK",
+  "notes": "楼中楼重做。修掉旧版三个硬伤：主接口只带 2 条预览却直接跳第 2 页，第 3-20 条永远看不到；在楼中楼点某条回复时拿它自己的 rpid 当 root，打开永远是空页；回复页只能看不能回也不能赞。现在首次展开拉第 1 页并按接口顺序重排，按 page.count 判尾页；新增完整回复页（根评论原文、总数、头像/时间/点赞），可对任意一层回复，root 与 parent 分开传；发完原地刷新不清空已看楼层；视频 type=1、动态 11、专栏 12 各按自己的类型取楼中楼和发回复。",
   "updated": "2026-12-12"
 }
