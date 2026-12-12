@@ -1,9 +1,9 @@
 {
-  "versionCode": 212,
-  "versionName": "2.9.182",
-  "size": 314331,
-  "sha256": "f5f2c4f311ebda8830c876f6f22ac34f8e94f35243146c4d6aba530af306c799",
-  "apkUrl": "https://aka.doubaocdn.com/s/QRjGrwjFJe",
-  "notes": "新增探索页：热搜榜、追番日历、硬币/经验/登录记录、大会员中心、话题广场与话题动态、全部笔记；UP 系列视频可打开；播放器在线流补齐播完连播与多媒体键；搜索增加时长与分区筛选；详情页显示视频笔记入口。",
+  "versionCode": 213,
+  "versionName": "2.9.183",
+  "size": 345255,
+  "sha256": "8eb6e9a528ab05291dfc738d9b0c98a9c1f4fa00df625e2e149c1e7dc933cb7f",
+  "apkUrl": "https://aka.doubaocdn.com/s/uMYHzJI0oU",
+  "notes": "图标统一改用用户提供的 icons.zip：导航、评论、点赞、点踩、分享、搜索、设置、播放器、全屏、倍速、字幕、返回、关闭、时钟、星标、更多、黑名单、刷新、扫码、火焰、编辑、删除等 33 枚核心图标；裁边后统一为 40px 白色透明图，运行时按主题色着色并缓存。后续新增图标只从该包取。",
   "updated": "2026-12-12"
 }
