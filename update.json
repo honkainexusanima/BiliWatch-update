@@ -1,9 +1,9 @@
 {
-  "versionCode": 213,
-  "versionName": "2.9.183",
-  "size": 345255,
-  "sha256": "8eb6e9a528ab05291dfc738d9b0c98a9c1f4fa00df625e2e149c1e7dc933cb7f",
-  "apkUrl": "https://aka.doubaocdn.com/s/uMYHzJI0oU",
-  "notes": "图标统一改用用户提供的 icons.zip：导航、评论、点赞、点踩、分享、搜索、设置、播放器、全屏、倍速、字幕、返回、关闭、时钟、星标、更多、黑名单、刷新、扫码、火焰、编辑、删除等 33 枚核心图标；裁边后统一为 40px 白色透明图，运行时按主题色着色并缓存。后续新增图标只从该包取。",
+  "versionCode": 214,
+  "versionName": "2.9.184",
+  "size": 353447,
+  "sha256": "5d40d30ffcbd55f07bb21f88c023fdb609795ccf3457c6a30500b74d35c75895",
+  "apkUrl": "https://aka.doubaocdn.com/s/vw7oDE2JtD",
+  "notes": "新增番剧索引（5 类×6 排序×3 状态）、每周必看、番剧季度切换；UP 空间补追番/关注/粉丝/直播间/公告/私信；搜索联想词；视频与动态卡片长按快捷菜单；稍后再看/历史支持列表搜索、导出、清空；播放器新增截图保存。",
   "updated": "2026-12-12"
 }
