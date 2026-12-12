@@ -1,13 +1,13 @@
 {
-  "versionCode": 219,
-  "versionName": "2.9.189",
-  "size": 369831,
-  "sha256": "8eb1d7c2942ee047c27f7825e4acc38cf849c5ce955241d40b731d89eb5c4bb7",
-  "apkUrl": "https://aka.doubaocdn.com/s/3NiOMGXxUV",
+  "versionCode": 220,
+  "versionName": "2.9.190",
+  "size": 373927,
+  "sha256": "ac99a90f50347b967c99059d3b7137459fd2b04537803a109b613eba7add723f",
+  "apkUrl": "https://aka.doubaocdn.com/s/rqRVQx3NHS",
   "scanUrl": "https://aka.doubaocdn.com/s/VCshQEICht",
   "youtubeExtUrl": "https://aka.doubaocdn.com/s/n5mLMux9K4",
   "youtubeExtSize": 38384,
   "youtubeExtSha256": "b83ff3c79f86fdc2f422b60e2102acc3cdb73a7411f9adff4a1d4e0ef59bdb73",
-  "notes": "新增 YouTube 可选扩展：主包只放入口与下载器，扩展独立 APK 按需下载校验安装；扩展含首页/热门/订阅/我的、搜索、全屏视频、网页登录、电视登录码、Cookie 导入导出、历史/稍后观看/喜欢/媒体库/通知、创作者工作室与桌面版切换。",
+  "notes": "新增漫画推荐、会员购、数据看板；漫画支持本地搜索/排序/长按复制，会员购支持城市与关键词筛选/价格开盘排序；看板汇总等级经验、硬币、粉丝关注、播放获赞与十个直达入口；修复直播分区、排行榜、会员购横向分类只能上下滑的问题。",
   "updated": "2026-12-12"
 }
