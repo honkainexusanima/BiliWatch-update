@@ -1,9 +1,9 @@
 {
-  "versionCode": 208,
-  "versionName": "2.9.178",
-  "size": 310235,
-  "sha256": "4dae28c1d69ac065007904102e84f2517d63a24b1543952d2beb21b5a96e7306",
-  "apkUrl": "https://aka.doubaocdn.com/s/VBRE2zCHEG",
-  "notes": "字体分成精简版和完整版两个下载项，9 款都有。点字体名先选版本，标着体积和是否已下载，已下过的直接切换。精简版只保留 GB2312 常用字、界面用字和假名，用 fonttools 重新子集化：原神 2.2MB→1.18MB，崩铁官方字幕 3.7MB→1.98MB，崩铁港澳台 1.23MB→0.68MB，绝区零细 1.63MB→0.86MB，其余普遍减半；完整版保持原字体全部字形。两版落成不同文件名（xxx.ttf / xxx-lite.ttf），可同时安装互不覆盖，下载校验字节数与 SHA-256，安装后分别显示为「原神」「原神 精简版」。",
+  "versionCode": 209,
+  "versionName": "2.9.179",
+  "size": 302043,
+  "sha256": "1478f6a2ee95ec16e7d796d6b4debeb6a2f5fccb30b75a6b38a5225120b05494",
+  "apkUrl": "https://aka.doubaocdn.com/s/GDkudMVAFv",
+  "notes": "压体积、清冗余：评论分页与动态评论合并成一套解析，删掉 6 个从未被调用的旧方法；打包链新增 dex 瘦身，去掉调试信息后重新汇编，指令数与逻辑完全不变。APK 从 310KB 降到 302KB，功能一个没少。",
   "updated": "2026-12-12"
 }
