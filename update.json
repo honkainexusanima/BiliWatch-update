@@ -1,10 +1,13 @@
 {
-  "versionCode": 218,
-  "versionName": "2.9.188",
-  "size": 365735,
-  "sha256": "11905c62d898653de56fff2d1f8d7dbd26a9c0718b92a9ba621caf9c2bac6d05",
-  "apkUrl": "https://aka.doubaocdn.com/s/BviahR7vRf",
+  "versionCode": 219,
+  "versionName": "2.9.189",
+  "size": 369831,
+  "sha256": "8eb1d7c2942ee047c27f7825e4acc38cf849c5ce955241d40b731d89eb5c4bb7",
+  "apkUrl": "https://aka.doubaocdn.com/s/3NiOMGXxUV",
   "scanUrl": "https://aka.doubaocdn.com/s/VCshQEICht",
-  "notes": "扫码缺「扫码助手」时弹安装引导：兼容新旧两套包名/action，提供下载、复制链接、已安装重试和改用粘贴登录，清单补可见性声明。",
+  "youtubeExtUrl": "https://aka.doubaocdn.com/s/n5mLMux9K4",
+  "youtubeExtSize": 38384,
+  "youtubeExtSha256": "b83ff3c79f86fdc2f422b60e2102acc3cdb73a7411f9adff4a1d4e0ef59bdb73",
+  "notes": "新增 YouTube 可选扩展：主包只放入口与下载器，扩展独立 APK 按需下载校验安装；扩展含首页/热门/订阅/我的、搜索、全屏视频、网页登录、电视登录码、Cookie 导入导出、历史/稍后观看/喜欢/媒体库/通知、创作者工作室与桌面版切换。",
   "updated": "2026-12-12"
 }
