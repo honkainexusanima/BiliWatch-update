@@ -1,9 +1,9 @@
 {
-  "versionCode": 214,
-  "versionName": "2.9.184",
-  "size": 353447,
-  "sha256": "5d40d30ffcbd55f07bb21f88c023fdb609795ccf3457c6a30500b74d35c75895",
-  "apkUrl": "https://aka.doubaocdn.com/s/vw7oDE2JtD",
-  "notes": "新增番剧索引（5 类×6 排序×3 状态）、每周必看、番剧季度切换；UP 空间补追番/关注/粉丝/直播间/公告/私信；搜索联想词；视频与动态卡片长按快捷菜单；稍后再看/历史支持列表搜索、导出、清空；播放器新增截图保存。",
+  "versionCode": 215,
+  "versionName": "2.9.185",
+  "size": 357543,
+  "sha256": "75732922b9cc5dd8abbd44da42e7c67df3f171a0a012875972a6d44cc20c4ff3",
+  "apkUrl": "https://aka.doubaocdn.com/s/WktveUn6MT",
+  "notes": "新增专栏榜与 UP 主空间专栏列表；关注动态支持全部/视频/专栏/图文筛选；关注列表可搜索并导出昵称+UID+空间链接；粉丝支持长按复制/进空间；排行榜/每周必看接入共用视频长按菜单；搜索用户与专栏、直播列表补长按操作；UP 空间按钮拆两排不再挤出屏幕。",
   "updated": "2026-12-12"
 }
