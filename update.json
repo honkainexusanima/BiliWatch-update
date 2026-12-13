@@ -1,9 +1,9 @@
 {
-  "versionCode": 226,
-  "versionName": "2.9.196",
-  "size": 360730,
-  "sha256": "a0966492cd7901df389a04c789d03caf968a8165962514424cedc04fc437b769",
-  "apkUrl": "https://aka.doubaocdn.com/s/8ORo7dctR0",
+  "versionCode": 227,
+  "versionName": "2.9.197",
+  "size": 340250,
+  "sha256": "225f0d1ed3198fc3fb5a27600c939966195d80d829a2fc3968cc02f9a5c72990",
+  "apkUrl": "https://aka.doubaocdn.com/s/bTthouC9G7",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "2.9.196 修复：分享链接 BV 号大小写被改写、分享文案截取、外部应用打开视频的 URI 授权、开播通知在 Android 12+ 触发、扫码导入无调用方校验、GIF 上传 MIME、非英文语言环境下 WBI 签名/更新哈希异常。",
+  "notes": "2.9.197 精简工具箱：删除与 B 站 / YouTube 无关的通用文本、编码、进制、日期、密码、颜色、计算等约 40 项工具，只保留热搜、追番日历、硬币/经验/登录记录、大会员、话题、笔记与链接识别/BV-AV/时长/短链/剪贴板等站内工具，包体减少 20,480 字节。",
   "updated": "2026-12-13"
 }
