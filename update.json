@@ -1,9 +1,9 @@
 {
-  "versionCode": 227,
-  "versionName": "2.9.197",
-  "size": 340250,
-  "sha256": "225f0d1ed3198fc3fb5a27600c939966195d80d829a2fc3968cc02f9a5c72990",
-  "apkUrl": "https://aka.doubaocdn.com/s/bTthouC9G7",
+  "versionCode": 228,
+  "versionName": "2.9.198",
+  "size": 344346,
+  "sha256": "cc2e8a05dd86802c41eb62a9aa190e44a0116c752b9a433382eb6e9efcc5aa8d",
+  "apkUrl": "https://aka.doubaocdn.com/s/bFCUX2n384",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "2.9.197 精简工具箱：删除与 B 站 / YouTube 无关的通用文本、编码、进制、日期、密码、颜色、计算等约 40 项工具，只保留热搜、追番日历、硬币/经验/登录记录、大会员、话题、笔记与链接识别/BV-AV/时长/短链/剪贴板等站内工具，包体减少 20,480 字节。",
-  "updated": "2026-12-13"
+  "notes": "2.9.198 菜单折叠与独立图标：菜单排序页新增“折叠功能”模式，点磁贴即可隐藏/展开，菜单底部显示“已折叠 N 项”入口；每个菜单项改用独立矢量图标，去掉重复的星标、时钟、人群、列表等图形；设置项强制保留，避免藏死后无法恢复。",
+  "updated": "2026-12-14"
 }
