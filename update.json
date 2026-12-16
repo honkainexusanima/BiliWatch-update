@@ -1,9 +1,9 @@
 {
-  "versionCode": 228,
-  "versionName": "2.9.198",
+  "versionCode": 229,
+  "versionName": "2.9.199",
   "size": 344346,
-  "sha256": "cc2e8a05dd86802c41eb62a9aa190e44a0116c752b9a433382eb6e9efcc5aa8d",
-  "apkUrl": "https://aka.doubaocdn.com/s/bFCUX2n384",
+  "sha256": "b5a141073ae2f3ca788bddaa4c943becff5707cf59f35790c3a468403df146eb",
+  "apkUrl": "https://aka.doubaocdn.com/s/6rbjMMLyMT",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "2.9.198 菜单折叠与独立图标：菜单排序页新增“折叠功能”模式，点磁贴即可隐藏/展开，菜单底部显示“已折叠 N 项”入口；每个菜单项改用独立矢量图标，去掉重复的星标、时钟、人群、列表等图形；设置项强制保留，避免藏死后无法恢复。",
-  "updated": "2026-12-14"
+  "notes": "2.9.199 扫码修复：设备登录码改用精简载荷（只带 SESSDATA/bili_jct/DedeUserID，头像昵称登录后回填），二维码从 85 格降到 61 格，小屏 3 像素一格也能扫；扫码页铺满可用高度、4 格静区、亮度拉满、点开全屏；主应用现在能自己解开扫码助手回传的 BWLOGIN1 登录码并确认登录；扫码助手没装/被拒授权/只回传文本时给出可点的补救入口（重试、打开助手授权、下载、粘贴登录）；扫码返回后登录页与账号状态自动刷新。",
+  "updated": "2026-12-16"
 }
