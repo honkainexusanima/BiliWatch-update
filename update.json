@@ -1,9 +1,9 @@
 {
-  "versionCode": 229,
-  "versionName": "2.9.199",
-  "size": 344346,
-  "sha256": "b5a141073ae2f3ca788bddaa4c943becff5707cf59f35790c3a468403df146eb",
-  "apkUrl": "https://aka.doubaocdn.com/s/6rbjMMLyMT",
+  "versionCode": 230,
+  "versionName": "2.9.200",
+  "size": 348442,
+  "sha256": "6eed89c68c76f5425b0f5594133644e9d1ceffe24c846f0681fbb74faf212269",
+  "apkUrl": "https://aka.doubaocdn.com/s/ZyFMUlUPIp",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "2.9.199 扫码修复：设备登录码改用精简载荷（只带 SESSDATA/bili_jct/DedeUserID，头像昵称登录后回填），二维码从 85 格降到 61 格，小屏 3 像素一格也能扫；扫码页铺满可用高度、4 格静区、亮度拉满、点开全屏；主应用现在能自己解开扫码助手回传的 BWLOGIN1 登录码并确认登录；扫码助手没装/被拒授权/只回传文本时给出可点的补救入口（重试、打开助手授权、下载、粘贴登录）；扫码返回后登录页与账号状态自动刷新。",
+  "notes": "2.9.200 可当浏览器用：新增独立浏览器入口，任意 http/https 链接都能在“打开方式”里选本应用（设置里可关，关后只接管 B 站链接）；B 站域名（含 m./space./live./b23.tv/bili2233 系列）仍直掸原生视频、番剧、直播间、UP 主、动态、专栏、搜索页，认不出的 B 站活动页改由内置浏览器打开；新增 bilibili:// 与 bstar:// 自定义协议转换；内置浏览器支持进度条、刷新/前进、复制、分享、用系统浏览器打开，手表无 WebView 时自动给出复制/外部打开出口；菜单新增“浏览器”入口（可手输网址、自动读剪贴板）。",
   "updated": "2026-12-16"
 }
