@@ -1,9 +1,9 @@
 {
-  "versionCode": 230,
-  "versionName": "2.9.200",
-  "size": 348442,
-  "sha256": "6eed89c68c76f5425b0f5594133644e9d1ceffe24c846f0681fbb74faf212269",
-  "apkUrl": "https://aka.doubaocdn.com/s/ZyFMUlUPIp",
+  "versionCode": 231,
+  "versionName": "2.9.201",
+  "size": 352538,
+  "sha256": "ecfe13e2deeedc2ef3e0a654da019f297c84a48323bd980a788a3b654687b5a3",
+  "apkUrl": "https://aka.doubaocdn.com/s/gGb7WaG6No",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "2.9.200 可当浏览器用：新增独立浏览器入口，任意 http/https 链接都能在“打开方式”里选本应用（设置里可关，关后只接管 B 站链接）；B 站域名（含 m./space./live./b23.tv/bili2233 系列）仍直掸原生视频、番剧、直播间、UP 主、动态、专栏、搜索页，认不出的 B 站活动页改由内置浏览器打开；新增 bilibili:// 与 bstar:// 自定义协议转换；内置浏览器支持进度条、刷新/前进、复制、分享、用系统浏览器打开，手表无 WebView 时自动给出复制/外部打开出口；菜单新增“浏览器”入口（可手输网址、自动读剪贴板）。",
-  "updated": "2026-12-16"
+  "notes": "2.9.201 关注分组可看可改：新分组管理页（人数、进组看成员、改名、删组、新建、复制组名）；分组成员接口加关注列表兜底，不再出现空组；新增批量模式：多选多个组一键合并到目标组（成员搬迁后删空组）或批量删除，带通知栈进度；成员页管理模式新增“移组”与“移出”，批量把选中用户加进其它组（保留原组）或从当前组移出。",
+  "updated": "2026-12-17"
 }
