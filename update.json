@@ -1,9 +1,9 @@
 {
-  "versionCode": 231,
-  "versionName": "2.9.201",
+  "versionCode": 232,
+  "versionName": "2.9.202",
   "size": 352538,
-  "sha256": "ecfe13e2deeedc2ef3e0a654da019f297c84a48323bd980a788a3b654687b5a3",
-  "apkUrl": "https://aka.doubaocdn.com/s/gGb7WaG6No",
+  "sha256": "7dfdbce097ba1ce34ec893e4affe260f49274e67e9da9f0ede1f2f618d4bad7c",
+  "apkUrl": "https://aka.doubaocdn.com/s/Whbmj1e4bL",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "2.9.201 关注分组可看可改：新分组管理页（人数、进组看成员、改名、删组、新建、复制组名）；分组成员接口加关注列表兜底，不再出现空组；新增批量模式：多选多个组一键合并到目标组（成员搬迁后删空组）或批量删除，带通知栈进度；成员页管理模式新增“移组”与“移出”，批量把选中用户加进其它组（保留原组）或从当前组移出。",
+  "notes": "2.9.202 折叠项独立页：菜单底部的“已折叠 N 项”不再跳到排序页，而是专门的“已折叠的功能”页；每项显示图标与名称，点一下直接打开，长按立即展开，底部可全部展开或去排序；空状态会给折叠入口指路。",
   "updated": "2026-12-17"
 }
