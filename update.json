@@ -1,9 +1,9 @@
 {
-  "versionCode": 232,
-  "versionName": "2.9.202",
-  "size": 352538,
-  "sha256": "7dfdbce097ba1ce34ec893e4affe260f49274e67e9da9f0ede1f2f618d4bad7c",
-  "apkUrl": "https://aka.doubaocdn.com/s/Whbmj1e4bL",
+  "versionCode": 233,
+  "versionName": "2.9.203",
+  "size": 356634,
+  "sha256": "1bffeaf910a417ef49fa3a4998f53b318959846c34fc6c7ad2c40faddc72631c",
+  "apkUrl": "https://aka.doubaocdn.com/s/SW1GFGVejm",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "2.9.202 折叠项独立页：菜单底部的“已折叠 N 项”不再跳到排序页，而是专门的“已折叠的功能”页；每项显示图标与名称，点一下直接打开，长按立即展开，底部可全部展开或去排序；空状态会给折叠入口指路。",
-  "updated": "2026-12-17"
+  "notes": "2.9.203 对照网页版补功能：新增“分区”浏览，23 个分区各看最新与排行，长按分区可置顶常用区；排行榜从 9 个分区扩到 21 个；新增番剧影视榜（番剧/国创/电影/纪录片/电视剧），点条目直达番剧详情。",
+  "updated": "2026-12-19"
 }
