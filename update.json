@@ -1,9 +1,9 @@
 {
-  "versionCode": 233,
-  "versionName": "2.9.203",
-  "size": 356634,
-  "sha256": "1bffeaf910a417ef49fa3a4998f53b318959846c34fc6c7ad2c40faddc72631c",
-  "apkUrl": "https://aka.doubaocdn.com/s/SW1GFGVejm",
+  "versionCode": 234,
+  "versionName": "2.9.204",
+  "size": 352538,
+  "sha256": "4417c053a6ca4dec1946e1acacc64a6279cd530d2fb91546c5fd5291f3b1f1ca",
+  "apkUrl": "https://aka.doubaocdn.com/s/Via2Csfypu",
   "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
   "scanSize": 61937,
   "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,6 +11,6 @@
   "youtubeExtSize": 38384,
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
-  "notes": "2.9.203 对照网页版补功能：新增“分区”浏览，23 个分区各看最新与排行，长按分区可置顶常用区；排行榜从 9 个分区扩到 21 个；新增番剧影视榜（番剧/国创/电影/纪录片/电视剧），点条目直达番剧详情。",
+  "notes": "2.9.204 去重：直播三个入口（推荐/关注/分区）并成「直播」一张页，顶部切热门/关注/各分区；探索页与工具箱原本是同一批工具，合并为「探索」一页，删掉工具箱与独立热搜页（热搜在搜索页空状态里）；「打开链接」并入「浏览器」；排行榜移出番剧/电影/电视剧/纪录片四个走不通的分区，统一去番剧影视榜。",
   "updated": "2026-12-19"
 }
