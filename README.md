@@ -104,3 +104,7 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 - 便携：`BiliWatch-Desktop-2.9.204-portable.zip`（需 Java 11+）
 
 发布页：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/desktop-v2.9.204
+
+## 全平台发布约定
+
+每个版本的 Release 同页放全部平台的安装包：Android APK、扫码助手、YouTube 扩展、Windows x64（内置 JRE）、Debian/Ubuntu deb（内置运行时）、通用便携包，以及 Android/桌面源码快照。桌面版在「设置 → 更新」里检查更新（启动时也会静默检查一次），清单是本仓库 `update.json` 的 `desktop` 段。
