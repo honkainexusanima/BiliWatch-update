@@ -95,3 +95,12 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 - 非官方第三方客户端，与哔哩哔哩官方无隶属关系。
 - 仅使用账号自己的 Cookie 与公开接口，不上传到第三方服务器。
 - 客户端源码：https://github.com/honkainexusanima/BiliWatch
+
+
+## 桌面版
+
+- Windows x64：`BiliWatch-Desktop-2.9.204-Windows-x64.zip`（内置 Java 17）
+- Debian/Ubuntu：`biliwatch_2.9.204_all.deb`（内置裁剪运行时）
+- 便携：`BiliWatch-Desktop-2.9.204-portable.zip`（需 Java 11+）
+
+发布页：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/desktop-v2.9.204

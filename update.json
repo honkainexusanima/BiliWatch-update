@@ -18,5 +18,14 @@
     "apk": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.204/BiliWatch-2.9.204.apk",
     "scan": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.204/BiliWatch-ScanHelper-1.3.apk",
     "youtubeExt": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.204/BiliWatch-YouTube-ext-1.2.apk"
+  },
+  "desktop": {
+    "versionName": "2.9.204",
+    "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/desktop-v2.9.204",
+    "windows": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/desktop-v2.9.204/BiliWatch-Desktop-2.9.204-Windows-x64.zip",
+    "debian": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/desktop-v2.9.204/biliwatch_2.9.204_all.deb",
+    "portable": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/desktop-v2.9.204/BiliWatch-Desktop-2.9.204-portable.zip",
+    "source": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/desktop-v2.9.204/desktop-src-2.9.204.tgz",
+    "notes": "桌面版复用手机端同一条内核（Net/BiliApi/Models），Swing 界面重写。"
   }
 }
