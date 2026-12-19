@@ -8,6 +8,7 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 - 主包：**352,538 字节**（约 344 KB）
 - SHA-256：`4417c053a6ca4dec1946e1acacc64a6279cd530d2fb91546c5fd5291f3b1f1ca`
 - 下载：https://aka.doubaocdn.com/s/Via2Csfypu
+- GitHub Release：[v2.9.204](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.204)（含主包、扫码助手、YouTube 扩展三个附件）
 - 更新清单：[`update.json`](./update.json)
 
 ### 2.9.204 功能去重

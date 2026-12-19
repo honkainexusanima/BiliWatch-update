@@ -12,5 +12,11 @@
   "youtubeExtVersion": 3,
   "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
   "notes": "2.9.204 去重：直播三个入口（推荐/关注/分区）并成「直播」一张页，顶部切热门/关注/各分区；探索页与工具箱原本是同一批工具，合并为「探索」一页，删掉工具箱与独立热搜页（热搜在搜索页空状态里）；「打开链接」并入「浏览器」；排行榜移出番剧/电影/电视剧/纪录片四个走不通的分区，统一去番剧影视榜。",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.204",
+  "releaseAssets": {
+    "apk": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.204/BiliWatch-2.9.204.apk",
+    "scan": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.204/BiliWatch-ScanHelper-1.3.apk",
+    "youtubeExt": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.204/BiliWatch-YouTube-ext-1.2.apk"
+  }
 }
