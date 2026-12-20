@@ -1,10 +1,10 @@
 {
- "versionCode": 241,
- "versionName": "2.9.211",
+ "versionCode": 242,
+ "versionName": "2.9.212",
  "size": 356634,
- "sha256": "4c81d43c4fab4be81c285418c8ed98e6db0dfd54a564d101139b38dd3c4080ef",
- "apkUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-2.9.211.apk",
- "cdnApk": "https://aka.doubaocdn.com/s/jDeiZV6N9K",
+ "sha256": "b132ce4b942d63ebe318cb6840845280cc6344dd59792a40ae3d7c0de2f0ba61",
+ "apkUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.apk",
+ "cdnApk": "https://aka.doubaocdn.com/s/0DjO2AK7GS",
  "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
  "scanSize": 61937,
  "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -12,34 +12,44 @@
  "youtubeExtSize": 38384,
  "youtubeExtVersion": 3,
  "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
- "notes": "桌面端压内存不减功能：封面子采样解码 + RGB + 16MB 字节预算缓存；启动参数 -Xmx192m、SerialGC、只开 C1。GUI 峰值 RSS 283MB → 约 137MB，功能一项未删。",
+ "notes": "压缩安装包体积、功能一个不删：内置 runtime 由整包 JRE 换成按需模块精简运行时（java.base/desktop/logging/EC/unsupported），Windows 43M→29M、macOS Intel 37M→30M、Apple 芯片 42M→28M、Debian 32M→31M、便携包 236K、APK 349K。低内存参数与全部功能保留。",
  "updated": "2026-12-20",
- "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.211",
+ "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.212",
  "releaseAssets": {
   "android": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-2.9.211.apk",
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.apk",
    "size": 356634,
-   "sha256": "4c81d43c4fab4be81c285418c8ed98e6db0dfd54a564d101139b38dd3c4080ef"
+   "sha256": "b132ce4b942d63ebe318cb6840845280cc6344dd59792a40ae3d7c0de2f0ba61"
   },
   "windowsX64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-Windows-x64.zip"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-Windows-x64.zip",
+   "size": 29602368,
+   "sha256": "03b2c40af85e7ac05e29d0e8b3f6bf5bb32c766ace6f07c9c30b2d7e342e642f"
   },
   "macX64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-macOS-Intel.zip"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-macOS-Intel.zip",
+   "size": 30169885,
+   "sha256": "17d098a8b4981f531d207fe3df311381f6550ed9eef9b2a418b197f672b12ff3"
   },
   "macArm64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-macOS-AppleSilicon.zip"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-macOS-AppleSilicon.zip",
+   "size": 29161731,
+   "sha256": "8b0cf90a964ba31df1d475b4aaa0d93022240d58ffc0e808961ddb58a4da4bfc"
   },
   "debian": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/biliwatch_2.9.211_all.deb"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/biliwatch_2.9.212_all.deb",
+   "size": 31607952,
+   "sha256": "b2e3d72ee44e45de3588c5ff8f8cdc5e0c7d30cf6a197fd4fcd9965dbdf5874b"
   },
   "portable": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-portable.zip"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-portable.zip",
+   "size": 240987,
+   "sha256": "249010b45d25f532b85573754dbbb2de83680cd5e44e18c4bc0240b05c6eeaaa"
   },
   "jar": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-2.9.211.jar",
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.jar",
    "size": 248400,
-   "sha256": "a04a9b2894fb13bc1e95e37faa96081459b9390594f9fa7bc5cfa1a241d299da"
+   "sha256": "7a7a70ae5e2d51258795b62f9b2579a3a352b33f962278a2b05270eb8d2ecebe"
   },
   "scanner": {
    "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/扫码助手-1.3.apk"
@@ -49,19 +59,48 @@
   }
  },
  "desktop": {
-  "versionName": "2.9.211",
-  "versionCode": 241,
-  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.211",
-  "windows": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-Windows-x64.zip",
-  "debian": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/biliwatch_2.9.211_all.deb",
-  "portable": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-portable.zip",
-  "source": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-desktop-src-2.9.211.tgz",
-  "windowsX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-Windows-x64.zip",
-  "macX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-macOS-Intel.zip",
-  "macArm64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-macOS-AppleSilicon.zip",
-  "jarUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-2.9.211.jar",
-  "jarSha256": "a04a9b2894fb13bc1e95e37faa96081459b9390594f9fa7bc5cfa1a241d299da",
-  "notes": "压内存不减功能：封面按目标尺寸解码、RGB、16MB 缓存预算；默认 -Xmx192m + SerialGC + C1，峰值 RSS 约 137MB。",
-  "updateCheck": "桌面版 设置 → 更新 → 检查更新，读本文件 desktop 段；启动时也会静默检查一次"
+  "versionName": "2.9.212",
+  "versionCode": 242,
+  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.212",
+  "windows": "https://aka.doubaocdn.com/s/bDyrkz9nUV",
+  "debian": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/biliwatch_2.9.212_all.deb",
+   "cdn": "https://aka.doubaocdn.com/s/cB8ANe8h5A",
+   "size": 31607952,
+   "sha256": "b2e3d72ee44e45de3588c5ff8f8cdc5e0c7d30cf6a197fd4fcd9965dbdf5874b"
+  },
+  "portable": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-portable.zip",
+   "cdn": "https://aka.doubaocdn.com/s/GVZTnnQo0K",
+   "size": 240987,
+   "sha256": "249010b45d25f532b85573754dbbb2de83680cd5e44e18c4bc0240b05c6eeaaa"
+  },
+  "source": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-desktop-src-2.9.212.tgz",
+  "windowsX64": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-Windows-x64.zip",
+   "cdn": "https://aka.doubaocdn.com/s/bDyrkz9nUV",
+   "size": 29602368,
+   "sha256": "03b2c40af85e7ac05e29d0e8b3f6bf5bb32c766ace6f07c9c30b2d7e342e642f"
+  },
+  "macX64": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-macOS-Intel.zip",
+   "cdn": "https://aka.doubaocdn.com/s/WdDuXEKUoj",
+   "size": 30169885,
+   "sha256": "17d098a8b4981f531d207fe3df311381f6550ed9eef9b2a418b197f672b12ff3"
+  },
+  "macArm64": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-macOS-AppleSilicon.zip",
+   "cdn": "https://aka.doubaocdn.com/s/FQ3MxWnMOJ",
+   "size": 29161731,
+   "sha256": "8b0cf90a964ba31df1d475b4aaa0d93022240d58ffc0e808961ddb58a4da4bfc"
+  },
+  "jarUrl": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.jar",
+   "cdn": "https://aka.doubaocdn.com/s/A4tUFBq1nZ",
+   "size": 248400
+  },
+  "jarSha256": "7a7a70ae5e2d51258795b62f9b2579a3a352b33f962278a2b05270eb8d2ecebe",
+  "notes": "压缩安装包体积、功能一个不删：内置 runtime 由整包 JRE 换成按需模块精简运行时（java.base/desktop/logging/EC/unsupported），Windows 43M→29M、macOS Intel 37M→30M、Apple 芯片 42M→28M、Debian 32M→31M、便携包 236K、APK 349K。低内存参数与全部功能保留。",
+  "updateCheck": "读本清单 desktop 字段比对 versionCode，按平台取 windowsX64/debian/portable/macX64/macArm64，下载后校验 sha256 再替换重启。"
  }
 }
