@@ -1,10 +1,10 @@
 {
- "versionCode": 240,
- "versionName": "2.9.210",
+ "versionCode": 241,
+ "versionName": "2.9.211",
  "size": 356634,
- "sha256": "4865808cac40dd775b6fadf87bfa175856716d4bb5dde14dffd49b9d34bd4724",
- "apkUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-2.9.210.apk",
- "cdnApk": "https://aka.doubaocdn.com/s/i8iSz7QMft",
+ "sha256": "4c81d43c4fab4be81c285418c8ed98e6db0dfd54a564d101139b38dd3c4080ef",
+ "apkUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-2.9.211.apk",
+ "cdnApk": "https://aka.doubaocdn.com/s/jDeiZV6N9K",
  "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
  "scanSize": 61937,
  "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -12,34 +12,56 @@
  "youtubeExtSize": 38384,
  "youtubeExtVersion": 3,
  "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
- "notes": "桌面端修可读性（自绘按钮、深色皮肤、可选字号）；补齐每周必看、入站必刷、稍后再看、追番、关注/粉丝/分组、空间、消息、黑名单、勋章、硬币/经验/登录记录、大会员、专栏榜、话题、漫画、会员购等页面。",
+ "notes": "桌面端压内存不减功能：封面子采样解码 + RGB + 16MB 字节预算缓存；启动参数 -Xmx192m、SerialGC、只开 C1。GUI 峰值 RSS 283MB → 约 137MB，功能一项未删。",
  "updated": "2026-12-20",
- "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.210",
+ "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.211",
  "releaseAssets": {
-  "android": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-2.9.210.apk", "size": 356634, "sha256": "4865808cac40dd775b6fadf87bfa175856716d4bb5dde14dffd49b9d34bd4724"},
-  "windowsX64": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-Windows-x64.zip"},
-  "macX64": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-macOS-Intel.zip"},
-  "macArm64": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-macOS-AppleSilicon.zip"},
-  "debian": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/biliwatch_2.9.210_all.deb"},
-  "portable": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-portable.zip"},
-  "jar": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-2.9.210.jar", "size": 247260, "sha256": "76343242683b64d262437455954e791696f29c8dda6c6323d43fdf10cb50e814"},
-  "scanner": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/扫码助手-1.3.apk"},
-  "youtubeExt": {"url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-YouTube-ext-1.2.apk"}
+  "android": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-2.9.211.apk",
+   "size": 356634,
+   "sha256": "4c81d43c4fab4be81c285418c8ed98e6db0dfd54a564d101139b38dd3c4080ef"
+  },
+  "windowsX64": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-Windows-x64.zip"
+  },
+  "macX64": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-macOS-Intel.zip"
+  },
+  "macArm64": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-macOS-AppleSilicon.zip"
+  },
+  "debian": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/biliwatch_2.9.211_all.deb"
+  },
+  "portable": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-portable.zip"
+  },
+  "jar": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-2.9.211.jar",
+   "size": 248400,
+   "sha256": "a04a9b2894fb13bc1e95e37faa96081459b9390594f9fa7bc5cfa1a241d299da"
+  },
+  "scanner": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/扫码助手-1.3.apk"
+  },
+  "youtubeExt": {
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-YouTube-ext-1.2.apk"
+  }
  },
  "desktop": {
-  "versionName": "2.9.210",
-  "versionCode": 240,
-  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.210",
-  "windows": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-Windows-x64.zip",
-  "debian": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/biliwatch_2.9.210_all.deb",
-  "portable": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-portable.zip",
-  "source": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-desktop-src-2.9.210.tgz",
-  "windowsX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-Windows-x64.zip",
-  "macX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-macOS-Intel.zip",
-  "macArm64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-Desktop-2.9.210-macOS-AppleSilicon.zip",
-  "jarUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.210/BiliWatch-2.9.210.jar",
-  "jarSha256": "76343242683b64d262437455954e791696f29c8dda6c6323d43fdf10cb50e814",
-  "notes": "修桌面端看不清：按钮自绘、深色全局皮肤、设置里可选字号；新增 16 个页面。",
+  "versionName": "2.9.211",
+  "versionCode": 241,
+  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.211",
+  "windows": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-Windows-x64.zip",
+  "debian": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/biliwatch_2.9.211_all.deb",
+  "portable": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-portable.zip",
+  "source": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-desktop-src-2.9.211.tgz",
+  "windowsX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-Windows-x64.zip",
+  "macX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-macOS-Intel.zip",
+  "macArm64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-Desktop-2.9.211-macOS-AppleSilicon.zip",
+  "jarUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-2.9.211.jar",
+  "jarSha256": "a04a9b2894fb13bc1e95e37faa96081459b9390594f9fa7bc5cfa1a241d299da",
+  "notes": "压内存不减功能：封面按目标尺寸解码、RGB、16MB 缓存预算；默认 -Xmx192m + SerialGC + C1，峰值 RSS 约 137MB。",
   "updateCheck": "桌面版 设置 → 更新 → 检查更新，读本文件 desktop 段；启动时也会静默检查一次"
  }
 }
