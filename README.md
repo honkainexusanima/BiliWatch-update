@@ -1,4 +1,4 @@
-当前版本：**2.9.207**（versionCode 237） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.207)
+当前版本：**2.9.208**（versionCode 238） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.208)
 
 # BiliWatch-update
 
