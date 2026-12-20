@@ -1,17 +1,55 @@
-当前版本：**2.9.208**（versionCode 238） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.208)
+当前版本：**2.9.209**（versionCode 239） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.209)
 
 # BiliWatch-update
 
-BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官方哔哩哔哩客户端，包名 `com.bili.watch`。本仓库是公开版本清单，客户端通过 `update.json` 检查更新。
+BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官方哔哩哔哩客户端，包名 `com.bili.watch`。本仓库是公开版本清单，客户端通过 `update.json` 检查更新；桌面版（Windows / Debian / macOS 双架构）也在同一个 Release 里。
 
 ## 当前版本
 
-- 版本：**2.9.204**（versionCode 234）
-- 主包：**352,538 字节**（约 344 KB）
-- SHA-256：`4417c053a6ca4dec1946e1acacc64a6279cd530d2fb91546c5fd5291f3b1f1ca`
-- 下载：https://aka.doubaocdn.com/s/Via2Csfypu
-- GitHub Release：[v2.9.204](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.204)（含主包、扫码助手、YouTube 扩展三个附件）
+- 版本：**2.9.209**（versionCode 239）
+- 主包：**356,634 字节**（约 348 KB）
+- SHA-256：`a38000a5e9205c1f559b34328ecc6342dc9649d929e2ef430eb2a1e64c4282ad`
 - 更新清单：[`update.json`](./update.json)
+
+### 全部平台下载（CDN 直链）
+
+| 平台 | 文件 | 直链 |
+| --- | --- | --- |
+| Android 7.0+ | BiliWatch-2.9.209.apk | https://aka.doubaocdn.com/s/S8P98XQMtH |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.209-Windows-x64.zip | https://aka.doubaocdn.com/s/vUlN4E5nDd |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.209_all.deb | https://aka.doubaocdn.com/s/Zz7KQD1Fou |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.209-portable.zip | https://aka.doubaocdn.com/s/bYfMq4QG2Z |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.209-macOS-Intel.zip | https://aka.doubaocdn.com/s/uePn3zfQGg |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.209-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/lSJHqktcLj |
+| 桌面可执行 jar | BiliWatch-2.9.209.jar | https://aka.doubaocdn.com/s/CDNQpV0vdu |
+| 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/xnnyZyHsHN |
+| YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/FHuKbXDGxn |
+
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.209
+
+### 2.9.209 修闪退 + 菜单去重
+
+- **修「关注分组」点一下就闪退**：`FollowTagsActivity` 漏在 `AndroidManifest.xml` 注册，一点必然 `ActivityNotFoundException`；已补注册，并把全工程「所有 Activity 类 vs 清单声明」比对了一遍，其余 65 个都已注册。
+- 菜单去掉三项重复磁贴，功能一个没少：
+  - 「账号」→ 设置 → 账号（同一页）；
+  - 「关于」→ 设置 → 关于（同一页）；
+  - 「数据看板」→ 探索第一格（粉丝 / 关注 / 播放 / 获赞，硬笔流水在探索的硬币、经验记录里）。
+- 首页「推荐 / 排行 / 关注 / 我的」四个页签本来就与热门、排行榜、动态、我的空间重叠，这几项保留了完整版（排行榜带分区筛选、动态页能转发点赞评论），只把纯重复的入口删掉。
+
+### 2.9.208 macOS 双架构 + 一键自更新
+
+- 新增 `BiliWatch.app`：Intel（x86_64）与 Apple 芯片（arm64）两个包，各自内置对应架构 Java 17 运行时。
+- 桌面端「设置 → 更新」支持一键自更新：下载 jar → 校验 SHA-256 → 旧包改 `.bak` → 替换并重启（macOS 用 `open -n` 重开 app）。
+- `update.json` 增 `macX64` / `macArm64` / `jarUrl` / `jarSha256`。
+
+### 2.9.207 日程写入真实开播时间
+
+- 预约直播加进系统日程时不再是「现在」，而是真实开播时间。三级解析：主播动态里的「直播预约」卡（`desc1.text` 形如 `12-16 23:30 直播`）→ 直播间的 `live_start_time` → 房间标题 / 简介里的日期（支持 `12-20 19:30`、`12月20日 19:30`、`2026-12-20 19:30`）。
+- 预约列表每行显示开播时间，进列表后台最多补查 6 个。
+
+### 2.9.206 直播预约加进日程
+
+- 直播间与预约列表新增「日程」按钮，走 `Intent.ACTION_INSERT` + `CalendarContract` 写入系统日历，不申请日历权限。
 
 ### 2.9.204 功能去重
 
@@ -101,12 +139,16 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 桌面版
 
-- Windows x64：`BiliWatch-Desktop-2.9.204-Windows-x64.zip`（内置 Java 17）
-- Debian/Ubuntu：`biliwatch_2.9.204_all.deb`（内置裁剪运行时）
-- 便携：`BiliWatch-Desktop-2.9.204-portable.zip`（需 Java 11+）
+Windows / Debian / macOS 与手机端共用同一套内核（`Net`、`BiliApi`、`Models`、`Prefs`），功能对齐手机版。
 
-发布页：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/desktop-v2.9.204
+- Windows x64：`BiliWatch-Desktop-2.9.209-Windows-x64.zip`（内置 Java 17，解压即用）
+- Debian / Ubuntu：`biliwatch_2.9.209_all.deb`（内置裁剪运行时，装完命令 `biliwatch`）
+- 便携：`BiliWatch-Desktop-2.9.209-portable.zip`（需 Java 11+）
+- macOS Intel：`BiliWatch-Desktop-2.9.209-macOS-Intel.zip`
+- macOS Apple 芯片：`BiliWatch-Desktop-2.9.209-macOS-AppleSilicon.zip`
+
+桌面端（含 macOS）均内置检查更新：启动时静默检查一次，也可在「设置 → 更新 → 检查更新」；发现新版本可一键自更新（下载 jar、校验 SHA-256、替换后重启）。
 
 ## 全平台发布约定
 
-每个版本的 Release 同页放全部平台的安装包：Android APK、扫码助手、YouTube 扩展、Windows x64（内置 JRE）、Debian/Ubuntu deb（内置运行时）、通用便携包，以及 Android/桌面源码快照。桌面版在「设置 → 更新」里检查更新（启动时也会静默检查一次），清单是本仓库 `update.json` 的 `desktop` 段。
+每个版本的 Release 同页放全部平台的安装包：Android APK、扫码助手、YouTube 扩展、Windows x64（内置 JRE）、Debian/Ubuntu deb（内置运行时）、通用便携包、macOS Intel 与 Apple 芯片 .app，以及 Android / 桌面源码快照。清单是本仓库 `update.json`；桌面端（Windows / Debian / macOS，含 Intel 与 Apple 芯片）读 `desktop` 段，内置检查更新与一键自更新。
