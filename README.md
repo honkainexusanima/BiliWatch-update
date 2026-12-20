@@ -1,4 +1,4 @@
-当前版本：**2.9.212**（versionCode 242） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.212)
+当前版本：**2.9.213**（versionCode 243） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.213)
 
 # BiliWatch-update
 
@@ -6,32 +6,37 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.212**（versionCode 242）
+- 版本：**2.9.213**（versionCode 243）
 - 主包：**356,634 字节**（约 348 KB）
-- SHA-256：`b132ce4b942d63ebe318cb6840845280cc6344dd59792a40ae3d7c0de2f0ba61`
+- SHA-256：`8380b4ab59375e0f8f27a3591ba49ddc685b06a5409a9b72094dcdc6fb0a99ec`
 - 更新清单：[`update.json`](./update.json)
 
 ### 全部平台下载（CDN 直链）
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+ | BiliWatch-2.9.212.apk | https://aka.doubaocdn.com/s/0DjO2AK7GS |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.212-Windows-x64.zip | https://aka.doubaocdn.com/s/bDyrkz9nUV |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.212_all.deb | https://aka.doubaocdn.com/s/cB8ANe8h5A |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.212-portable.zip | https://aka.doubaocdn.com/s/GVZTnnQo0K |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.212-macOS-Intel.zip | https://aka.doubaocdn.com/s/WdDuXEKUoj |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.212-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/FQ3MxWnMOJ |
-| 桌面可执行 jar | BiliWatch-2.9.212.jar | https://aka.doubaocdn.com/s/A4tUFBq1nZ |
+| Android 7.0+ | BiliWatch-2.9.213.apk | https://aka.doubaocdn.com/s/AQfHnk5nmt |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.213-Windows-x64.zip | https://aka.doubaocdn.com/s/sZ9qyMPESj |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.213_all.deb | https://aka.doubaocdn.com/s/U4NcTMiEMb |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.213-portable.zip | https://aka.doubaocdn.com/s/6SoCrlAnVl |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.213-macOS-Intel.zip | https://aka.doubaocdn.com/s/uqD36nUS60 |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.213-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/jLZc2984BB |
+| 桌面可执行 jar | BiliWatch-2.9.213.jar | https://aka.doubaocdn.com/s/A8uPNlDWXW |
 | 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/xnnyZyHsHN |
 | YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/FHuKbXDGxn |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.212
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.213
 
-### 2.9.212 压缩安装包体积（功能一个不删）
+### 2.9.213 播放器增强（内置播放器 / 系统播放器 / 字幕歌词 / 面板折叠 / 系统控件）
 
-- 桌面端不再内置整包 JRE，改为按需模块的**精简运行时**（`java.base,java.desktop,java.logging,jdk.crypto.ec,jdk.crypto.cryptoki,jdk.unsupported`），三平台由 jlink 交叉生成并去掉 legal / man / src.zip / jrunscript / keytool；Linux 运行时另做符号表裁剪（53M→48M）。
-- 体积对比：**Windows 43M→29M（-31%）**、macOS Intel 37M→30M、**macOS Apple 芯片 42M→28M（-33%）**、Debian 32M→31M、便携包 236K、APK 349K。
-- 所有页面、菜单、扫码、直播日程写日历、关注分组批量编辑、YouTube 扩展、检查更新一个都没删；35 项自检仍 `SELFTEST_OK`。
+- 内置播放器（mpv 内核）：本地音视频、网络串流、B 站视频统一在一个窗口播放，支持播放列表、循环、倍速、音量、静音、截图、全屏、置顶、拖放文件。
+- 可作为系统音视频播放器：设置里一键注册文件关联（mp4/mkv/webm/mp3/flac/m4a…），Windows 写注册表、Linux 写 .desktop + xdg-mime、macOS 支持 Finder「打开方式」。
+- 播放网络视频可复制链接、粘贴串流地址（http/https/rtsp/rtmp/m3u8）、直接打开 B 站链接。
+- 字幕/歌词：支持 srt / ass / vtt / lrc / txt，自动匹配同名字幕，歌词面板逐行高亮同步，可切换画面字幕显示。
+- 两侧功能面板新增折叠小按钮：左侧导航收成窄条、右侧播放列表可折叠，折叠项在「设置 → 面板与折叠」里配置。
+- 系统控件：Linux 内置 MPRIS2 桥（媒体键 / 蓝牙耳机 / 桌面媒体面板可控制播放、上下曲、进度），Windows/macOS 走 mpv 系统媒体键。
+- 修复：暂停状态识别、播放列表重复项、命令通道串扰导致进度跳变、窗户位置记忆。
+- 体积未增：桌面端仍用 jlink 精简运行时（Windows 29M / macOS 30M、28M / deb 31M），APK 349K。
 
 ### 2.9.211 压内存不减功能
 
@@ -163,11 +168,11 @@ GitHub Release 同页有全部同一批附件与两端源码快照：https://git
 
 Windows / Debian / macOS 与手机端共用同一套内核（`Net`、`BiliApi`、`Models`、`Prefs`），功能对齐手机版。
 
-- Windows x64：`BiliWatch-Desktop-2.9.212-Windows-x64.zip`（内置 Java 17，解压即用）
-- Debian / Ubuntu：`biliwatch_2.9.212_all.deb`（内置裁剪运行时，装完命令 `biliwatch`）
-- 便携：`BiliWatch-Desktop-2.9.212-portable.zip`（需 Java 11+）
-- macOS Intel：`BiliWatch-Desktop-2.9.212-macOS-Intel.zip`
-- macOS Apple 芯片：`BiliWatch-Desktop-2.9.212-macOS-AppleSilicon.zip`
+- Windows x64：`BiliWatch-Desktop-2.9.213-Windows-x64.zip`（内置 Java 17，解压即用）
+- Debian / Ubuntu：`biliwatch_2.9.213_all.deb`（内置裁剪运行时，装完命令 `biliwatch`）
+- 便携：`BiliWatch-Desktop-2.9.213-portable.zip`（需 Java 11+）
+- macOS Intel：`BiliWatch-Desktop-2.9.213-macOS-Intel.zip`
+- macOS Apple 芯片：`BiliWatch-Desktop-2.9.213-macOS-AppleSilicon.zip`
 
 桌面端（含 macOS）均内置检查更新；字小可在「设置 → 界面字号」放大：启动时静默检查一次，也可在「设置 → 更新 → 检查更新」；发现新版本可一键自更新（下载 jar、校验 SHA-256、替换后重启）。
 
