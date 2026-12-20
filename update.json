@@ -1,9 +1,9 @@
 {
- "versionCode": 236,
- "versionName": "2.9.206",
- "size": 352538,
- "sha256": "ef551f09d4b56e3e55bd44f15566198c895d336f9dccfed471ca95b7cfd5e8f6",
- "apkUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/BiliWatch-2.9.206.apk",
+ "versionCode": 237,
+ "versionName": "2.9.207",
+ "size": 356634,
+ "sha256": "e3dc7631f42b9c8eb88ed1618f8484ead705de9cae9045a937f83a789c4e3266",
+ "apkUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/BiliWatch-2.9.207.apk",
  "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
  "scanSize": 61937,
  "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
@@ -11,41 +11,41 @@
  "youtubeExtSize": 38384,
  "youtubeExtVersion": 3,
  "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
- "notes": "直播预约可加进系统日程：直播间预约后弹一次询问，已预约直播间出现「日程」按钮；直播页新增「预约」分区，可一键加日程/取消预约。",
+ "notes": "日程写入真实开播时间：优先取主播动态的直播预约卡时间，其次直播间开播时间，再次房间标题/简介里的日期时间；预约列表显示开播时间。",
  "updated": "2026-12-19",
  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.205",
  "releaseAssets": {
   "android": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/BiliWatch-2.9.206.apk",
-   "size": 352538,
-   "sha256": "ef551f09d4b56e3e55bd44f15566198c895d336f9dccfed471ca95b7cfd5e8f6"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/BiliWatch-2.9.207.apk",
+   "size": 356634,
+   "sha256": "e3dc7631f42b9c8eb88ed1618f8484ead705de9cae9045a937f83a789c4e3266"
   },
   "windowsX64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/BiliWatch-Desktop-2.9.206-Windows-x64.zip"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/BiliWatch-Desktop-2.9.207-Windows-x64.zip"
   },
   "debian": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/biliwatch_2.9.206_all.deb"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/biliwatch_2.9.207_all.deb"
   },
   "portable": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/BiliWatch-Desktop-2.9.206-portable.zip"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/BiliWatch-Desktop-2.9.207-portable.zip"
   },
   "scanner": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/扫码助手-1.3.apk"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/扫码助手-1.3.apk"
   },
   "youtubeExt": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/BiliWatch-YouTube-ext-1.2.apk"
+   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/BiliWatch-YouTube-ext-1.2.apk"
   }
  },
  "desktop": {
-  "versionName": "2.9.206",
+  "versionName": "2.9.207",
   "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.205",
   "windows": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.205/BiliWatch-Desktop-2.9.205-Windows-x64.zip",
-  "debian": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/biliwatch_2.9.206_all.deb",
-  "portable": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/BiliWatch-Desktop-2.9.206-portable.zip",
+  "debian": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/biliwatch_2.9.207_all.deb",
+  "portable": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/BiliWatch-Desktop-2.9.207-portable.zip",
   "source": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.205/desktop-src-2.9.205.tgz",
-  "notes": "直播预约可加进系统日程：直播间预约后弹一次询问，已预约直播间出现「日程」按钮；直播页新增「预约」分区，可一键加日程/取消预约。",
+  "notes": "日程写入真实开播时间：优先取主播动态的直播预约卡时间，其次直播间开播时间，再次房间标题/简介里的日期时间；预约列表显示开播时间。",
   "updateCheck": "桌面版 设置 → 更新 → 检查更新，读本文件 desktop 段；启动时也会静默检查一次",
-  "versionCode": 236,
-  "windowsX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.206/BiliWatch-Desktop-2.9.206-Windows-x64.zip"
+  "versionCode": 237,
+  "windowsX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.207/BiliWatch-Desktop-2.9.207-Windows-x64.zip"
  }
 }
