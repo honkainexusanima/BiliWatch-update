@@ -1,3 +1,5 @@
+当前版本：**2.9.206** · [Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.206)
+
 # BiliWatch-update
 
 BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官方哔哩哔哩客户端，包名 `com.bili.watch`。本仓库是公开版本清单，客户端通过 `update.json` 检查更新。
