@@ -1,106 +1,45 @@
 {
- "versionCode": 242,
- "versionName": "2.9.212",
- "size": 356634,
- "sha256": "b132ce4b942d63ebe318cb6840845280cc6344dd59792a40ae3d7c0de2f0ba61",
- "apkUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.apk",
- "cdnApk": "https://aka.doubaocdn.com/s/0DjO2AK7GS",
- "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
- "scanSize": 61937,
- "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
- "youtubeExtUrl": "https://aka.doubaocdn.com/s/FHuKbXDGxn",
- "youtubeExtSize": 38384,
- "youtubeExtVersion": 3,
- "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
- "notes": "压缩安装包体积、功能一个不删：内置 runtime 由整包 JRE 换成按需模块精简运行时（java.base/desktop/logging/EC/unsupported），Windows 43M→29M、macOS Intel 37M→30M、Apple 芯片 42M→28M、Debian 32M→31M、便携包 236K、APK 349K。低内存参数与全部功能保留。",
- "updated": "2026-12-20",
- "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.212",
- "releaseAssets": {
-  "android": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.apk",
-   "size": 356634,
-   "sha256": "b132ce4b942d63ebe318cb6840845280cc6344dd59792a40ae3d7c0de2f0ba61"
+  "versionCode": 243,
+  "versionName": "2.9.213",
+  "size": 356634,
+  "sha256": "8380b4ab59375e0f8f27a3591ba49ddc685b06a5409a9b72094dcdc6fb0a99ec",
+  "apkUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-2.9.213.apk",
+  "cdnApk": "https://aka.doubaocdn.com/s/AQfHnk5nmt",
+  "scanUrl": "https://aka.doubaocdn.com/s/xnnyZyHsHN",
+  "scanSize": 61937,
+  "scanSha256": "1dc9ec6f9f1113fc43d0a9da704ee412dfdc0e004c0bde812eece963bcea49ae",
+  "youtubeExtUrl": "https://aka.doubaocdn.com/s/FHuKbXDGxn",
+  "youtubeExtSize": 38384,
+  "youtubeExtVersion": 3,
+  "youtubeExtSha256": "6764404b716ad1a7e40c5c758eadfba326f5ab24e9b9eb69eb096012dd93236e",
+  "notes": "2.9.213 播放器增强\n\n- 内置播放器（mpv 内核）：本地音视频、网络串流、B 站视频统一在一个窗口播放，支持播放列表、循环、倍速、音量、静音、截图、全屏、置顶、拖放文件。\n- 可作为系统音视频播放器：设置里一键注册文件关联（mp4/mkv/webm/mp3/flac/m4a…），Windows 写注册表、Linux 写 .desktop + xdg-mime、macOS 支持 Finder「打开方式」。\n- 播放网络视频可复制链接、粘贴串流地址（http/https/rtsp/rtmp/m3u8）、直接打开 B 站链接。\n- 字幕/歌词：支持 srt / ass / vtt / lrc / txt，自动匹配同名字幕，歌词面板逐行高亮同步，可切换画面字幕显示。\n- 两侧功能面板新增折叠小按钮：左侧导航收成窄条、右侧播放列表可折叠，折叠项在「设置 → 面板与折叠」里配置。\n- 系统控件：Linux 内置 MPRIS2 桥（媒体键 / 蓝牙耳机 / 桌面媒体面板可控制播放、上下曲、进度），Windows/macOS 走 mpv 系统媒体键。\n- 修复：暂停状态识别、播放列表重复项、命令通道串扰导致进度跳变、窗户位置记忆。\n- 体积未增：桌面端仍用 jlink 精简运行时（Windows 29M / macOS 30M、28M / deb 31M），APK 349K。",
+  "updated": "2026-12-20T21:23:45+08:00",
+  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.213",
+  "releaseAssets": {
+    "android": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-2.9.213.apk",
+    "windowsX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-Windows-x64.zip",
+    "macX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-macOS-Intel.zip",
+    "macArm64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-macOS-AppleSilicon.zip",
+    "debian": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/biliwatch_2.9.213_all.deb",
+    "portable": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-portable.zip",
+    "jar": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-2.9.213.jar",
+    "scanner": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/-1.3.apk",
+    "youtubeExt": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-YouTube-ext-1.2.apk"
   },
-  "windowsX64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-Windows-x64.zip",
-   "size": 29602368,
-   "sha256": "03b2c40af85e7ac05e29d0e8b3f6bf5bb32c766ace6f07c9c30b2d7e342e642f"
-  },
-  "macX64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-macOS-Intel.zip",
-   "size": 30169885,
-   "sha256": "17d098a8b4981f531d207fe3df311381f6550ed9eef9b2a418b197f672b12ff3"
-  },
-  "macArm64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-macOS-AppleSilicon.zip",
-   "size": 29161731,
-   "sha256": "8b0cf90a964ba31df1d475b4aaa0d93022240d58ffc0e808961ddb58a4da4bfc"
-  },
-  "debian": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/biliwatch_2.9.212_all.deb",
-   "size": 31607952,
-   "sha256": "b2e3d72ee44e45de3588c5ff8f8cdc5e0c7d30cf6a197fd4fcd9965dbdf5874b"
-  },
-  "portable": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-portable.zip",
-   "size": 240987,
-   "sha256": "249010b45d25f532b85573754dbbb2de83680cd5e44e18c4bc0240b05c6eeaaa"
-  },
-  "jar": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.jar",
-   "size": 248400,
-   "sha256": "7a7a70ae5e2d51258795b62f9b2579a3a352b33f962278a2b05270eb8d2ecebe"
-  },
-  "scanner": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/扫码助手-1.3.apk"
-  },
-  "youtubeExt": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.211/BiliWatch-YouTube-ext-1.2.apk"
+  "desktop": {
+    "versionName": "2.9.213",
+    "versionCode": 243,
+    "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.213",
+    "windows": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-Windows-x64.zip",
+    "debian": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/biliwatch_2.9.213_all.deb",
+    "portable": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-portable.zip",
+    "source": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-desktop-src-2.9.213.tgz",
+    "windowsX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-Windows-x64.zip",
+    "macX64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-macOS-Intel.zip",
+    "macArm64": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-Desktop-2.9.213-macOS-AppleSilicon.zip",
+    "jarUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.213/BiliWatch-2.9.213.jar",
+    "jarSha256": "9ad4a2d7403c1d54564e444c0c5eef4cb49bf6e2bfc3a86edede3388bb1903cb",
+    "notes": "2.9.213 播放器增强\n\n- 内置播放器（mpv 内核）：本地音视频、网络串流、B 站视频统一在一个窗口播放，支持播放列表、循环、倍速、音量、静音、截图、全屏、置顶、拖放文件。\n- 可作为系统音视频播放器：设置里一键注册文件关联（mp4/mkv/webm/mp3/flac/m4a…），Windows 写注册表、Linux 写 .desktop + xdg-mime、macOS 支持 Finder「打开方式」。\n- 播放网络视频可复制链接、粘贴串流地址（http/https/rtsp/rtmp/m3u8）、直接打开 B 站链接。\n- 字幕/歌词：支持 srt / ass / vtt / lrc / txt，自动匹配同名字幕，歌词面板逐行高亮同步，可切换画面字幕显示。\n- 两侧功能面板新增折叠小按钮：左侧导航收成窄条、右侧播放列表可折叠，折叠项在「设置 → 面板与折叠」里配置。\n- 系统控",
+    "updateCheck": true
   }
- },
- "desktop": {
-  "versionName": "2.9.212",
-  "versionCode": 242,
-  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.212",
-  "windows": "https://aka.doubaocdn.com/s/bDyrkz9nUV",
-  "debian": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/biliwatch_2.9.212_all.deb",
-   "cdn": "https://aka.doubaocdn.com/s/cB8ANe8h5A",
-   "size": 31607952,
-   "sha256": "b2e3d72ee44e45de3588c5ff8f8cdc5e0c7d30cf6a197fd4fcd9965dbdf5874b"
-  },
-  "portable": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-portable.zip",
-   "cdn": "https://aka.doubaocdn.com/s/GVZTnnQo0K",
-   "size": 240987,
-   "sha256": "249010b45d25f532b85573754dbbb2de83680cd5e44e18c4bc0240b05c6eeaaa"
-  },
-  "source": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-desktop-src-2.9.212.tgz",
-  "windowsX64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-Windows-x64.zip",
-   "cdn": "https://aka.doubaocdn.com/s/bDyrkz9nUV",
-   "size": 29602368,
-   "sha256": "03b2c40af85e7ac05e29d0e8b3f6bf5bb32c766ace6f07c9c30b2d7e342e642f"
-  },
-  "macX64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-macOS-Intel.zip",
-   "cdn": "https://aka.doubaocdn.com/s/WdDuXEKUoj",
-   "size": 30169885,
-   "sha256": "17d098a8b4981f531d207fe3df311381f6550ed9eef9b2a418b197f672b12ff3"
-  },
-  "macArm64": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-Desktop-2.9.212-macOS-AppleSilicon.zip",
-   "cdn": "https://aka.doubaocdn.com/s/FQ3MxWnMOJ",
-   "size": 29161731,
-   "sha256": "8b0cf90a964ba31df1d475b4aaa0d93022240d58ffc0e808961ddb58a4da4bfc"
-  },
-  "jarUrl": {
-   "url": "https://github.com/honkainexusanima/BiliWatch-update/releases/download/v2.9.212/BiliWatch-2.9.212.jar",
-   "cdn": "https://aka.doubaocdn.com/s/A4tUFBq1nZ",
-   "size": 248400
-  },
-  "jarSha256": "7a7a70ae5e2d51258795b62f9b2579a3a352b33f962278a2b05270eb8d2ecebe",
-  "notes": "压缩安装包体积、功能一个不删：内置 runtime 由整包 JRE 换成按需模块精简运行时（java.base/desktop/logging/EC/unsupported），Windows 43M→29M、macOS Intel 37M→30M、Apple 芯片 42M→28M、Debian 32M→31M、便携包 236K、APK 349K。低内存参数与全部功能保留。",
-  "updateCheck": "读本清单 desktop 字段比对 versionCode，按平台取 windowsX64/debian/portable/macX64/macArm64，下载后校验 sha256 再替换重启。"
- }
 }
