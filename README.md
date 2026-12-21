@@ -1,4 +1,4 @@
-当前版本：**2.9.220**（versionCode 250） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.220)
+当前版本：**2.9.221**（versionCode 251） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.221)
 
 # BiliWatch-update
 
@@ -6,27 +6,36 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.220**（versionCode 250）
-- 主包：**426,401 字节**（约 417 KB；低安卓兼容版 430,696 字节）
-- SHA-256：`3ae2a0bf1f4bf1c8f1319f97ed750f35f22e6a73a95abe3f34a4cf29e8cfcafd`
+- 版本：**2.9.221**（versionCode 251）
+- 主包：**426,401 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **438,888 字节**（minSdk 19 / Android 4.4+）
+- SHA-256：`04797770bfaccc4dfef20cb8feb472d896666ad2fd1bc009a13e8860db5d312e`
 - 更新清单：[`update.json`](./update.json)
 
 ### 全部平台下载（CDN 直链）
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.220.apk | https://aka.doubaocdn.com/s/dz7NMT5aUc |
-| Android 5.0–6.0（低版本兼容版） | BiliWatch-2.9.220-lite.apk | https://aka.doubaocdn.com/s/exdR8CiMTo |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.220-Windows-x64.zip | https://aka.doubaocdn.com/s/S1SVmMHdzn |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.220_all.deb | https://aka.doubaocdn.com/s/8TyThWgoVY |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.220-portable.zip | https://aka.doubaocdn.com/s/7LfcuKRJT1 |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.220-macOS-Intel.zip | https://aka.doubaocdn.com/s/y0LObbXID6 |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.220-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/pGUNf72VYV |
-| 桌面可执行 jar | BiliWatch-2.9.220.jar | https://aka.doubaocdn.com/s/plvT8ASaw2 |
+| Android 7.0+（常规版） | BiliWatch-2.9.221.apk | https://aka.doubaocdn.com/s/UZJpVh4c6K |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.221-lite.apk | https://aka.doubaocdn.com/s/oICkHaTBj1 |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.221-Windows-x64.zip | https://aka.doubaocdn.com/s/wYlgguVlpl |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.221_all.deb | https://aka.doubaocdn.com/s/cqj0se5M6d |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.221-portable.zip | https://aka.doubaocdn.com/s/iR7KVbvKh0 |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.221-macOS-Intel.zip | https://aka.doubaocdn.com/s/Prnnml2BOy |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.221-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/QZVaLySJBB |
+| 桌面可执行 jar | BiliWatch-2.9.221.jar | https://aka.doubaocdn.com/s/xCkWOCBvJu |
 | 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/xnnyZyHsHN |
 | YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/FHuKbXDGxn |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.220
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.221
+
+### 2.9.221 修「扫码确认完又刷一张码」+ lite 下探 Android 4.4
+
+- 扫码成功后登录态有两路交回（poll 的 `data.url` 查询串 + 同一响应的 `Set-Cookie`），以前只读前者，解析空就当成没登录，接着把码判过期、自动换新码。现在两路都收，解析不到先用 `nav()` 探一次登录态。
+- 码过期（`86038`）先查会话：手机上确认得晚、码先过期但登录已生效的直接按成功收尾。
+- 轮询改成一张码一个线程，旧线程还在等待不再导致新码没人轮询；过程写 `bw/qr.log` 便于定位。
+- 安卓端扫码同步：已确认但码先过期时先探登录态，失败提示「点换一张重扫」。
+- **lite 下探到 Android 4.4（minSdk 19）**，网络层补 `SSLContext("TLSv1.2")` 兜底；Android 2.x 因系统只有 TLS 1.0、缺证书链与 MediaSession，做不到。
+- 桌面版同步，自检 `SELFTEST_OK`。
 
 ### 2.9.220 所有媒体播放都能后台播
 
