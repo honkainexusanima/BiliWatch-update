@@ -8,7 +8,7 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 - 版本：**2.9.230**（versionCode 260）
 - 主包：**397,594 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **405,985 字节**（minSdk 19 / Android 4.4+）
-- SHA-256：`728053ec8e4425b93a3da8ee0bb9e5d55dfe6c53b93c8ac62b8b91d4d78b6ea9`
+- SHA-256：`728053ec8e44ca2cdf5d3bd7c4cdf899e93dc839b93dcffa2612201c05563e7d`
 - 更新清单：[`update.json`](./update.json)
 
 ### 全部平台下载（CDN 直链）
