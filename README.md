@@ -1,4 +1,4 @@
-当前版本：**2.9.225**（versionCode 255） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.225)
+当前版本：**2.9.226**（versionCode 256） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.226)
 
 # BiliWatch-update
 
@@ -6,7 +6,7 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.225**（versionCode 255）
+- 版本：**2.9.226**（versionCode 256）
 - 主包：**426,401 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **438,888 字节**（minSdk 19 / Android 4.4+）
 - SHA-256：`04797770bfaccc4dfef20cb8feb472d896666ad2fd1bc009a13e8860db5d312e`
 - 更新清单：[`update.json`](./update.json)
@@ -15,18 +15,27 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.225.apk | https://aka.doubaocdn.com/s/mMoQWRFo4H |
-| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.225-lite.apk | https://aka.doubaocdn.com/s/2AV5qR83kV |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.225-Windows-x64.zip | https://aka.doubaocdn.com/s/HLU3wOLezv |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.225_all.deb | https://aka.doubaocdn.com/s/zOzZd9wnyZ |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.225-portable.zip | https://aka.doubaocdn.com/s/ryDFencI9h |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.225-macOS-Intel.zip | https://aka.doubaocdn.com/s/oxkzLmk9hW |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.225-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/L7pilYsfqZ |
-| 桌面可执行 jar | BiliWatch-2.9.225.jar | https://aka.doubaocdn.com/s/T2rVrTjia4 |
+| Android 7.0+（常规版） | BiliWatch-2.9.226.apk | https://aka.doubaocdn.com/s/sk4qUEl8y1 |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.226-lite.apk | https://aka.doubaocdn.com/s/U4Neeitwvm |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.226-Windows-x64.zip | https://aka.doubaocdn.com/s/5po1qGSfXQ |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.226_all.deb | https://aka.doubaocdn.com/s/nWkchlHnVg |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.226-portable.zip | https://aka.doubaocdn.com/s/H469oJfFVU |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.226-macOS-Intel.zip | https://aka.doubaocdn.com/s/2UVKFZ92r7 |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.226-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/ai9TTetHAU |
+| 桌面可执行 jar | BiliWatch-2.9.226.jar | https://aka.doubaocdn.com/s/emAMcVGIgm |
 | 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/xnnyZyHsHN |
 | YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/FHuKbXDGxn |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.225
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.226
+
+### 2.9.226 投屏修好 + 关注/粉丝并入账号框
+
+- **投屏**：老实现是「拿设备描述里第一个 controlURL」就发 SOAP，绝大多数电视那个是 RenderingControl，不是 AVTransport，SetAVTransportURI 必然被拒；现在按 `<service>` 块挑 AVTransport，相对路径按描述文件所在目录解析，SSDP 同时问 `MediaRenderer` / `AVTransport` / `ssdp:all` 三类并延长搜索窗。
+- **中转流**：补上 `HEAD` 与 `OPTIONS`（电视投屏前常先发 HEAD 探长度，老代码把回体也发了会被判协议错），`Content-Type` 改成透传上游类型，不再一律 `video/mp4`。
+- **直播可投**：以前要求点播的 `info.url`，直播没有这个字段就报「还没取到流」；现在取正在播的直播地址。
+- **菜单**：「我的关注」「粉丝」两个磁贴并入最上面的账号框，框里直接显示 UID · 关注 · 粉丝，点进去是账号管理处。
+- **账号管理处**：每个账号显示等级 / 关注 / 粉丝（走公开接口，不用来回切 Cookie），右上角一键展开/折叠，单张卡片点一下也能单独折；页面里就有账号切换与账号签到入口。
+- **体积**：电台与电视频道表从 JSON 换成紧凑文本（138,584 B / 24,680 B 原始体积下降约 12%，内存里也少建 1550 个 JSONArray），APK 仍 446,879 B——dex 已由 R8 + slimdex + zopfli 压到底，剩下的体积基本就是代码本身。
 
 ### 2.9.225 修「扫码确认完又刷一张码」+ lite 下探 Android 4.4
 
