@@ -1,4 +1,4 @@
-当前版本：**2.9.218**（versionCode 244） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.218)
+当前版本：**2.9.219**（versionCode 249） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.219)
 
 # BiliWatch-update
 
@@ -6,27 +6,37 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.218**（versionCode 244）
-- 主包：**356,634 字节**（约 348 KB）
-- SHA-256：`e38e95bf3e87b43c817b36bfe0e5dd0f4039250ad71151436a8858171f4390c7`
+- 版本：**2.9.219**（versionCode 249）
+- 主包：**426,401 字节**（约 417 KB；低安卓兼容版 430,696 字节）
+- SHA-256：`d7d1aa21e581b0353cbfb2e6d6f7646b74a9715209cce0d93c792bc95eeeae06`
 - 更新清单：[`update.json`](./update.json)
 
 ### 全部平台下载（CDN 直链）
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.218.apk | https://aka.doubaocdn.com/s/VSVShJGNOU |
-| Android 5.0–6.0（低版本兼容版） | BiliWatch-2.9.218-lite.apk | https://aka.doubaocdn.com/s/KqUmUlEcoU |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.218-Windows-x64.zip | https://aka.doubaocdn.com/s/WC4V21AZRu |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.218_all.deb | https://aka.doubaocdn.com/s/qyTZqIJ98f |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.218-portable.zip | https://aka.doubaocdn.com/s/Wh7OSkBt5T |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.218-macOS-Intel.zip | https://aka.doubaocdn.com/s/xMtKDAOVGf |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.218-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/KxHLLET8m0 |
-| 桌面可执行 jar | BiliWatch-2.9.218.jar | https://aka.doubaocdn.com/s/pOzZgj0ixb |
+| Android 7.0+（常规版） | BiliWatch-2.9.219.apk | https://aka.doubaocdn.com/s/Yna2Xv41r3 |
+| Android 5.0–6.0（低版本兼容版） | BiliWatch-2.9.219-lite.apk | https://aka.doubaocdn.com/s/0yBOXV0PFv |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.219-Windows-x64.zip | https://aka.doubaocdn.com/s/1KsY7AhSX2 |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.219_all.deb | https://aka.doubaocdn.com/s/1GX7XWJFky |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.219-portable.zip | https://aka.doubaocdn.com/s/MH7xRY5z8b |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.219-macOS-Intel.zip | https://aka.doubaocdn.com/s/ICTaAeA3CV |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.219-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/apZvUdBbmT |
+| 桌面可执行 jar | BiliWatch-2.9.219.jar | https://aka.doubaocdn.com/s/eQVrc0v2TH |
 | 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/xnnyZyHsHN |
 | YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/FHuKbXDGxn |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.218
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.219
+
+### 2.9.219 收音机 / 电视直播 / 在线音乐 原生集成
+
+- **网页外壳全拆**：删掉 assets 里的 watch-core.js、radio/tv/music 三套 js+css、index.html 与 hls.min.js，三个媒体模块改成应用自己的原生页面（玻璃皮肤、240×320 布局），点击/滚动不再有网页那种迟滞。
+- **数据进包**：`assets/media/radio.json` 1551 个电台（国内 153 + 世界 1398，225 个国家/地区）、`tv.json` 240 个频道（国内 50 + 国际 190，36 条带备用源）。
+- **收音机**：国内/世界分区、搜台、40 条一页滚动加载更多；按站点自动带 Referer（蜻蜓 / qtfm / radio.cn），点击即播。
+- **电视直播**：国内/国际 + 分类筛选，点击播第一条源、长按选源（列主机名），仍走系统播放器。
+- **在线音乐**：网易云 / QQ / 酷狗 三源搜索（cloudsearch、smartbox、song_search_v2 实测可用），官方直链受限时自动退到 B 站同名音频轨（DASH 最高码率），界面标出「来自：视频标题」。
+- 三类播放统一走自带播放器：后台续播、进度拖动、小窗、系统媒体控件。
+- 体积：常规 APK 426,401 B（minSdk 24）、lite 430,696 B（minSdk 21），比 2.9.218 少约 21 KB；桌面版同步 2.9.219，自检 SELFTEST_OK。
 
 ### 2.9.218 扫码登录修真二维码 + 风控治理
 
