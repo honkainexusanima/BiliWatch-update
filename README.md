@@ -15,8 +15,8 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.222.apk | https://aka.doubaocdn.com/s/6qyKfp6BMI |
-| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.222-lite.apk | https://aka.doubaocdn.com/s/YeUmr8kwDF |
+| Android 7.0+（常规版） | BiliWatch-2.9.222.apk | https://aka.doubaocdn.com/s/98sH91cDV4 |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.222-lite.apk | https://aka.doubaocdn.com/s/hF8k78CNla |
 | Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.222-Windows-x64.zip | https://aka.doubaocdn.com/s/lykh898W2U |
 | Debian / Ubuntu（内置运行时） | biliwatch_2.9.222_all.deb | https://aka.doubaocdn.com/s/fGNFZ2qWT1 |
 | 便携（需 Java 11+） | BiliWatch-Desktop-2.9.222-portable.zip | https://aka.doubaocdn.com/s/4oSJKevH4Z |
@@ -49,7 +49,7 @@ GitHub Release 同页有全部同一批附件与两端源码快照：https://git
 ### 2.9.219 收音机 / 电视直播 / 在线音乐 原生集成
 
 - **网页外壳全拆**：删掉 assets 里的 watch-core.js、radio/tv/music 三套 js+css、index.html 与 hls.min.js，三个媒体模块改成应用自己的原生页面（玻璃皮肤、240×320 布局），点击/滚动不再有网页那种迟滞。
-- **数据进包**：`assets/media/radio.json` 1551 个电台（国内 153 + 世界 1398，225 个国家/地区）、`tv.json` 231 个频道（国内 48 + 国际 183，多源频道可自动换源）。
+- **数据进包**：`assets/media/radio.json` 1551 个电台（国内 153 + 世界 1398，225 个国家/地区）、`tv.json` 228 个频道（国内 48 + 国际 180，多源频道可自动换源）。
 - **收音机**：国内/世界分区、搜台、40 条一页滚动加载更多；按站点自动带 Referer（蜻蜓 / qtfm / radio.cn），点击即播。
 - **电视直播**：国内/国际 + 分类筛选，点击播第一条源、长按选源（列主机名），仍走系统播放器。
 - **在线音乐**：网易云 / QQ / 酷狗 三源搜索（cloudsearch、smartbox、song_search_v2 实测可用），官方直链受限时自动退到 B 站同名音频轨（DASH 最高码率），界面标出「来自：视频标题」。
@@ -210,7 +210,7 @@ Windows / Debian / macOS 与手机端共用同一套内核（`Net`、`BiliApi`�
 - **请求头改对**：以前给所有直播流都塞 `Referer: https://www.bilibili.com/`，不少电视台（尤其境外台）直接回 403 —— 现在统一按桌面 Chrome UA 发请求，只对确实需要的站点带 Referer，重新体检时 29 个「死台」里 15 个当场恢复。
 - **先拆主播放列表再播**：电视台给的多半是主清单（1080p / 720p / 480p 多条子清单，有的台只有 AV1）。系统播放器挑到设备解不了的码流就黑屏且不报错。新增 `LiveUrl`：抓主清单 → 跳过 AV1 → 按小屏带宽挑 H.264 子码流 → 处理 `/xxx` 与相对路径 → 交给播放器。
 - **自动换源**：电视频道把同频道全部源一起传给播放器，第一条失败自动切下一条并提示，不用退出重选。
-- **数据修整**：CCTV-5+ / CCTV-16 补上 H.264 源（原来只有 AV1）；Stadium、i24NEWS Hebrew、CNN Originals 换成可用源；9 个确实已无源的台移除。现 231 个频道（国内 48 / 国际 183）。
+- **数据修整**：CCTV-5+ / CCTV-16 探测到的 H.264 主列表子清单全 404，实际只剩 AV1 源（标签注明「仅AV1」）；Stadium、i24NEWS Hebrew、CNN Originals 换成可用源；9 个确实已无源的台移除。现 228 个频道（国内 48 / 国际 180）。
 - 桌面版同步版本号，内置检查更新照旧可用。
 
 
