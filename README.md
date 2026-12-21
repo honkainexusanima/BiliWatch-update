@@ -1,4 +1,4 @@
-当前版本：**2.9.222**（versionCode 252） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.222)
+当前版本：**2.9.223**（versionCode 253） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.223)
 
 # BiliWatch-update
 
@@ -6,7 +6,7 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.222**（versionCode 252）
+- 版本：**2.9.223**（versionCode 253）
 - 主包：**426,401 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **438,888 字节**（minSdk 19 / Android 4.4+）
 - SHA-256：`04797770bfaccc4dfef20cb8feb472d896666ad2fd1bc009a13e8860db5d312e`
 - 更新清单：[`update.json`](./update.json)
@@ -15,20 +15,20 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.222.apk | https://aka.doubaocdn.com/s/98sH91cDV4 |
-| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.222-lite.apk | https://aka.doubaocdn.com/s/hF8k78CNla |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.222-Windows-x64.zip | https://aka.doubaocdn.com/s/lykh898W2U |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.222_all.deb | https://aka.doubaocdn.com/s/fGNFZ2qWT1 |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.222-portable.zip | https://aka.doubaocdn.com/s/4oSJKevH4Z |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.222-macOS-Intel.zip | https://aka.doubaocdn.com/s/g76ak1YCFQ |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.222-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/jijRBU72l8 |
-| 桌面可执行 jar | BiliWatch-2.9.222.jar | https://aka.doubaocdn.com/s/A9tJzWVVKg |
+| Android 7.0+（常规版） | BiliWatch-2.9.223.apk | https://aka.doubaocdn.com/s/oEsKTjp0K9 |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.223-lite.apk | https://aka.doubaocdn.com/s/mRoN43qs25 |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.223-Windows-x64.zip | https://aka.doubaocdn.com/s/HUo6GvFuE0 |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.223_all.deb | https://aka.doubaocdn.com/s/xDppyydGt9 |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.223-portable.zip | https://aka.doubaocdn.com/s/BJCnZ2q65r |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.223-macOS-Intel.zip | https://aka.doubaocdn.com/s/U61h7DBVPJ |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.223-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/hhjJV0c1uz |
+| 桌面可执行 jar | BiliWatch-2.9.223.jar | https://aka.doubaocdn.com/s/BUeNXOjB2q |
 | 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/xnnyZyHsHN |
 | YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/FHuKbXDGxn |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.222
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.223
 
-### 2.9.222 修「扫码确认完又刷一张码」+ lite 下探 Android 4.4
+### 2.9.223 修「扫码确认完又刷一张码」+ lite 下探 Android 4.4
 
 - 扫码成功后登录态有两路交回（poll 的 `data.url` 查询串 + 同一响应的 `Set-Cookie`），以前只读前者，解析空就当成没登录，接着把码判过期、自动换新码。现在两路都收，解析不到先用 `nav()` 探一次登录态。
 - 码过期（`86038`）先查会话：手机上确认得晚、码先过期但登录已生效的直接按成功收尾。
@@ -49,7 +49,7 @@ GitHub Release 同页有全部同一批附件与两端源码快照：https://git
 ### 2.9.219 收音机 / 电视直播 / 在线音乐 原生集成
 
 - **网页外壳全拆**：删掉 assets 里的 watch-core.js、radio/tv/music 三套 js+css、index.html 与 hls.min.js，三个媒体模块改成应用自己的原生页面（玻璃皮肤、240×320 布局），点击/滚动不再有网页那种迟滞。
-- **数据进包**：`assets/media/radio.json` 1551 个电台（国内 153 + 世界 1398，225 个国家/地区）、`tv.json` 228 个频道（国内 48 + 国际 180，多源频道可自动换源）。
+- **数据进包**：`assets/media/radio.json` 1550 个电台（国内 153 + 世界 1398，225 个国家/地区）、`tv.json` 226 个频道（国内 48 + 国际 178，多源频道可自动换源）。
 - **收音机**：国内/世界分区、搜台、40 条一页滚动加载更多；按站点自动带 Referer（蜻蜓 / qtfm / radio.cn），点击即播。
 - **电视直播**：国内/国际 + 分类筛选，点击播第一条源、长按选源（列主机名），仍走系统播放器。
 - **在线音乐**：网易云 / QQ / 酷狗 三源搜索（cloudsearch、smartbox、song_search_v2 实测可用），官方直链受限时自动退到 B 站同名音频轨（DASH 最高码率），界面标出「来自：视频标题」。
@@ -205,12 +205,19 @@ Windows / Debian / macOS 与手机端共用同一套内核（`Net`、`BiliApi`�
 
 ## 全平台发布约定
 
-每个版本的 Release 同页放全部平台的安装包：Android APK、扫码助手、YouTube 扩展、Windows x64（内置 JRE）、Debian/Ubuntu deb（内置运行时）、通用便携包、macOS Intel 与 Apple 芯片 .app，以及 Android / 桌面源码快照。清单是本仓库 `update.json`；桌面端（Windows / Debian / macOS，含 Intel 与 Apple 芯片）读 `desktop` 段，内置检查更新与一键自更新。### 2.9.222 电视直播看不了：请求头 + 多码流 + 自动换源
+每个版本的 Release 同页放全部平台的安装包：Android APK、扫码助手、YouTube 扩展、Windows x64（内置 JRE）、Debian/Ubuntu deb（内置运行时）、通用便携包、macOS Intel 与 Apple 芯片 .app，以及 Android / 桌面源码快照。清单是本仓库 `update.json`；桌面端（Windows / Debian / macOS，含 Intel 与 Apple 芯片）读 `desktop` 段，内置检查更新与一键自更新。### 2.9.223 电视直播看不了：请求头 + 多码流 + 自动换源
 
 - **请求头改对**：以前给所有直播流都塞 `Referer: https://www.bilibili.com/`，不少电视台（尤其境外台）直接回 403 —— 现在统一按桌面 Chrome UA 发请求，只对确实需要的站点带 Referer，重新体检时 29 个「死台」里 15 个当场恢复。
 - **先拆主播放列表再播**：电视台给的多半是主清单（1080p / 720p / 480p 多条子清单，有的台只有 AV1）。系统播放器挑到设备解不了的码流就黑屏且不报错。新增 `LiveUrl`：抓主清单 → 跳过 AV1 → 按小屏带宽挑 H.264 子码流 → 处理 `/xxx` 与相对路径 → 交给播放器。
 - **自动换源**：电视频道把同频道全部源一起传给播放器，第一条失败自动切下一条并提示，不用退出重选。
-- **数据修整**：CCTV-5+ / CCTV-16 探测到的 H.264 主列表子清单全 404，实际只剩 AV1 源（标签注明「仅AV1」）；Stadium、i24NEWS Hebrew、CNN Originals 换成可用源；9 个确实已无源的台移除。现 228 个频道（国内 48 / 国际 180）。
+- **数据修整**：CCTV-5+ / CCTV-16 探测到的 H.264 主列表子清单全 404，实际只剩 AV1 源（标签注明「仅AV1」）；Stadium、i24NEWS Hebrew、CNN Originals 换成可用源；9 个确实已无源的台移除。现 226 个频道（国内 48 / 国际 178）。
 - 桌面版同步版本号，内置检查更新照旧可用。
+
+### 2.9.223 电台与电视频道全量体检、坏源换掉
+
+- **收音机 1551 个逐个试播**：18 个不通的换路径 / 换请求头重试，17 个恢复 —— Icecast 服务器要 `/stream` 后缀的（Star FM、Radio101、Suara Giri、FM Kahoku、Sooriyan FM、Radju Maria、Love Radio Dagupan、Radio Sotenäs 等），Energy Zürich 换新域名，Radio Svetigora 换 `/stream`，Boka News 去掉时间戳参数。TNT Atlanta Radio 服务器已停，移除。现存 1550 个。
+- **电视 228 个逐个复检**：France 24 换源；ESPN8 The Ocho、CNN Originals 全网已无可用源，移除，现存 226 个（国内 48 / 国际 178）。
+- **CCTV-5+ / CCTV-16** 全网只剩 AV1 源，标签注明「仅AV1」，多数设备无 AV1 硬解。
+- 误报说明：复检时上海动感101、北京音乐广播等 9 个偶发 TLS 超时，重试三次全部正常，属于网络抖动。
 
 
