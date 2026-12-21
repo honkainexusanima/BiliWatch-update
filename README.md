@@ -31,8 +31,8 @@ GitHub Release 同页有全部同一批附件与两端源码快照：https://git
 ### 2.9.215 安卓双版本（常规版 + 低版本兼容版）
 
 - 安卓开始同时发布两个包，装哪个都行、同一个签名可互相覆盖安装：
-- · 常规版 BiliWatch-2.9.215.apk —— minSdk 24（Android 7.0 起），日常用这个；
-- · 低版本兼容版 BiliWatch-2.9.215-lite.apk —— minSdk 21（Android 5.0 起），旧手表/旧手机用这个，版本名显示 2.9.215-lite。
+- 常规版 BiliWatch-2.9.215.apk —— minSdk 24（Android 7.0 起），日常用这个；
+- 低版本兼容版 BiliWatch-2.9.215-lite.apk —— minSdk 21（Android 5.0 起），旧手表/旧手机用这个，版本名显示 2.9.215-lite。
 - 内置更新会按系统版本自动挑对应的包：Android 5.x/6.x 下载 lite，7.0 以上下载常规版，不会再下到装不上的包。
 - 为兼容 5.0 补了 API 适配：聊天排序、字幕/本地文件读取不再依赖 7.0/8.0 才有的接口；lite 包启用 v1 签名，5.x/6.x 能正常校验安装。
 - 桌面端（Windows / Debian / 便携 / macOS Intel·Apple 芯片）同版本号更新，功能不变。
