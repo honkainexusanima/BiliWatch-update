@@ -1,4 +1,4 @@
-当前版本：**2.9.219**（versionCode 249） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.219)
+当前版本：**2.9.220**（versionCode 250） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.220)
 
 # BiliWatch-update
 
@@ -6,27 +6,36 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.219**（versionCode 249）
+- 版本：**2.9.220**（versionCode 250）
 - 主包：**426,401 字节**（约 417 KB；低安卓兼容版 430,696 字节）
-- SHA-256：`d7d1aa21e581b0353cbfb2e6d6f7646b74a9715209cce0d93c792bc95eeeae06`
+- SHA-256：`3ae2a0bf1f4bf1c8f1319f97ed750f35f22e6a73a95abe3f34a4cf29e8cfcafd`
 - 更新清单：[`update.json`](./update.json)
 
 ### 全部平台下载（CDN 直链）
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.219.apk | https://aka.doubaocdn.com/s/Yna2Xv41r3 |
-| Android 5.0–6.0（低版本兼容版） | BiliWatch-2.9.219-lite.apk | https://aka.doubaocdn.com/s/0yBOXV0PFv |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.219-Windows-x64.zip | https://aka.doubaocdn.com/s/1KsY7AhSX2 |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.219_all.deb | https://aka.doubaocdn.com/s/1GX7XWJFky |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.219-portable.zip | https://aka.doubaocdn.com/s/MH7xRY5z8b |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.219-macOS-Intel.zip | https://aka.doubaocdn.com/s/ICTaAeA3CV |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.219-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/apZvUdBbmT |
-| 桌面可执行 jar | BiliWatch-2.9.219.jar | https://aka.doubaocdn.com/s/eQVrc0v2TH |
+| Android 7.0+（常规版） | BiliWatch-2.9.220.apk | https://aka.doubaocdn.com/s/dz7NMT5aUc |
+| Android 5.0–6.0（低版本兼容版） | BiliWatch-2.9.220-lite.apk | https://aka.doubaocdn.com/s/exdR8CiMTo |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.220-Windows-x64.zip | https://aka.doubaocdn.com/s/S1SVmMHdzn |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.220_all.deb | https://aka.doubaocdn.com/s/8TyThWgoVY |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.220-portable.zip | https://aka.doubaocdn.com/s/7LfcuKRJT1 |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.220-macOS-Intel.zip | https://aka.doubaocdn.com/s/y0LObbXID6 |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.220-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/pGUNf72VYV |
+| 桌面可执行 jar | BiliWatch-2.9.220.jar | https://aka.doubaocdn.com/s/plvT8ASaw2 |
 | 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/xnnyZyHsHN |
 | YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/FHuKbXDGxn |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.219
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.220
+
+### 2.9.220 所有媒体播放都能后台播
+
+- **前台服务兜住播放**：新增 `PlayService`（`foregroundServiceType=mediaPlayback`）+ MediaSession，收音机、电视直播、在线音乐、普通视频、直播间切到别的应用、熄屏、锁屏都不中断。
+- **视频切后台自动摘画面**：`setSurface(null)` 只留声音继续解码，回到前台把画面接回去，进度和声音都不重来。
+- **通知栏 / 锁屏是标准媒体样式**：上一集 / 暂停·继续 / 下一集 / 关闭，指令走 MediaController 直接打到播放会话，不会把播放器拽回前台。
+- **音频焦点联动**：来电或别的播放器抢焦点时后台通知同步「已暂停」，焦点回来后自动续播并刷新状态。
+- **直播间同样支持**：切后台摘画面继续听，回前台接回画面，退出即停。
+- 「设置 → 播放 → 后台播放」默认改为开；桌面版窗口隐藏继续播，本版同步版本号，自检 `SELFTEST_OK`。
 
 ### 2.9.219 收音机 / 电视直播 / 在线音乐 原生集成
 
