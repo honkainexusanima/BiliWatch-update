@@ -1,4 +1,4 @@
-当前版本：**2.9.228**（versionCode 258） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.228)
+当前版本：**2.9.229**（versionCode 259） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.229)
 
 # BiliWatch-update
 
@@ -6,32 +6,35 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.228**（versionCode 258）
+- 版本：**2.9.229**（versionCode 259）
 - 主包：**393,498 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **401,889 字节**（minSdk 19 / Android 4.4+）
-- SHA-256：`00c3a4ab2e5d7a19a194b1a14917396ea8feacfe367ea7f9378f6b71f843d3d4`
+- SHA-256：`c691ca12bc1a1b128f9bb52cfead09fd236b599c89018c567786eb660edb2662`
 - 更新清单：[`update.json`](./update.json)
 
 ### 全部平台下载（CDN 直链）
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.228.apk | https://aka.doubaocdn.com/s/EtqbKt80pn |
-| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.228-lite.apk | https://aka.doubaocdn.com/s/rnnShN7rQ8 |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.228-Windows-x64.zip | https://aka.doubaocdn.com/s/nGkOT9szKE |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.228_all.deb | https://aka.doubaocdn.com/s/HwQcWSx6N6 |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.228-portable.zip | https://aka.doubaocdn.com/s/A6bPtXjDH9 |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.228-macOS-Intel.zip | https://aka.doubaocdn.com/s/hLUaxdnZIW |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.228-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/vslehCLoqY |
-| 桌面可执行 jar | BiliWatch-2.9.228.jar | https://aka.doubaocdn.com/s/9Vm7BDtTWR |
-| 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/XWRIX7e0HT |
-| YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/ZvORc2GmEm |
+| Android 7.0+（常规版） | BiliWatch-2.9.229.apk | https://aka.doubaocdn.com/s/Zmc647Rrlc |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.229-lite.apk | https://aka.doubaocdn.com/s/12USSuRKmX |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.229-Windows-x64.zip | https://aka.doubaocdn.com/s/IJr6yKgLlm |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.229_all.deb | https://aka.doubaocdn.com/s/IGHtG1xAmh |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.229-portable.zip | https://aka.doubaocdn.com/s/wlZTksq1i9 |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.229-macOS-Intel.zip | https://aka.doubaocdn.com/s/Nw27SVztHV |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.229-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/V3AUpcfFCW |
+| 桌面可执行 jar | BiliWatch-2.9.229.jar | https://aka.doubaocdn.com/s/CSXlfgWRtj |
+| 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/cWbj3Br6uw |
+| YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/eUkG8kDTUN |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.228
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.229
 
-### 2.9.228 播放页歌词
+### 2.9.229 长按手势不再跟复制打架
+以前每个文字控件都自己吞下长按去弹「选中并复制」，于是卡片/行/磁贴上的正常长按（稍后再看、置顶频道、改片单、删笔记、菜单排序）只要按住标题那行字就永远出不来，按在字的缝隙里才出菜单。现在长按只有一个裁判：文字自己的长按动作 → 外层最近一个有长按的容器 → 都没有才复制。按钮/磁贴里的说明文字原来是空手势，会吞掉点击，现在直接穿透；正文、登录信息、崩溃栈改成系统可选可拉选；长按判定从写死的 800ms 改成系统标准 500ms。
+
+### 2.9.229 播放页歌词
 从「在线音乐」点歌后，歌名 / 歌手 / 音源 / id 一并带到播放页；播放页在后台拉歌词——先按音源 id 取，取不到再拿「歌名 歌手」跨网易、QQ、酷狗各搜前 3 条比对，命中即用。底部固定三行滚动显示（上行灰、当前行加粗高亮、下行灰），每 500ms 跟一次播放进度；底栏新增「词」键一键开关（状态记忆在设置里），点歌词弹出全屏时间轴列表，当前行高亮、可一键复制。原先把歌词只放在长按歌曲进的详情页三页签里，播放页没有歌词层，这次补上了这一层。
 
-### 2.9.228 媒体表联网获取（包体 −53 KB）+ 单字按钮换图标
+### 2.9.229 媒体表联网获取（包体 −53 KB）+ 单字按钮换图标
 
 - **媒体表不再随包**：1550 个电台、226 个频道的表从安装包挪到豆包 CDN，首次进收音机/电视时后台拉一次，落到 `files/media/radio.txt`、`tv.txt`，之后秒开；主线程绝不联网，界面先显示「正在联网获取…」再自动重画。缓存满 7 天后台静默换新，设置 → 媒体 → 「刷新电台/电视表」可手动更新。换源以后不用发版，改 CDN 上那两个文件即可（地址写在 update.json 的 `media.radioUrl` / `media.tvUrl`）。
 - **包体**：常规版 446,879 → **393,498 B**，lite 455,270 → **401,889 B**（各 −53,381 B）。
@@ -186,8 +189,8 @@ GitHub Release 同页有全部同一批附件与两端源码快照：https://git
 ## 安装与扩展
 
 1. 主包最低 Android 7.0（API 24），无需 Google 服务。
-2. 扫码登录需另装 **扫码助手 1.3**：https://aka.doubaocdn.com/s/XWRIX7e0HT
-3. **YouTube 扩展 1.2**：https://aka.doubaocdn.com/s/ZvORc2GmEm（无独立桌面图标，从菜单「YouTube」进入）
+2. 扫码登录需另装 **扫码助手 1.3**：https://aka.doubaocdn.com/s/cWbj3Br6uw
+3. **YouTube 扩展 1.2**：https://aka.doubaocdn.com/s/eUkG8kDTUN（无独立桌面图标，从菜单「YouTube」进入）
 
 ## 若干入口
 
