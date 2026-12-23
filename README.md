@@ -1,4 +1,4 @@
-当前版本：**2.9.231**（versionCode 261） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.231)
+当前版本：**2.9.232**（versionCode 262） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.232)
 
 # BiliWatch-update
 
@@ -6,7 +6,7 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.231**（versionCode 261）
+- 版本：**2.9.232**（versionCode 262）
 - 主包：**397,594 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **405,985 字节**（minSdk 19 / Android 4.4+）
 - SHA-256：`3ef92dd199962dd6dfa9cb7bd274fed42a2d164a69a01168d195a3ee00762935`
 - 更新清单：[`update.json`](./update.json)
@@ -15,30 +15,37 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.231.apk | https://aka.doubaocdn.com/s/q3p3zL2mFs |
-| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.231-lite.apk | https://aka.doubaocdn.com/s/y5CyfThXnM |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.231-Windows-x64.zip | https://aka.doubaocdn.com/s/LocVZPVOA2 |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.231_all.deb | https://aka.doubaocdn.com/s/X30dNhJgMt |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.231-portable.zip | https://aka.doubaocdn.com/s/XEalGRWoS1 |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.231-macOS-Intel.zip | https://aka.doubaocdn.com/s/NFW8il1Tpq |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.231-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/a0oIAybPZa |
-| 桌面可执行 jar | BiliWatch-2.9.231.jar | https://aka.doubaocdn.com/s/RFFA8GbSEa |
+| Android 7.0+（常规版） | BiliWatch-2.9.232.apk | https://aka.doubaocdn.com/s/5MUWjwqc5L |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.232-lite.apk | https://aka.doubaocdn.com/s/MVhbjHVTGb |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.232-Windows-x64.zip | https://aka.doubaocdn.com/s/0OoRgHCR1Q |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.232_all.deb | https://aka.doubaocdn.com/s/LvqzGWZS6t |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.232-portable.zip | https://aka.doubaocdn.com/s/DUQZPRmk9f |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.232-macOS-Intel.zip | https://aka.doubaocdn.com/s/tVeCJZqQp0 |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.232-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/drROJ6YtvX |
+| 桌面可执行 jar | BiliWatch-2.9.232.jar | https://aka.doubaocdn.com/s/ZgsPWXYVGc |
 | 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/Za022us6AF |
 | YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/UxgRpa8T7p |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.231
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.232
 
-### 2.9.231 关注分组修好 + 评论区能看到自己的评论
+### 2.9.232 账号管理 · 一键互关
+账号管理页新增「一键互关（已关注跳过）」：把账号表里所有已登录账号两两互相关注。
+- 已关注 / 互关的直接跳过，只补没关注的（用 `/x/relation?fid=` 的 attribute 判断）
+- 每对之间随机间隔约 1 秒，单对失败自动重试一次，降低风控概率
+- 对话框实时显示 `已完成/总对数` 与当前账号对，可随时「中断」
+- 结束后自动切回原来正在使用的账号，并弹出汇总（新关注 / 跳过 / 失败明细）
+
+### 2.9.232 关注分组修好 + 评论区能看到自己的评论
 关注分组：B 站 `/x/relation/tag` 的 `data` 直接就是成员数组，老代码按 `{list:[...]}` 读，每次解析失败后退到 `followings`，而 `followings` 的 `tagid` 参数官方早已忽略——于是点哪个分组进去都是同一份全部关注。现在数组/对象两种形状都认，组名、人数、成员对得上。
 评论区：热度排序本就不带新评论，发完还停在热评第一页，自己那条永远看不到。现在发送成功后自动切「按时间」，刚发的那条本地置顶并打「我」标记；服务端列表带上它之后本地副本自动撤掉；工具条新增「我的」筛选，一键只看自己的评论。
 
-### 2.9.231 长按手势不再跟复制打架
+### 2.9.232 长按手势不再跟复制打架
 以前每个文字控件都自己吞下长按去弹「选中并复制」，于是卡片/行/磁贴上的正常长按（稍后再看、置顶频道、改片单、删笔记、菜单排序）只要按住标题那行字就永远出不来，按在字的缝隙里才出菜单。现在长按只有一个裁判：文字自己的长按动作 → 外层最近一个有长按的容器 → 都没有才复制。按钮/磁贴里的说明文字原来是空手势，会吞掉点击，现在直接穿透；正文、登录信息、崩溃栈改成系统可选可拉选；长按判定从写死的 800ms 改成系统标准 500ms。
 
-### 2.9.231 播放页歌词
+### 2.9.232 播放页歌词
 从「在线音乐」点歌后，歌名 / 歌手 / 音源 / id 一并带到播放页；播放页在后台拉歌词——先按音源 id 取，取不到再拿「歌名 歌手」跨网易、QQ、酷狗各搜前 3 条比对，命中即用。底部固定三行滚动显示（上行灰、当前行加粗高亮、下行灰），每 500ms 跟一次播放进度；底栏新增「词」键一键开关（状态记忆在设置里），点歌词弹出全屏时间轴列表，当前行高亮、可一键复制。原先把歌词只放在长按歌曲进的详情页三页签里，播放页没有歌词层，这次补上了这一层。
 
-### 2.9.231 媒体表联网获取（包体 −53 KB）+ 单字按钮换图标
+### 2.9.232 媒体表联网获取（包体 −53 KB）+ 单字按钮换图标
 
 - **媒体表不再随包**：1550 个电台、226 个频道的表从安装包挪到豆包 CDN，首次进收音机/电视时后台拉一次，落到 `files/media/radio.txt`、`tv.txt`，之后秒开；主线程绝不联网，界面先显示「正在联网获取…」再自动重画。缓存满 7 天后台静默换新，设置 → 媒体 → 「刷新电台/电视表」可手动更新。换源以后不用发版，改 CDN 上那两个文件即可（地址写在 update.json 的 `media.radioUrl` / `media.tvUrl`）。
 - **包体**：常规版 446,879 → **393,498 B**，lite 455,270 → **401,889 B**（各 −53,381 B）。
@@ -247,7 +254,7 @@ Windows / Debian / macOS 与手机端共用同一套内核（`Net`、`BiliApi`�
 
 
 
-### 2.9.231 媒体表实测
+### 2.9.232 媒体表实测
 
 - 电台 **1585**（国内 128 / 世界 1457），世界电台原 1397 条里 93 条死链：换源 64、同国家补位 27，另加 BBC Radio 2/4/6 Music、WNYC、KCRW、Triple J、ABC Classic、FIP、SomaFM、Radio Paradise 三路、Radio Swiss、NRK P3、DR P3、Rai Radio 3、RNE、NTS、KEXP、Jazz24 等国际台
 - 电视频道 **247**（国内 48 / 国际 199），国际 178 条里 6 条死链：换源 3、下架 3，新增 Al Jazeera、DW English、Sky News、ZDF、WELT、tagesschau24、BFM TV、LCI、TRT Arabi、India Today、Cartoon Network、Nickelodeon、Bloomberg Originals、CNA、NHK World、TV5Monde、CGTN Documentary 等 21 个；国内 CCTV-14、浙江钱江都市换新源
