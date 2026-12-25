@@ -1,4 +1,4 @@
-当前版本：**2.9.234**（versionCode 264） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.234)
+当前版本：**2.9.240**（versionCode 270） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.240)
 
 # BiliWatch-update
 
@@ -6,27 +6,43 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.234**（versionCode 264）
-- 主包：**397,594 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **405,985 字节**（minSdk 19 / Android 4.4+）
-- SHA-256：`3ef92dd199962dd6dfa9cb7bd274fed42a2d164a69a01168d195a3ee00762935`
+- 版本：**2.9.240**（versionCode 270）
+- 主包：**409,994 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **418,385 字节**（minSdk 19 / Android 4.4+）
+- SHA-256：`8022850a2553b26e0b9936854967f8812f88929276e7256966b0a03c84ff861c`
 - 更新清单：[`update.json`](./update.json)
 
 ### 全部平台下载（CDN 直链）
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.234.apk | https://aka.doubaocdn.com/s/ywEiZFlSUF |
-| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.234-lite.apk | https://aka.doubaocdn.com/s/s2wOacGvOH |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.234-Windows-x64.zip | https://aka.doubaocdn.com/s/4BJijwdpHU |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.234_all.deb | https://aka.doubaocdn.com/s/d7tDQuA8cl |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.234-portable.zip | https://aka.doubaocdn.com/s/aTKAG1MNNb |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.234-macOS-Intel.zip | https://aka.doubaocdn.com/s/axLh7lqUwQ |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.234-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/slFfhWwzPS |
-| 桌面可执行 jar | BiliWatch-2.9.234.jar | https://aka.doubaocdn.com/s/sH7c2t05uB |
-| 扫码助手 1.3 | 扫码助手-1.3.apk | https://aka.doubaocdn.com/s/Za022us6AF |
-| YouTube 扩展 1.2 | BiliWatch-YouTube-ext-1.2.apk | https://aka.doubaocdn.com/s/UxgRpa8T7p |
+| Android 7.0+（常规版） | BiliWatch-2.9.240.apk | https://aka.doubaocdn.com/s/B2OS41xSql |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.240-lite.apk | https://aka.doubaocdn.com/s/X1jwKG0i8X |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.240-Windows-x64.zip | https://aka.doubaocdn.com/s/luzWSsMfSs |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.240_all.deb | https://aka.doubaocdn.com/s/FrIBABZwmL |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.240-portable.zip | https://aka.doubaocdn.com/s/jw3AEjh8UR |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.240-macOS-Intel.zip | https://aka.doubaocdn.com/s/6KgEgEPXka |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.240-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/UevfSpu1by |
+| 桌面可执行 jar | BiliWatch-2.9.240.jar | https://aka.doubaocdn.com/s/kOdxEXAI4q |
+| 扫码助手 1.4 | BiliWatch-scanner-1.4.apk | https://aka.doubaocdn.com/s/6cP2ti4LQa |
+| YouTube 扩展 1.3 | BiliWatch-YouTube-ext-1.3.apk | https://aka.doubaocdn.com/s/EAiuP8VzaL |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.234
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.240
+
+### 2.9.240 本地视频不再被拉变形，能按比例转屏
+- 原因：本地文件走 `MediaPlayer`，但没注册画面尺寸回调，`videoW/videoH` 一直是 0，适配函数只能退回「铺满容器」，所以横片竖片都被拉伸。
+- 修好：本地文件和电视直播都补上尺寸回调，读到宽高后按视频比例等比显示（多余的用黑边填），「画面模式」切换即时生效。
+- 转屏：本地横向视频在竖屏下自动转横屏，退出自动还原；长按菜单新增「本地视频自动横屏：开/关」与「按视频比例转屏」。
+- 另外适配函数加了兜底：尺寸回调没来时直接问播放器要宽高。
+
+### 2.9.239 YouTube 扩展 1.3 不再依赖 WebView
+- 扩展重写成原生界面 + YouTube 官方 InnerTube JSON 接口：首页、热门、订阅、搜索、频道、播放列表、历史、稍后观看、喜欢的视频、通知全部原生加载。
+- 播放走系统 MediaPlayer 直链：360p/720p、0.75～2 倍速、前后 10 秒、仅音频后台听，五条客户端线路自动切换，全被挡时走公共 Invidious 镜像。
+- 详情页原生简介、评论（可发）、点赞、踩、订阅；登录只用本机 Cookie（含 SAPISIDHASH 鉴权）。
+- 主应用点 YouTube 视频改交扩展原生播放，不再嵌网页。
+
+### 2.9.238 扫码确认后不再重刷二维码 + 网页登录确认
+- 网页端扫码确认端点改成 `passport.bilibili.com/x/passport-login/web/qrcode/confirm`，确认成功后直接落 Cookie，不再刷新第二张码。
+- 浏览器扫 B 站登录码时「用其他应用打开」可直接选扫码助手，选定账号一键确认登录。
 
 ### 2.9.234 音乐功能补齐
 音乐页重做成三栏：
