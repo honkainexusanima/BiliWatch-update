@@ -8,10 +8,10 @@
  "scanUrl": "https://aka.doubaocdn.com/s/JNoO4hzS8o",
  "scanSize": 131569,
  "scanSha256": "85755d4ccef6b94fa5275adac9649d23c6d0aba3c4debbb07b63af045dd11044",
- "youtubeExtUrl": "https://aka.doubaocdn.com/s/xKA9ivuQkp",
- "youtubeExtSize": 62960,
- "youtubeExtVersion": 4,
- "youtubeExtSha256": "cd556514013488feb4328b496487f1072773316ada4789736a98e917e11c9dfd",
+ "youtubeExtUrl": "https://aka.doubaocdn.com/s/VlSJVzVavN",
+ "youtubeExtSize": 67056,
+ "youtubeExtVersion": 5,
+ "youtubeExtSha256": "3a65461b6e7402999bc8ee381753dbb79de6691489783ef32c9e7c199713ed2f",
  "notes": "2.9.240：本地视频画面修复。① 打开本地文件补上画面尺寸回调，以前读不到尺寸只能铺满容器，横片竖片都被拉变形；现在按视频比例等比显示，多余部分留黑边。② 本地横向视频在竖屏下自动转横屏，退出自动还原；长按菜单可关闭自动转屏，也有「按视频比例转屏」手动切。③ 本地文件、录制视频、电视直播共用同一套适配，「画面模式」切换即时生效。",
  "updated": "2026-12-25",
  "releaseUrl": "https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.240",
@@ -25,7 +25,7 @@
   "portable": "https://aka.doubaocdn.com/s/jw3AEjh8UR",
   "jar": "https://aka.doubaocdn.com/s/kOdxEXAI4q",
   "scanner": "https://aka.doubaocdn.com/s/6cP2ti4LQa",
-  "youtubeExt": "https://aka.doubaocdn.com/s/EAiuP8VzaL",
+  "youtubeExt": "https://aka.doubaocdn.com/s/VlSJVzVavN",
   "source": "https://aka.doubaocdn.com/s/ynsH4a9a5Z",
   "desktopSource": "https://aka.doubaocdn.com/s/6vVTt1JPrp",
   "deb": "https://aka.doubaocdn.com/s/Uxi2VkxpGM",
@@ -144,5 +144,7 @@
  "scannerSize": 131569,
  "scannerSha256": "85755d4ccef6b94fa5275adac9649d23c6d0aba3c4debbb07b63af045dd11044",
  "youtubeExtMinSdk": 19,
- "versionNameLite": "2.9.240-lite"
+ "versionNameLite": "2.9.240-lite",
+ "youtubeExtName": "BiliWatch-YouTube-ext-1.4.apk",
+ "youtubeExtNotes": "1.4：按 2026-12 实测接口修好播放与列表——ANDROID 20.10.38 / IOS 20.10.4 / ANDROID_VR 1.60.19 三条线路重新可用；列表支持新版 lockupViewModel（频道、播放列表、相关视频、搜索混排）；评论正文改从 frameworkUpdates 实体表按 key 取；首页空时自动退成搜索；热门改用搜索；直播返回 HLS 直链。"
 }

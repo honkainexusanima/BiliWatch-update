@@ -24,9 +24,20 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 | macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.240-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/UevfSpu1by |
 | 桌面可执行 jar | BiliWatch-2.9.240.jar | https://aka.doubaocdn.com/s/kOdxEXAI4q |
 | 扫码助手 1.4 | BiliWatch-scanner-1.4.apk | https://aka.doubaocdn.com/s/6cP2ti4LQa |
-| YouTube 扩展 1.3 | BiliWatch-YouTube-ext-1.3.apk | https://aka.doubaocdn.com/s/EAiuP8VzaL |
+| YouTube 扩展 1.4 | BiliWatch-YouTube-ext-1.4.apk | https://aka.doubaocdn.com/s/VlSJVzVavN |
 
 GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.240
+
+### YouTube 扩展 1.4（未动主包）
+用用户给的节点实跑接口后修掉的几处：
+- 播放线路版本过期：ANDROID 19.09.37、IOS 19.09.3 直接 HTTP 400，网页端要 PO Token（回 "The page needs to be reloaded."）。改成 ANDROID 20.10.38、IOS 20.10.4，并加 ANDROID_VR 1.60.19 一条；实测 ANDROID 一次就给出 itag 18（360p，含音轨）直链，500ms 内解析完。
+- 列表全空：2026 版网页把视频/播放列表/频道都换成 `lockupViewModel`，旧解析只认 videoRenderer，现在两种都认，Shorts 也认。
+- 频道页打开就是空的：频道首页只给标签，改成直接请求「视频」标签（params `EgZ2aWRlb3PyBgQKAjoA`），一次拿到 30 条。
+- 评论看不到：正文不在 `commentThreadRenderer` 里，而在 `frameworkUpdates` 的实体表按 key 存；改成先收实体表再按 `commentKey` 配，20 条评论带作者/时间/点赞。
+- 首页空：新访客只拿到「搜索视频开启之旅」，现在自动退成一次搜索（实测 54 条）。
+- 热门：`FEtrending`/`FEexplore` 已被 YouTube 下线（400），改用搜索。
+- 直播：`streamingData.hlsManifestUrl` 之前被丢弃，现在作为「直播 HLS」线路交给系统播放器。
+- 顺手过滤 RD 开头的自动混音，避免点进去播不了。
 
 ### 2.9.240 本地视频不再被拉变形，能按比例转屏
 - 原因：本地文件走 `MediaPlayer`，但没注册画面尺寸回调，`videoW/videoH` 一直是 0，适配函数只能退回「铺满容器」，所以横片竖片都被拉伸。
