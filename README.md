@@ -8,7 +8,7 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 - 版本：**2.9.241**（versionCode 271）
 - 主包：**409,994 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **418,385 字节**（minSdk 19 / Android 4.4+）
-- SHA-256：`938992c39155ff2a042724b37eaeaf39a3b20dbb97a99ab15c69e299caaf80dc`
+- SHA-256：`92a69d3c93f3308c5cc7277c16dd6f18b08ac28da9c59a7e9c0c37028d48109c`
 - YouTube 扩展：**1.5**（54,782 字节，比 1.4 小 18%）
 - 更新清单：[`update.json`](./update.json)
 
@@ -16,8 +16,8 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.241.apk | https://aka.doubaocdn.com/s/9VuDZlcBrD |
-| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.241-lite.apk | https://aka.doubaocdn.com/s/K9OHDzIhGm |
+| Android 7.0+（常规版） | BiliWatch-2.9.241.apk | https://aka.doubaocdn.com/s/3hzqvYMhhs |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.241-lite.apk | https://aka.doubaocdn.com/s/yDvkstFU3y |
 | Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.241-Windows-x64.zip | https://aka.doubaocdn.com/s/14F3U0Yf2f |
 | Debian / Ubuntu（内置运行时） | biliwatch_2.9.241_all.deb | https://aka.doubaocdn.com/s/P6t08kMxUX |
 | 便携（需 Java 11+） | BiliWatch-Desktop-2.9.241-portable.zip | https://aka.doubaocdn.com/s/VSbbECUrS6 |
@@ -25,7 +25,7 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 | macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.241-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/SIMgRxDDFD |
 | 桌面可执行 jar | BiliWatch-2.9.241.jar | https://aka.doubaocdn.com/s/bgqbURqxE8 |
 | 扫码助手 1.4 | BiliWatch-scanner-1.4.apk | https://aka.doubaocdn.com/s/YMZmUbga7c |
-| YouTube 扩展 1.5 | BiliWatch-YouTube-ext-1.5.apk | https://aka.doubaocdn.com/s/d38YOKkwrw |
+| YouTube 扩展 1.5 | BiliWatch-YouTube-ext-1.5.apk | https://aka.doubaocdn.com/s/Qmuh7tbYZF |
 
 GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.241
 
