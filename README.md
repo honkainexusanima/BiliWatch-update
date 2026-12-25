@@ -1,4 +1,4 @@
-当前版本：**2.9.240**（versionCode 270） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.240)
+当前版本：**2.9.241**（versionCode 271） · [下载 / Release](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.241)
 
 # BiliWatch-update
 
@@ -6,30 +6,42 @@ BiliWatch 是面向小屏 / 手表（默认 240×320，可自适应）的非官�
 
 ## 当前版本
 
-- 版本：**2.9.240**（versionCode 270）
+- 版本：**2.9.241**（versionCode 271）
 - 主包：**409,994 字节**（minSdk 24 / Android 7.0+）；低安卓兼容版 **418,385 字节**（minSdk 19 / Android 4.4+）
-- SHA-256：`8022850a2553b26e0b9936854967f8812f88929276e7256966b0a03c84ff861c`
+- SHA-256：`938992c39155ff2a042724b37eaeaf39a3b20dbb97a99ab15c69e299caaf80dc`
+- YouTube 扩展：**1.5**（54,782 字节，比 1.4 小 18%）
 - 更新清单：[`update.json`](./update.json)
 
 ### 全部平台下载（CDN 直链）
 
 | 平台 | 文件 | 直链 |
 | --- | --- | --- |
-| Android 7.0+（常规版） | BiliWatch-2.9.240.apk | https://aka.doubaocdn.com/s/B2OS41xSql |
-| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.240-lite.apk | https://aka.doubaocdn.com/s/X1jwKG0i8X |
-| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.240-Windows-x64.zip | https://aka.doubaocdn.com/s/luzWSsMfSs |
-| Debian / Ubuntu（内置运行时） | biliwatch_2.9.240_all.deb | https://aka.doubaocdn.com/s/FrIBABZwmL |
-| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.240-portable.zip | https://aka.doubaocdn.com/s/jw3AEjh8UR |
-| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.240-macOS-Intel.zip | https://aka.doubaocdn.com/s/6KgEgEPXka |
-| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.240-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/UevfSpu1by |
-| 桌面可执行 jar | BiliWatch-2.9.240.jar | https://aka.doubaocdn.com/s/kOdxEXAI4q |
-| 扫码助手 1.4 | BiliWatch-scanner-1.4.apk | https://aka.doubaocdn.com/s/6cP2ti4LQa |
-| YouTube 扩展 1.4 | BiliWatch-YouTube-ext-1.4.apk | https://aka.doubaocdn.com/s/VlSJVzVavN |
+| Android 7.0+（常规版） | BiliWatch-2.9.241.apk | https://aka.doubaocdn.com/s/9VuDZlcBrD |
+| Android 4.4–6.0（低安卓兼容版） | BiliWatch-2.9.241-lite.apk | https://aka.doubaocdn.com/s/K9OHDzIhGm |
+| Windows x64（内置 JRE 17） | BiliWatch-Desktop-2.9.241-Windows-x64.zip | https://aka.doubaocdn.com/s/14F3U0Yf2f |
+| Debian / Ubuntu（内置运行时） | biliwatch_2.9.241_all.deb | https://aka.doubaocdn.com/s/P6t08kMxUX |
+| 便携（需 Java 11+） | BiliWatch-Desktop-2.9.241-portable.zip | https://aka.doubaocdn.com/s/VSbbECUrS6 |
+| macOS Intel（x86_64，内置运行时） | BiliWatch-Desktop-2.9.241-macOS-Intel.zip | https://aka.doubaocdn.com/s/2i4n8Q8rEI |
+| macOS Apple 芯片（arm64，内置运行时） | BiliWatch-Desktop-2.9.241-macOS-AppleSilicon.zip | https://aka.doubaocdn.com/s/SIMgRxDDFD |
+| 桌面可执行 jar | BiliWatch-2.9.241.jar | https://aka.doubaocdn.com/s/bgqbURqxE8 |
+| 扫码助手 1.4 | BiliWatch-scanner-1.4.apk | https://aka.doubaocdn.com/s/YMZmUbga7c |
+| YouTube 扩展 1.5 | BiliWatch-YouTube-ext-1.5.apk | https://aka.doubaocdn.com/s/d38YOKkwrw |
 
-GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.240
+GitHub Release 同页有全部同一批附件与两端源码快照：https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.241
 
-### YouTube 扩展 1.4（未动主包）
-用用户给的节点实跑接口后修掉的几处：
+### YouTube 扩展 1.5（播放交给主包，包体 -18%）
+
+- 扩展 1.4 的 67,056 字节里，最大一块是自带的 986 行播放器（SurfaceView + 控制条 + 倍速/线路/后台听）。1.5 把它整块删掉，改成解析出直链后调用主程序播放器：
+  `Intent { cmp=com.bili.watch/com.bili.watch.PlayerActivity }` + `stream_url` + `stream_referer` + `stream_direct=true`，走主包 `com.bili.watch.permission.EMBED`（signature 级，扩展同签名直接可用）。
+- 主包播放器新增 `stream_direct` 直连模式：以前任何 `stream_url` 都会先被 `LiveUrl.best()` 用 `Net.bytes()` 把整段内容读下来判断是不是 m3u8，对十几 MB 的 googlevideo mp4 等于先下整片；现在扩展这种已经确认可直连的来源直接 `setDataSource` 起播。
+- 播放能力不再两套：画中画、投屏、画面比例/转屏、后台播放、录屏都用主包现成的，扩展这边只剩接口与列表。
+- 新增轻量详情页（`YtDetailActivity`）：简介、点赞/踩、订阅频道、评论翻页、写评论、复制链接、浏览器打开、相关视频；列表单击播放、长按进详情。
+- 其余体积手段：14 个 PNG 图标换无损 WebP（10.7 KB → 5.8 KB），混淆从「keep 全部类」改成「只 keep 两个入口 Activity」，R8 真正开压缩与改名。
+- 结果：**67,056 → 54,782 字节**，dex 88,016 → 69,340 字节，功能一项没减。
+
+### YouTube 扩展 1.4（历史）
+
+用户给的节点实跑接口后修掉的几处：
 - 播放线路版本过期：ANDROID 19.09.37、IOS 19.09.3 直接 HTTP 400，网页端要 PO Token（回 "The page needs to be reloaded."）。改成 ANDROID 20.10.38、IOS 20.10.4，并加 ANDROID_VR 1.60.19 一条；实测 ANDROID 一次就给出 itag 18（360p，含音轨）直链，500ms 内解析完。
 - 列表全空：2026 版网页把视频/播放列表/频道都换成 `lockupViewModel`，旧解析只认 videoRenderer，现在两种都认，Shorts 也认。
 - 频道页打开就是空的：频道首页只给标签，改成直接请求「视频」标签（params `EgZ2aWRlb3PyBgQKAjoA`），一次拿到 30 条。
