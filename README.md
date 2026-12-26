@@ -1,18 +1,18 @@
 # BiliWatch 版本清单
 
-当前版本 **2.9.242**（versionCode 272），YouTube 扩展 1.5。
+当前版本 **2.9.243**（versionCode 273），YouTube 扩展 1.5。
 
-- Android 常规版（minSdk 24）：https://aka.doubaocdn.com/s/alsAgR5luM
-- Android lite（minSdk 19）：https://aka.doubaocdn.com/s/RBr0CMMKGe
-- Windows x64：https://aka.doubaocdn.com/s/Kyd48wo9D3
-- Debian/Ubuntu：https://aka.doubaocdn.com/s/UwWlxfhEHo
-- 通用便携包：https://aka.doubaocdn.com/s/9kmgQ6d8FV
-- macOS Intel：https://aka.doubaocdn.com/s/CvQNqr8VSh
-- macOS Apple 芯片：https://aka.doubaocdn.com/s/D5VXQc8kNU
-- 桌面 jar：https://aka.doubaocdn.com/s/pkgcpBUz6T
+- Android 常规版（minSdk 24）：https://aka.doubaocdn.com/s/DTLOvlDmmU
+- Android lite（minSdk 19）：https://aka.doubaocdn.com/s/4Go37n8ZUB
+- Windows x64：https://aka.doubaocdn.com/s/8uOJ2NDmLU
+- Debian/Ubuntu：https://aka.doubaocdn.com/s/3oiphQDrq0
+- 通用便携包：https://aka.doubaocdn.com/s/4HLMQXSXV0
+- macOS Intel：https://aka.doubaocdn.com/s/00URo7uzVe
+- macOS Apple 芯片：https://aka.doubaocdn.com/s/MpxRtTk5D5
+- 桌面 jar：https://aka.doubaocdn.com/s/ZXw0WAu7ba
 
-应用内「检查更新」读取本仓库 `update.json`：比对 `versionCode`，按 `Build.VERSION.SDK_INT` 选 `apkUrl` / `apkLiteUrl`，下载后校验大小与 SHA-256 再交给安装器；桌面版读取 `desktop.jarUrl` 与 `jarSha256` 自更新。
+应用内「检查更新」读本仓库 `update.json`：比对 `versionCode`，按 `Build.VERSION.SDK_INT` 选 `apkUrl` / `apkLiteUrl`，下载后校验大小与 SHA-256 再交给安装器；桌面版读 `desktop.jarUrl` 与 `jarSha256` 自更新。
 
-本轮（2.9.242）：修电台/电视台列表全空（空结果不再写内存缓存、后台重试三次、内置精简表兜底、页面内可「重新获取」）；修播放器切后台被回收后声音仍在但无界面可操作（主界面「正在播放」条、通知栏关闭=真正停止、销毁收服务）；定时关闭支持指定时刻；音乐加歌单/专辑（播放全部、全部下载带 .lrc）；青听电台 Referer 改 m.qtfm.cn 恢复播放、单源偶发 503 自动重试。
+本轮（2.9.243）：本地文件页新增「导出」——已下载的视频/音乐/录制长按多选后可导到自选路径：Android 5.0+ 弹系统选目录界面并记住授权，4.4（lite）导到 应用目录/导出；后台复制、只发 toast、重名自动加序号、MIME 按扩展名给对；选中栏按钮改横向可滑动。
 
-完整说明见 [Releases](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.242)。
+完整说明见 [Releases](https://github.com/honkainexusanima/BiliWatch-update/releases/tag/v2.9.243)。
